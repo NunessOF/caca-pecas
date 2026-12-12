@@ -75,7 +75,7 @@ nav a b{flex:none;background:rgba(255,255,255,.12);border-radius:999px;padding:0
 .stats b.live{display:flex;align-items:center;gap:8px;font:700 17px/30px Inter,sans-serif}
 .live i{width:9px;height:9px;border-radius:50%;background:var(--ok);animation:pl 2s infinite}
 @keyframes pl{0%{box-shadow:0 0 0 0 rgba(47,207,138,.7)}70%{box-shadow:0 0 0 10px rgba(47,207,138,0)}100%{box-shadow:0 0 0 0 rgba(47,207,138,0)}}
-.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 10px;scrollbar-width:none;perspective:1200px}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 10px;scrollbar-width:none}
 .slide{flex:0 0 min(100%,800px);scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:14px;transition:transform .2s ease-out}
 @media(max-width:640px){.slide{grid-template-columns:minmax(0,1fr)}}
 .slide .art{width:100%;height:auto;display:block;border-radius:18px;background:radial-gradient(70% 75% at 50% 42%,#2c4a6e,#0f1d30 78%);cursor:zoom-in}
@@ -104,7 +104,7 @@ main{padding-block:clamp(22px,3vw,40px)}
 .head h2{font-size:clamp(24px,3vw,34px)}
 .head label{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:15px}
 .head select{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:18px;perspective:1400px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px 10px 14px;display:flex;flex-direction:column;gap:6px;position:relative;transform-style:preserve-3d;transition:transform .18s ease-out,box-shadow .3s,border-color .3s;animation:in .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}
 @keyframes in{from{opacity:0;transform:translateY(26px) scale(.96)}}
 .card:hover{box-shadow:0 22px 40px rgba(0,0,0,.22);border-color:color-mix(in srgb,var(--acc) 60%,var(--line))}
@@ -424,7 +424,7 @@ if(slides.length)go(0);
 /* inclinação 3D */
 function tilt(el,max){if(!fine||!motion)return;
 el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();const px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
-el.style.transform=`rotateX(${(.5-py)*max}deg) rotateY(${(px-.5)*max}deg) translateY(-4px)`;el.style.setProperty('--gx',px*100+'%');el.style.setProperty('--gy',py*100+'%')});
+el.style.transform=`perspective(1000px) rotateX(${(.5-py)*max}deg) rotateY(${(px-.5)*max}deg) translateY(-4px)`;el.style.setProperty('--gx',px*100+'%');el.style.setProperty('--gy',py*100+'%')});
 el.addEventListener('pointerleave',()=>{el.style.transform=''})}
 slides.forEach(s=>tilt(s,6));
 

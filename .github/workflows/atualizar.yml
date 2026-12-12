@@ -2,9 +2,8 @@ name: Atualizar promoções
 
 on:
   schedule:
-    # 6x por dia no horário de Brasília: 0h, 7h, 10h, 13h, 17h e 21h (o GitHub usa UTC = Brasília + 3h)
-    - cron: "0 3,10,13,16,20 * * *"
-    - cron: "0 0 * * *"
+    # a cada 2 horas (12x por dia): 0h, 2h, 4h... no horário de Brasília (o GitHub usa UTC = Brasília + 3h)
+    - cron: "0 1-23/2 * * *"
   workflow_dispatch:
   push:
     branches: [main]

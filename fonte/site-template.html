@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Caça Peças</title>
+<meta name="claude:search" content="Site animado de promoções de hardware, setup e quarto gamer em lojas brasileiras confiáveis, atualizado duas vezes por dia. Tem destaques em carrossel, cartões 3D com foto real, histórico de preço com gráfico, alerta de preço, montador de PC com orçamento e checagem de compatibilidade, comparação entre lojas, jogos grátis e em promoção (Epic, Steam), cupons com botão de copiar, compartilhar no WhatsApp e instalação como aplicativo. Parecido com um agregador de ofertas como Pelando ou Promobit, focado em PC.">
+<meta name="theme-color" content="#0e1a2b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f2f5f8,#0b1119);--card:light-dark(#fff,#141c27);--ink:light-dark(#111821,#e9eef4);--mut:light-dark(#566270,#9aa8b8);--line:light-dark(#dbe2ea,#233042);--acc:#ff6a2b;--deep:#0e1a2b;--ok:#2fcf8a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+html{scroll-padding-top:120px}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Chakra Petch",Inter,sans-serif;line-height:1.05;margin:0}
+a{color:inherit}
+.px{padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+button{font:600 15px Inter,sans-serif;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,.card:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--acc);z-index:20;transform-origin:0 50%;transform:scaleX(0)}
+/* topo */
+header{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#eef3f9;border-bottom:1px solid rgba(255,255,255,.08)}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:"Chakra Petch",Inter,sans-serif;font-weight:700;font-size:22px;flex:none}
+.logo svg{width:36px;height:36px;transition:transform .5s cubic-bezier(.2,1.6,.4,1)}
+.logo:hover svg{transform:rotate(-12deg) scale(1.1)}
+.srch{flex:1;max-width:520px;margin-left:auto;position:relative}
+.srch input{width:100%;font:16px Inter,sans-serif;min-height:44px;padding:0 14px 0 42px;border-radius:999px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08);color:#eef3f9;transition:background .3s,border-color .3s,box-shadow .3s}
+.srch input:focus{background:rgba(255,255,255,.14);border-color:var(--acc);box-shadow:0 0 0 4px rgba(255,106,43,.2)}
+.srch svg{position:absolute;left:14px;top:13px;width:18px;height:18px;pointer-events:none}
+.srch input::placeholder{color:#8fa3ba}
+@media(max-width:600px){.bar{flex-wrap:wrap;padding-block:10px}.srch{flex-basis:100%;max-width:none}}
+.mbtn{flex:none;display:flex;align-items:center;gap:10px;min-height:44px;padding:0 16px 0 13px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#eef3f9;max-width:46vw;transition:background .2s,color .2s,border-color .2s}
+.mbtn span:last-child{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mbtn:hover,.mbtn[aria-expanded=true]{background:var(--acc);color:#1a0d05;border-color:var(--acc)}
+.hb{flex:none;width:18px;height:14px;position:relative}.hb i{position:absolute;left:0;right:0;height:2px;border-radius:2px;background:currentColor;transition:transform .3s cubic-bezier(.2,.8,.2,1),opacity .2s,top .3s}
+.hb i:nth-child(1){top:0}.hb i:nth-child(2){top:6px}.hb i:nth-child(3){top:12px}
+[aria-expanded=true] .hb i:nth-child(1){top:6px;transform:rotate(45deg)}[aria-expanded=true] .hb i:nth-child(2){opacity:0}[aria-expanded=true] .hb i:nth-child(3){top:6px;transform:rotate(-45deg)}
+.mp{position:absolute;left:0;right:0;top:100%;background:var(--deep);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.1);box-shadow:0 30px 60px rgba(0,0,0,.45);opacity:0;visibility:hidden;transform:translateY(-12px);transition:opacity .22s,transform .35s cubic-bezier(.2,.8,.2,1),visibility .22s;max-height:calc(100dvh - 90px);overflow:auto;overscroll-behavior:contain}
+.mp.open{opacity:1;visibility:visible;transform:none}
+nav{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px 26px;padding-block:18px 24px}
+.mg h5{margin:0 0 6px;padding-left:12px;font:700 12px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#7f93aa}
+.mp.open .mg{animation:mi .4s cubic-bezier(.2,.8,.2,1) both}.mp.open .mg:nth-child(2){animation-delay:50ms}.mp.open .mg:nth-child(3){animation-delay:100ms}.mp.open .mg:nth-child(4){animation-delay:150ms}
+@keyframes mi{from{opacity:0;transform:translateY(-8px)}}
+nav a{display:flex;align-items:center;justify-content:space-between;gap:8px;text-decoration:none;padding:9px 12px;border-radius:12px;font-weight:600;font-size:15px;color:#d5e0ec;min-height:44px;transition:background .2s,color .2s,transform .2s}
+nav a:hover{background:rgba(255,255,255,.08);transform:translateX(3px)}
+nav a.on{background:var(--acc);color:#1a0d05}
+nav a b{flex:none;background:rgba(255,255,255,.12);border-radius:999px;padding:0 8px;font-size:12px}nav a.on b{background:rgba(0,0,0,.2)}nav a b.y{background:#ffd23f;color:#1a0d05}
+.tick{overflow:hidden;background:var(--acc);color:#1a0d05;font-weight:700;font-size:14px;white-space:nowrap}
+.tick div{display:inline-flex;gap:36px;padding:8px 0;animation:mq 45s linear infinite}
+.tick:hover div{animation-play-state:paused}
+.tick a{text-decoration:none}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* hero */
+.hero{position:relative;overflow:hidden;background:radial-gradient(110% 120% at 20% 0%,#1b3656,var(--deep) 70%);color:#eef3f9;padding-block:clamp(26px,4vw,52px);--sx:50%;--sy:40%;--mx:0;--my:0}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--sx) var(--sy),rgba(255,106,43,.2),transparent 70%);pointer-events:none}
+.fl{position:absolute;pointer-events:none;opacity:.22;transform:translate(calc(var(--mx)*var(--d)*1px),calc(var(--my)*var(--d)*1px))}
+.fl svg{display:block;width:100%;height:auto;animation:bob var(--t) ease-in-out infinite alternate}
+@keyframes bob{from{transform:translateY(-14px) rotate(-4deg)}to{transform:translateY(14px) rotate(4deg)}}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(34px,5.5vw,58px);max-width:15ch}
+.hero h1 span{display:inline-block;color:var(--acc);animation:wig 3s ease-in-out infinite}
+@keyframes wig{0%,85%,100%{transform:none}90%{transform:rotate(-6deg) scale(1.08)}95%{transform:rotate(5deg) scale(1.08)}}
+.stats{display:flex;gap:12px;flex-wrap:wrap;margin:16px 0 24px}
+.stats div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:10px 16px}
+.stats b{display:block;font-family:"Chakra Petch",Inter,sans-serif;font-size:30px;line-height:1}
+.stats span{font-size:14px;color:#a9b9cc}
+.stats b.live{display:flex;align-items:center;gap:8px;font:700 17px/30px Inter,sans-serif}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--ok);animation:pl 2s infinite}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(47,207,138,.7)}70%{box-shadow:0 0 0 10px rgba(47,207,138,0)}100%{box-shadow:0 0 0 0 rgba(47,207,138,0)}}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 2px 10px;scrollbar-width:none;perspective:1200px}
+.slide{flex:0 0 min(100%,800px);scroll-snap-align:start;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:center;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:14px;transition:transform .2s ease-out}
+@media(max-width:640px){.slide{grid-template-columns:minmax(0,1fr)}}
+.slide .art{width:100%;height:auto;display:block;border-radius:18px;background:radial-gradient(70% 75% at 50% 42%,#2c4a6e,#0f1d30 78%);cursor:zoom-in}
+.slide .tg{display:inline-block;background:var(--acc);color:#1a0d05;font-weight:700;font-size:13px;padding:4px 10px;border-radius:999px}
+.slide h2{font-size:clamp(22px,2.6vw,32px);margin:10px 0 4px}
+.slide .lj{color:#a9b9cc}
+.slide .pz{font-family:"Chakra Petch",Inter,sans-serif;font-size:clamp(34px,4.4vw,48px);font-weight:700;margin-top:10px;line-height:1}
+.slide s{color:#8496aa}
+.go{position:relative;overflow:hidden;display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:12px;background:var(--acc);color:#1a0d05;text-decoration:none;font-weight:700;margin-top:14px;transition:transform .2s,box-shadow .2s}
+.go:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(255,106,43,.45)}
+.go::after{content:"";position:absolute;inset:0;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 50%,transparent 65%);transform:translateX(-120%);animation:sh 3.2s ease-in-out infinite}
+@keyframes sh{60%,100%{transform:translateX(120%)}}
+.cbar{display:flex;align-items:center;gap:10px;margin-top:8px}
+.cbar button{min-height:44px;min-width:44px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.06);color:#eef3f9;font-size:20px;transition:background .2s}
+.cbar button:hover{background:rgba(255,255,255,.16)}
+.dots{display:flex;gap:6px;flex:1}
+.dots i{flex:1;max-width:60px;height:4px;border-radius:2px;background:rgba(255,255,255,.18);overflow:hidden}
+.dots i b{display:block;height:100%;width:100%;background:var(--acc);transform-origin:0 50%;transform:scaleX(0)}
+.dots i.done b{transform:scaleX(1)}
+.dots i.run b{animation:fill 5s linear forwards}
+.car:hover~.cbar .dots i.run b,.paused .dots i.run b{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+/* lista */
+main{padding-block:clamp(22px,3vw,40px)}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.head h2{font-size:clamp(24px,3vw,34px)}
+.head label{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:15px}
+.head select{font:16px Inter,sans-serif;min-height:44px;padding:0 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:18px;perspective:1400px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px 10px 14px;display:flex;flex-direction:column;gap:6px;position:relative;transform-style:preserve-3d;transition:transform .18s ease-out,box-shadow .3s,border-color .3s;animation:in .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*45ms)}
+@keyframes in{from{opacity:0;transform:translateY(26px) scale(.96)}}
+.card:hover{box-shadow:0 22px 40px rgba(0,0,0,.22);border-color:color-mix(in srgb,var(--acc) 60%,var(--line))}
+.card .gl{position:absolute;inset:0;border-radius:20px;pointer-events:none;background:radial-gradient(260px circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.22),transparent 60%);opacity:0;transition:opacity .3s}
+.card:hover .gl{opacity:1}
+.card .im{border-radius:14px;overflow:hidden;cursor:zoom-in}
+.card .art{display:block;width:100%;height:auto;background:radial-gradient(80% 80% at 50% 40%,#2c4a6e,#0f1d30);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card:hover .art{transform:scale(1.08) rotate(-1.5deg)}
+.off{position:absolute;top:18px;left:18px;background:var(--acc);color:#1a0d05;font-weight:800;font-size:14px;padding:4px 10px;border-radius:999px;transform:translateZ(30px)}
+.fav{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.5);color:#fff;font-size:20px;line-height:44px;padding:0;transform:translateZ(30px);transition:background .2s}
+.fav.on{background:#ff3d5a}
+.fav.pop{animation:pop .45s cubic-bezier(.2,1.8,.4,1)}
+@keyframes pop{50%{transform:translateZ(30px) scale(1.4)}}
+.card h3{font-family:Inter,sans-serif;font-size:16px;font-weight:600;line-height:1.3;margin:4px 4px 0}
+.card .ln{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 4px}
+.card .pz{font-family:"Chakra Petch",Inter,sans-serif;font-size:27px;font-weight:700}
+.card s{color:var(--mut);font-size:14px}
+.card .lj{margin:0 4px;font-size:14px;color:var(--mut);display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.pill{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:color-mix(in srgb,var(--mut) 15%,transparent);color:var(--mut)}
+.pill.ok{background:color-mix(in srgb,var(--ok) 22%,transparent);color:light-dark(#0b7a4d,#5fe3a8)}
+.card .nt{margin:0 4px;font-size:14px;color:var(--mut)}
+.card a.v{margin:auto 4px 0;display:flex;align-items:center;justify-content:center;min-height:44px;border-radius:12px;background:var(--ink);color:var(--bg);text-decoration:none;font-weight:600;transition:background .2s,color .2s}
+.card a.v:hover{background:var(--acc);color:#1a0d05}
+.empty{grid-column:1/-1;background:var(--card);border:1px dashed var(--line);border-radius:18px;padding:34px;color:var(--mut);text-align:center;font-size:17px}
+.ph{position:relative;border-radius:inherit;overflow:hidden}
+.ph.has .art{display:none}.ph:not(.has) img{display:none}
+.ph img{display:block;width:100%;aspect-ratio:10/7;object-fit:contain;background:radial-gradient(85% 85% at 50% 45%,#fff 55%,#e9eef4);padding:7%;box-sizing:border-box;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.card .ph img{border-radius:14px}.card:hover .ph img{transform:scale(1.07)}
+.slide .ph,.mq .ph{border-radius:18px;cursor:zoom-in}.mq .ph img{animation:zz 6s ease-in-out infinite alternate}
+/* ações do cartão, histórico, alerta */
+.acts{display:flex;gap:6px;margin:auto 4px 0}.acts a.v{flex:1;margin:0}
+.ib{width:44px;height:44px;flex:none;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:18px;display:flex;align-items:center;justify-content:center;text-decoration:none;padding:0;transition:background .2s,color .2s,transform .2s}
+.ib:hover{transform:translateY(-2px)}.ib.on{background:#ffd23f;color:#1a0d05;border-color:#ffd23f}.ib.wa:hover{background:#25d366;color:#fff;border-color:#25d366}
+.ib svg{width:20px;height:20px}
+.hl{margin:0 4px;font-size:13px;color:var(--mut);display:flex;align-items:center;gap:8px;min-height:24px}.hl svg{width:90px;height:24px;flex:none}.hl b{color:var(--ink)}
+.pill.low{background:color-mix(in srgb,#2fd2ff 22%,transparent);color:light-dark(#0b6b86,#7fe3ff)}
+.pill.hit{background:#ffd23f;color:#1a0d05}.pill.lj2{background:color-mix(in srgb,var(--acc) 18%,transparent);color:light-dark(#b8430f,#ffa274)}
+.card.hit{border-color:#ffd23f;box-shadow:0 0 0 2px #ffd23f}
+.pg{display:none}.pg.on{display:block;animation:in .45s cubic-bezier(.2,.8,.2,1)}
+.lead{color:var(--mut);margin:-8px 0 18px;max-width:70ch}
+/* montador */
+.mt{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:880px){.mt{grid-template-columns:minmax(0,1fr)}}
+.slot{display:grid;grid-template-columns:84px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:10px 14px 10px 10px;margin-bottom:10px;transition:border-color .3s}
+.slot.bad{border-color:#ff3d5a}.slot.warn{border-color:#ffd23f}
+.slot .th{width:84px;border-radius:12px;overflow:hidden}.slot .th>.art,.slot .th img{display:block;width:100%;height:auto}
+.slot label{display:block;font-weight:700;font-size:14px;margin-bottom:4px}
+.slot select{width:100%;font:15px Inter,sans-serif;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px}
+.slot b{font-family:"Chakra Petch",Inter,sans-serif;font-size:19px;white-space:nowrap}
+@media(max-width:520px){.slot{grid-template-columns:60px minmax(0,1fr)}.slot .th{width:60px}.slot>b{grid-column:2}}
+.side{position:sticky;top:130px;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:20px}
+.side h3{font-size:22px}.tot{font-family:"Chakra Petch",Inter,sans-serif;font-size:44px;font-weight:700;line-height:1;margin-top:8px}
+.side label{display:flex;align-items:center;gap:8px;color:var(--mut);font-size:15px;margin-top:12px}
+.side input{width:130px;font:16px Inter,sans-serif;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px}
+.bud{height:14px;border-radius:7px;background:color-mix(in srgb,var(--mut) 20%,transparent);overflow:hidden;margin:12px 0 6px}
+.bud i{display:block;height:100%;width:0;background:var(--ok);border-radius:7px;transition:width .7s cubic-bezier(.2,.8,.2,1)}.bud.over i{background:#ff3d5a}
+.chk{list-style:none;padding:0;margin:16px 0;display:grid;gap:8px}.chk li{display:flex;gap:10px;font-size:15px;line-height:1.35}
+.chk i{flex:none;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-weight:800;font-size:13px}
+.chk .ok i{background:var(--ok);color:#06281a}.chk .bad i{background:#ff3d5a;color:#fff}.chk .warn i{background:#ffd23f;color:#1a0d05}
+.btns{display:flex;gap:8px;flex-wrap:wrap}.btn2{min-height:44px;padding:0 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.btn2:hover{border-color:var(--acc)}
+/* jogos e cupons */
+.gg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:18px;margin-bottom:28px}
+.sub2{font-size:22px;margin:6px 0 14px}
+.game{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:10px 10px 14px;text-decoration:none;display:flex;flex-direction:column;gap:6px;position:relative;transition:transform .25s,box-shadow .25s;animation:in .55s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*50ms)}
+.game:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(0,0,0,.22)}
+.game .gi{border-radius:14px;overflow:hidden;aspect-ratio:460/215;background:#0f1d30}.game img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}.game:hover img{transform:scale(1.06)}
+.game h3{font-family:Inter,sans-serif;font-size:16px;font-weight:600;margin:4px 4px 0}
+.game .ln{display:flex;gap:8px;align-items:baseline;margin:0 4px}.game .pz{font-family:"Chakra Petch",Inter,sans-serif;font-size:24px;font-weight:700}.game s{color:var(--mut);font-size:14px}
+.game .lj{margin:0 4px;color:var(--mut);font-size:14px}
+.free{position:absolute;top:18px;left:18px;background:var(--ok);color:#06281a;font-weight:800;font-size:14px;padding:4px 10px;border-radius:999px}
+.free.soon{background:#8a5cff;color:#fff}
+.cg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:18px}
+.cup{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:10px}
+.cup h3{font-size:20px}.cup p{margin:0;color:var(--mut);font-size:14px}
+.code{display:flex;justify-content:space-between;align-items:center;gap:10px;border:2px dashed var(--acc);border-radius:14px;padding:8px 8px 8px 16px}
+.code span{font-family:"Chakra Petch",Inter,sans-serif;font-size:26px;font-weight:700;letter-spacing:.04em}
+.code button{min-height:44px;padding:0 16px;border-radius:10px;border:0;background:var(--acc);color:#1a0d05}
+.inst{margin-left:8px;min-height:42px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.08);color:#eef3f9;flex:none}
+.inst:hover{background:var(--acc);color:#1a0d05}
+/* detalhes extras no modal */
+.mx{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px;border-top:1px solid var(--line);padding-top:14px}
+.mx>div{background:var(--bg);border-radius:16px;padding:14px}
+.mx h4{margin:0 0 8px;font-size:15px}
+.mx .ch{width:100%;height:auto;display:block}
+.mx small{color:var(--mut);display:block;margin-top:6px;font-size:13px}
+.mx form{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.mx input{width:120px;font:16px Inter,sans-serif;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
+.mx ul{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px}.mx li a{display:flex;justify-content:space-between;gap:8px;text-decoration:none}
+.mx li a:hover{color:var(--acc)}
+.mx .lk{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}.mx .lk a{font-size:13px;padding:6px 10px;border-radius:999px;border:1px solid var(--line);text-decoration:none}
+.mx .lk a:hover{border-color:var(--acc)}
+/* modal */
+dialog{border:0;padding:0;border-radius:24px;max-width:min(900px,94vw);width:100%;background:var(--card);color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.5)}
+dialog[open]{animation:dz .45s cubic-bezier(.2,1.2,.3,1)}
+@keyframes dz{from{opacity:0;transform:scale(.85) translateY(30px)}}
+dialog::backdrop{background:rgba(5,10,18,.7);backdrop-filter:blur(4px)}
+.mq{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:20px;padding:16px;align-items:center}
+@media(max-width:700px){.mq{grid-template-columns:minmax(0,1fr)}}
+.mq .art{width:100%;height:auto;display:block;border-radius:18px;background:radial-gradient(70% 75% at 50% 42%,#2c4a6e,#0f1d30 78%);animation:zz 6s ease-in-out infinite alternate}
+@keyframes zz{to{transform:scale(1.06) rotate(1deg)}}
+.mq h2{font-size:clamp(24px,3vw,32px);margin:8px 0 4px}
+.mq .pz{font-family:"Chakra Petch",Inter,sans-serif;font-size:44px;font-weight:700;line-height:1;margin-top:10px}
+.mq s{color:var(--mut)}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:600;z-index:30;transition:transform .4s cubic-bezier(.2,1.4,.4,1)}
+.toast.on{transform:translate(-50%,0)}
+.how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:clamp(30px,5vw,60px)}
+.how div{border-top:4px solid var(--acc);padding-top:12px}
+.how b{display:block;font-family:"Chakra Petch",Inter,sans-serif;font-size:19px;margin-bottom:4px}
+.how p{margin:0;color:var(--mut);font-size:15px}
+footer{background:var(--deep);color:#a9b9cc;font-size:14px;padding-block:28px;margin-top:clamp(30px,5vw,60px)}
+footer b{color:#eef3f9}
+.art .spin{transform-box:fill-box;transform-origin:center;animation:sp 2.2s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="prog" id="prog"></div>
+<header class="px">
+<div class="wrap">
+<div class="bar">
+<a class="logo" href="#todas"><svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#ff6a2b"/><circle cx="18" cy="18" r="9" fill="none" stroke="#0e1a2b" stroke-width="3.5"/><path d="M25 25l8 8" stroke="#0e1a2b" stroke-width="4" stroke-linecap="round"/><rect x="14" y="14" width="8" height="8" rx="1.5" fill="#0e1a2b"/></svg>Caça Peças</a>
+<button class="mbtn" id="mb" type="button" aria-expanded="false" aria-controls="mp"><span class="hb" aria-hidden="true"><i></i><i></i><i></i></span><span id="mbL">Todas as ofertas</span></button>
+<div class="srch"><svg viewBox="0 0 18 18" fill="none" stroke="#a9b9cc" stroke-width="2" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M13 13l4 4"/></svg><input id="q" type="search" placeholder="Buscar: RTX, monitor 144Hz, DDR4…" aria-label="Buscar ofertas"></div>
+<button class="inst" id="inst" type="button" hidden>📱 Instalar app</button>
+</div>
+</div>
+<div class="mp px" id="mp"><div class="wrap"><nav id="nav" aria-label="Seções e categorias"></nav></div></div>
+</header>
+<div class="tick" id="tick" aria-label="Ofertas em destaque"></div>
+
+<section class="hero px" id="hero">
+<div id="fls" aria-hidden="true"></div>
+<div class="wrap">
+<h1>Promoções de PC, <span>sem enrolação</span></h1>
+<div class="stats"><div><b id="sN">0</b><span>ofertas ativas</span></div><div><b id="sO">0</b><span>preço ótimo</span></div><div><b id="sM">0%</b><span>maior desconto</span></div><div><b class="live"><i></i><span id="upd">agora</span></b><span>última busca</span></div></div>
+<div id="cw">
+<div class="car" id="car" aria-label="Destaques do dia"></div>
+<div class="cbar"><button id="cp" type="button" aria-label="Destaque anterior">‹</button><div class="dots" id="dots"></div><button id="cn" type="button" aria-label="Próximo destaque">›</button></div>
+</div>
+</div>
+</section>
+
+<main class="px">
+<div class="wrap">
+<div id="pList" class="pg on">
+<div class="head"><h2 id="ttl">Todas as ofertas</h2><label for="ord">Ordenar<select id="ord"><option value="d">Maior desconto</option><option value="p">Menor preço</option><option value="P">Maior preço</option></select></label></div>
+<p class="lead" id="lead" hidden></p>
+<div class="grid" id="grid"></div>
+</div>
+<section id="pMontar" class="pg" aria-labelledby="hMontar"></section>
+<section id="pJogos" class="pg" aria-labelledby="hJogos"></section>
+<section id="pCupons" class="pg" aria-labelledby="hCupons"></section>
+<div class="how">
+<div><b>Lojas confiáveis</b><p>KaBuM, Terabyte, Pichau, e Amazon ou Mercado Livre só com vendedor oficial.</p></div>
+<div><b>Duas vezes por dia</b><p>A lista é refeita de manhã e à noite. Ofertas acabam rápido.</p></div>
+<div><b>Preço real</b><p>Comparamos com o histórico, porque o preço "De" das lojas costuma ser inflado.</p></div>
+<div><b>Confira na loja</b><p>O preço é o do PIX no momento da busca e pode mudar.</p></div>
+</div>
+</div>
+</main>
+
+<dialog id="dlg"><button class="x" id="dx" type="button" aria-label="Fechar">×</button><div class="mq" id="mq"></div></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<footer class="px"><div class="wrap"><b>Caça Peças</b> · ofertas de hardware e setup gamer · não vendemos nada: os links levam às lojas · ilustrações genéricas por tipo de produto</div></footer>
+
+<script id="dados" type="application/json">
+__DADOS__
+</script>
+<script id="hist" type="application/json">__HIST__</script>
+<script>
+{
+const $=id=>document.getElementById(id);
+__ART__
+__EXTRA__
+let D={atualizado:'',ofertas:[]};
+try{D=JSON.parse($('dados').textContent)}catch(e){}
+const cats=[['processador','cpu','Processadores'],['placa-mae','mb','Placas-mãe'],['memoria','ram','Memórias'],['placa-de-video','gpu','Placas de vídeo'],['ssd','ssd','SSD e HD'],['fonte','psu','Fontes'],['gabinete','case','Gabinetes'],['cooler','cool','Coolers'],['monitor','mon','Monitores'],['mouse','mouse','Mouses'],['teclado','tec','Teclados'],['headset','fone','Headsets'],['cadeira','cad','Cadeiras'],['mousepad','pad','Mousepads'],['mesa','mesa','Mesas e suportes'],['led-decoracao','deco','LED e decoração'],['alexa','casa','Alexa e casa inteligente'],['outros','out','Outros']];
+const pcs=['cpu','mb','ram','gpu','ssd','psu','case','cool'];const quarto=['pad','mesa','deco','casa','cad'];
+const cname=Object.fromEntries(cats.map(c=>[c[1],c[2]]));
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const brl=v=>typeof v==='number'?v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'}):'';
+const safe=u=>/^https:\/\//.test(u||'')?esc(u):'#';
+const off=o=>o.antes>o.preco?Math.round((1-o.preco/o.antes)*100):0;
+const art=(c,sp)=>A[c]?A[c](sp):A.out();
+const pic=(o,sp)=>/^https:\/\//.test(o.img||'')?`<div class="ph has">${art(o.cat,sp)}<img src="${esc(o.img)}" alt="${esc(o.nome)}" loading="lazy" decoding="async" referrerpolicy="no-referrer" onerror="this.parentNode.classList.remove('has')"></div>`:art(o.cat,sp);
+const motion=!matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer: fine)').matches;
+const L=(D.ofertas||[]).filter(o=>cname[o.cat]&&typeof o.preco==='number').map((o,i)=>Object.assign({},o,{k:i}));
+let favs=[];try{favs=JSON.parse(localStorage.getItem('cp-favs')||'[]')}catch(e){}
+const isFav=o=>favs.includes(o.url+'|'+o.nome);
+const saveFavs=()=>{try{localStorage.setItem('cp-favs',JSON.stringify(favs))}catch(e){}};
+const ls=(k,v)=>{try{if(v===undefined)return JSON.parse(localStorage.getItem(k)||'null');localStorage.setItem(k,JSON.stringify(v))}catch(e){return null}};
+
+/* histórico de preço */
+let H={};try{H=JSON.parse($('hist').textContent)||{}}catch(e){}
+const hoje=D.data||new Date().toISOString().slice(0,10);
+const hs=o=>{const a=H[o.url];return Array.isArray(a)&&a.length?a:[[hoje,o.preco]]};
+const h30=o=>{const a=hs(o),lim=Date.parse(hoje)-30*864e5,r=a.filter(x=>Date.parse(x[0])>=lim);return r.length?r:a.slice(-1)};
+const minP=o=>Math.min(...h30(o).map(x=>x[1]));
+const fd=s=>s.slice(8,10)+'/'+s.slice(5,7);
+const isLow=o=>h30(o).length>=3&&o.preco<=minP(o);
+function chart(o,w,h,big){const a=h30(o);if(a.length<2)return'';const ps=a.map(x=>x[1]),mn=Math.min(...ps),mx=Math.max(...ps),r=mx-mn||1,pad=big?22:4;
+const pt=a.map((x,i)=>[pad+i/(a.length-1)*(w-pad*2),(big?14:4)+(1-(x[1]-mn)/r)*(h-(big?34:8))]);const d=pt.map((p,i)=>(i?'L':'M')+p[0].toFixed(1)+' '+p[1].toFixed(1)).join('');const l=pt[pt.length-1];
+return`<svg class="${big?'ch':''}" viewBox="0 0 ${w} ${h}" role="img" aria-label="Preço de ${brl(mx)} a ${brl(mn)} nos últimos 30 dias">${big?`<path d="${d}L${l[0]} ${h-20}L${pt[0][0]} ${h-20}Z" fill="var(--acc)" opacity=".12"/>`:''}<path d="${d}" fill="none" stroke="var(--acc)" stroke-width="${big?3:2.5}" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${l[0]}" cy="${l[1]}" r="${big?5:3.5}" fill="var(--acc)"/>${big?`<text x="${pad}" y="${h-4}" font-size="11" fill="currentColor" opacity=".6">${fd(a[0][0])}</text><text x="${w-pad}" y="${h-4}" font-size="11" fill="currentColor" opacity=".6" text-anchor="end">${fd(a[a.length-1][0])}</text>`:''}</svg>`}
+const histLine=o=>{const a=hs(o);return a.length<2?`<div class="hl">📉 preço acompanhado desde ${fd(a[0][0])}</div>`:`<div class="hl">${chart(o,90,24)}<span>menor em 30 dias: <b>${brl(minP(o))}</b></span></div>`};
+
+/* alertas de preço (ficam neste navegador) */
+let AL=ls('cp-alertas')||{};
+const alv=o=>AL[o.url];const hit=o=>!!alv(o)&&o.preco<=alv(o);
+const saveAL=()=>ls('cp-alertas',AL);
+
+/* mesmo produto em várias lojas */
+const nk=s=>String(s||'').toLowerCase().normalize('NFD').replace(/[^a-z0-9]/g,'');
+const mk=o=>o.modelo?o.cat+'|'+nk(o.modelo):null;
+const G={};L.forEach(o=>{const k=mk(o);if(k)(G[k]=G[k]||[]).push(o)});
+const grp=o=>{const k=mk(o);return k&&G[k].length>1?G[k].slice().sort((a,b)=>a.preco-b.preco):[]};
+const qOf=o=>(o.modelo||o.nome.replace(/\(.*?\)/g,'').split(' ').slice(0,5).join(' ')).trim();
+const buscas=o=>{const q=qOf(o),e=encodeURIComponent(q);return[['KaBuM!','https://www.kabum.com.br/busca/'+encodeURIComponent(q.toLowerCase().replace(/\s+/g,'-'))],['Terabyte','https://www.terabyteshop.com.br/busca?str='+e],['Pichau','https://www.pichau.com.br/search?q='+e],['Amazon','https://www.amazon.com.br/s?k='+e],['Mercado Livre','https://lista.mercadolivre.com.br/'+encodeURIComponent(q.toLowerCase().replace(/\s+/g,'-'))]].filter(x=>!o.loja.startsWith(x[0]))};
+
+/* compartilhar */
+const site=location.protocol==='https:'&&!/claude/.test(location.hostname)?location.origin+location.pathname:'https://nunessof.github.io/caca-pecas/';
+const waTxt=o=>`🔥 ${o.nome} por ${brl(o.preco)}${off(o)?' (-'+off(o)+'%)':''} na ${o.loja}\n${o.url}\n\nAchei no Caça Peças: ${site}`;
+const wa=t=>'https://wa.me/?text='+encodeURIComponent(t);
+const waIco='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2s.2-1.1.1-1.2l-.4-.3z"/></svg>';
+
+/* contadores */
+const count=(el,to,suf='')=>{if(!motion){el.textContent=to+suf;return}const t0=performance.now();const f=t=>{const p=Math.min(1,(t-t0)/1200);el.textContent=Math.round(to*(1-(1-p)**3))+suf;if(p<1)requestAnimationFrame(f)};requestAnimationFrame(f)};
+count($('sN'),L.length);count($('sO'),L.filter(o=>o.selo==='otimo').length);count($('sM'),Math.max(0,...L.map(off)),'%');
+$('upd').textContent=D.atualizado||'agora';
+
+/* faixa */
+const tk=[...L].sort((a,b)=>off(b)-off(a)).slice(0,12).map(o=>`<a href="${safe(o.url)}" target="_blank" rel="noopener">🔥 ${esc(o.nome)} · ${brl(o.preco)}${off(o)?' (-'+off(o)+'%)':''}</a>`).join('');
+$('tick').innerHTML=`<div>${tk}${tk}</div>`;
+
+/* peças flutuando */
+const fl=[['gpu',4,'3%','8%',260,6],['mon',-3,'72%','4%',240,8],['cool',5,'84%','52%',190,7],['mouse',-5,'46%','70%',150,5],['ram',3,'22%','74%',220,9]];
+$('fls').innerHTML=fl.map(([c,d,x,y,w,t])=>`<div class="fl" style="left:${x};top:${y};width:${w}px;--d:${d};--t:${t}s">${art(c,motion)}</div>`).join('');
+const hero=$('hero');
+if(fine&&motion)hero.addEventListener('pointermove',e=>{const r=hero.getBoundingClientRect();const x=e.clientX-r.left,y=e.clientY-r.top;
+hero.style.setProperty('--sx',x+'px');hero.style.setProperty('--sy',y+'px');hero.style.setProperty('--mx',((x/r.width)-.5)*6);hero.style.setProperty('--my',((y/r.height)-.5)*6)});
+
+/* destaques */
+const top=[...L].sort((a,b)=>(b.selo==='otimo')-(a.selo==='otimo')||off(b)-off(a)).slice(0,5);
+const car=$('car');
+car.innerHTML=top.map((o,i)=>`<article class="slide" data-k="${o.k}">${pic(o,motion)}<div><span class="tg">${o.selo==='otimo'?'Preço ótimo':'-'+off(o)+'%'}</span><h2>${esc(o.nome)}</h2><div class="lj">${esc(cname[o.cat])} · ${esc(o.loja)}</div><div class="pz">${brl(o.preco)}</div>${o.antes>o.preco?`<s>${brl(o.antes)}</s> <b>-${off(o)}%</b>`:''}<div><a class="go" href="${safe(o.url)}" target="_blank" rel="noopener">Ver oferta →</a></div></div></article>`).join('');
+$('dots').innerHTML=top.map(()=>'<i><b></b></i>').join('');
+let ci=0,timer=null;
+const slides=[...car.querySelectorAll('.slide')];
+function go(i,user){ci=(i+slides.length)%slides.length;const s=slides[ci];car.scrollTo({left:s.offsetLeft-car.offsetLeft,behavior:motion?'smooth':'auto'});
+[...$('dots').children].forEach((d,k)=>{d.className=k<ci?'done':k===ci?'':'';void d.offsetWidth;if(k===ci&&motion)d.className='run'});
+clearTimeout(timer);if(motion)timer=setTimeout(()=>go(ci+1),5000)}
+let paused=false;
+car.addEventListener('pointerenter',()=>{paused=true;clearTimeout(timer);$('cw').classList.add('paused')});
+car.addEventListener('pointerleave',()=>{paused=false;$('cw').classList.remove('paused');if(motion)timer=setTimeout(()=>go(ci+1),2500)});
+$('cp').addEventListener('click',()=>go(ci-1,1));$('cn').addEventListener('click',()=>go(ci+1,1));
+car.tabIndex=0;car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(ci+1,1);if(e.key==='ArrowLeft')go(ci-1,1)});
+if(slides.length)go(0);
+
+/* inclinação 3D */
+function tilt(el,max){if(!fine||!motion)return;
+el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();const px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
+el.style.transform=`rotateX(${(.5-py)*max}deg) rotateY(${(px-.5)*max}deg) translateY(-4px)`;el.style.setProperty('--gx',px*100+'%');el.style.setProperty('--gy',py*100+'%')});
+el.addEventListener('pointerleave',()=>{el.style.transform=''})}
+slides.forEach(s=>tilt(s,6));
+
+/* navegação */
+const has=c=>L.some(o=>o.cat===c);
+const vname=v=>({todas:'Todas as ofertas',montar:'Monte seu PC',pecas:'Peças do PC',perifericos:'Periféricos e setup',quarto:'Quarto gamer',jogos:'Jogos',cupons:'Cupons',favoritos:'Favoritos',alertas:'Alertas'})[v]||(cats.find(c=>c[0]===v)||[])[2]||'Todas as ofertas';
+function navHTML(){const nh=L.filter(hit).length,cnt=c=>L.filter(o=>o.cat===c).length,A=(h,t,b='')=>`<a href="#${h}">${t}${b}</a>`;
+return`<div class="mg"><h5>Principal</h5>${A('todas','🏠 Todas as ofertas',`<b>${L.length}</b>`)}${A('montar','🧩 Monte seu PC')}${A('jogos','🎮 Jogos',`<b>${(D.jogos||[]).length}</b>`)}${A('cupons','🎟️ Cupons',`<b>${(D.cupons||[]).length}</b>`)}${A('favoritos','♥ Favoritos',`<b>${L.filter(isFav).length}</b>`)}${A('alertas','🔔 Alertas',`<b${nh?' class="y"':''}>${nh||L.filter(o=>alv(o)).length}</b>`)}</div>
+<div class="mg"><h5>Seções</h5>${A('pecas','🖥️ Peças do PC')}${A('perifericos','🖱️ Periféricos e setup')}${A('quarto','🛋️ Quarto gamer')}</div>
+<div class="mg"><h5>Peças</h5>${cats.filter(c=>pcs.includes(c[1])&&has(c[1])).map(c=>A(c[0],c[2],`<b>${cnt(c[1])}</b>`)).join('')}</div>
+<div class="mg"><h5>Setup e quarto</h5>${cats.filter(c=>!pcs.includes(c[1])&&has(c[1])).map(c=>A(c[0],c[2],`<b>${cnt(c[1])}</b>`)).join('')}</div>`}
+let view='todas';
+const pages={montar:'pMontar',jogos:'pJogos',cupons:'pCupons'};
+const views=['todas','pecas','perifericos','quarto','favoritos','alertas',...Object.keys(pages),...cats.map(c=>c[0])];
+const nv=$('nav'),mb=$('mb'),mp=$('mp');
+function markNav(){nv.innerHTML=navHTML();nv.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+view));$('mbL').textContent=vname(view)}
+function setMenu(o){mp.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);if(o)(nv.querySelector('a.on')||nv.querySelector('a'))?.focus({preventScroll:true})}
+mb.addEventListener('click',()=>setMenu(!mp.classList.contains('open')));
+document.addEventListener('click',e=>{if(mp.classList.contains('open')&&!mp.contains(e.target)&&!mb.contains(e.target))setMenu(false)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&mp.classList.contains('open')){setMenu(false);mb.focus()}});
+nv.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+function route(){const h=location.hash.slice(1);view=views.includes(h)?h:'todas';markNav();
+const pg=pages[view]||'pList';document.querySelectorAll('main .pg').forEach(s=>s.classList.toggle('on',s.id===pg));
+if(view==='montar')drawMontar();else if(view==='jogos')drawJogos();else if(view==='cupons')drawCupons();else draw()}
+function list(){const q=$('q').value.trim().toLowerCase();const c=cats.find(x=>x[0]===view);
+let l=L.filter(o=>view==='todas'||(view==='pecas'?pcs.includes(o.cat):view==='perifericos'?!pcs.includes(o.cat):view==='quarto'?quarto.includes(o.cat):view==='favoritos'?isFav(o):view==='alertas'?!!alv(o):c&&o.cat===c[1]));
+if(q)l=l.filter(o=>(o.nome+' '+cname[o.cat]+' '+o.loja+' '+(o.nota||'')).toLowerCase().includes(q));
+const s=$('ord').value;return l.sort((a,b)=>s==='p'?a.preco-b.preco:s==='P'?b.preco-a.preco:off(b)-off(a))}
+function draw(){const l=list(),q=$('q').value.trim(),c=cats.find(x=>x[0]===view);
+$('ttl').textContent=(q?'Busca: '+q+' · ':'')+({todas:'Todas as ofertas',pecas:'Peças do PC',perifericos:'Periféricos e setup',quarto:'Quarto gamer',favoritos:'Seus favoritos',alertas:'Seus alertas de preço'}[view]||c[2]);
+$('lead').hidden=view!=='alertas';$('lead').textContent='Os alertas ficam guardados neste navegador. Quando o preço de uma oferta chegar no valor que você escolheu, ela fica amarela e o site avisa assim que você abrir.';
+$('grid').innerHTML=l.length?l.map((o,i)=>`<article class="card${hit(o)?' hit':''}" style="--i:${Math.min(i,14)}" data-k="${o.k}"><div class="gl"></div><div class="im" role="button" tabindex="0" aria-label="Ver detalhes de ${esc(o.nome)}">${pic(o,false)}</div>${off(o)?`<span class="off">-${off(o)}%</span>`:''}<button class="fav${isFav(o)?' on':''}" type="button" aria-label="Favoritar" aria-pressed="${isFav(o)}">${isFav(o)?'♥':'♡'}</button>
+<h3>${esc(o.nome)}</h3><div class="ln"><span class="pz">${brl(o.preco)}</span>${o.antes>o.preco?`<s>${brl(o.antes)}</s>`:''}</div>
+<div class="lj">${esc(o.loja)}<span class="pill">${esc(cname[o.cat])}</span>${o.selo==='otimo'?'<span class="pill ok">preço ótimo</span>':''}${isLow(o)?'<span class="pill low">menor preço em 30 dias</span>':''}${hit(o)?'<span class="pill hit">🔔 chegou no seu preço</span>':''}${grp(o).length?`<span class="pill lj2">${grp(o)[0]===o?'mais barato de ':'em '}${grp(o).length} lojas</span>`:''}</div>${o.nota?`<div class="nt">${esc(o.nota)}</div>`:''}
+${histLine(o)}
+<div class="acts"><a class="v" href="${safe(o.url)}" target="_blank" rel="noopener">Ver na loja</a><button class="ib al${alv(o)?' on':''}" type="button" aria-label="${alv(o)?'Alerta em '+brl(alv(o)):'Criar alerta de preço'}" title="Alerta de preço">🔔</button><a class="ib wa" href="${wa(waTxt(o))}" target="_blank" rel="noopener" aria-label="Compartilhar no WhatsApp" title="Mandar no WhatsApp">${waIco}</a></div></article>`).join(''):`<div class="empty">${view==='favoritos'?'Toque no ♡ de uma oferta para guardar aqui.':view==='alertas'?'Abra uma oferta e toque em 🔔 para dizer quanto quer pagar. Quando o preço chegar lá, ela aparece aqui em destaque.':'Nenhuma oferta aqui agora. A próxima atualização pode trazer.'}</div>`;
+document.querySelectorAll('#grid .card').forEach(c=>tilt(c,10))}
+
+/* favoritos, detalhes */
+let tt;const toast=m=>{$('toast').textContent=m;$('toast').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('on'),1800)};
+function openQ(o){$('mq').innerHTML=`${pic(o,motion)}<div><span class="pill">${esc(cname[o.cat])}</span>${o.selo==='otimo'?' <span class="pill ok">preço ótimo</span>':''}<h2>${esc(o.nome)}</h2><div style="color:var(--mut)">${esc(o.loja)}${o.nota?' · '+esc(o.nota):''}</div><div class="pz">${brl(o.preco)}</div>${o.antes>o.preco?`<s>${brl(o.antes)}</s> <b>-${off(o)}%</b>`:''}<div><a class="go" href="${safe(o.url)}" target="_blank" rel="noopener">Ver na loja →</a></div></div>
+<div class="mx">
+<div><h4>📉 Histórico de preço</h4>${h30(o).length>1?chart(o,320,110,true)+`<small>Menor preço em 30 dias: <b>${brl(minP(o))}</b>${isLow(o)?' · está no menor agora!':''}</small>`:`<small>Comecei a acompanhar este preço em ${fd(hs(o)[0][0])}. O gráfico aparece a partir da próxima atualização.</small>`}</div>
+<div><h4>🔔 Alerta de preço</h4><form id="fal"><label for="alv">Me avise quando chegar a R$</label><input id="alv" type="number" inputmode="decimal" min="1" step="0.01" value="${alv(o)||Math.floor(o.preco*.9)}"><button class="go" style="margin:0" type="submit">${alv(o)?'Mudar':'Criar alerta'}</button>${alv(o)?'<button class="btn2" type="button" id="alx">Remover</button>':''}</form><small>${hit(o)?'🎉 Já chegou no seu preço!':alv(o)?'Alerta ativo em '+brl(alv(o))+'.':'O aviso aparece neste navegador quando você abrir o site.'}</small></div>
+<div><h4>🏪 Comparar lojas</h4>${grp(o).length?`<ul>${grp(o).map(x=>`<li><a href="${safe(x.url)}" target="_blank" rel="noopener"><span>${esc(x.loja)}${x===grp(o)[0]?' 🏆':''}</span><b>${brl(x.preco)}</b></a></li>`).join('')}</ul>`:'<small style="margin:0 0 4px">Só achamos esta oferta por enquanto. Procure o mesmo produto em:</small>'}<div class="lk">${buscas(o).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></div>
+<div><h4>📤 Compartilhar</h4><div class="btns"><a class="btn2" href="${wa(waTxt(o))}" target="_blank" rel="noopener" style="color:#25d366">${waIco.replace('<svg','<svg width="20" height="20"')} WhatsApp</a>${navigator.share?'<button class="btn2" type="button" id="shr">Outros apps</button>':''}<button class="btn2" type="button" id="cpl">Copiar link</button>${pcs.includes(o.cat)?'<button class="btn2" type="button" id="tob">🧩 Pôr no montador</button>':''}</div></div>
+</div>`;
+const d=$('dlg');if(d.showModal)d.showModal();else d.setAttribute('open','');
+$('fal').addEventListener('submit',e=>{e.preventDefault();const v=parseFloat($('alv').value);if(!(v>0))return;AL[o.url]=v;saveAL();toast(o.preco<=v?'🎉 Esse já está no seu preço!':'🔔 Alerta criado: '+brl(v));refresh();openQ(o)});
+$('alx')?.addEventListener('click',()=>{delete AL[o.url];saveAL();toast('Alerta removido');refresh();openQ(o)});
+$('shr')?.addEventListener('click',()=>navigator.share({title:o.nome,text:waTxt(o)}).catch(()=>{}));
+$('cpl').addEventListener('click',()=>navigator.clipboard?.writeText(o.url).then(()=>toast('Link copiado')).catch(()=>{}));
+$('tob')?.addEventListener('click',()=>{B[o.cat]=o.url+'|'+o.nome;saveB();toast('🧩 Colocado no montador');$('dlg').close();location.hash='montar'})}
+function refresh(){markNav();if(!pages[view])draw()}
+$('dx').addEventListener('click',()=>$('dlg').close());
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('grid').addEventListener('click',e=>{const card=e.target.closest('.card');if(!card)return;const o=L[+card.dataset.k];
+const f=e.target.closest('.fav');if(f){const id=o.url+'|'+o.nome;const on=!favs.includes(id);favs=on?[...favs,id]:favs.filter(x=>x!==id);saveFavs();
+f.classList.toggle('on',on);f.textContent=on?'♥':'♡';f.setAttribute('aria-pressed',on);f.classList.remove('pop');void f.offsetWidth;f.classList.add('pop');
+toast(on?'Salvo nos favoritos':'Removido dos favoritos');markNav();if(view==='favoritos'&&!on)draw();return}
+if(e.target.closest('.al')){openQ(o);setTimeout(()=>{$('alv')?.focus();$('alv')?.select()},80);return}
+if(e.target.closest('.im'))openQ(o)});
+$('grid').addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.im')){e.preventDefault();openQ(L[+e.target.closest('.card').dataset.k])}});
+car.addEventListener('click',e=>{if(e.target.closest('.art,.ph')){const s=e.target.closest('.slide');openQ(L[+s.dataset.k])}});
+
+/* montador de PC */
+const SL=[['cpu','Processador'],['mb','Placa-mãe'],['ram','Memória'],['gpu','Placa de vídeo'],['ssd','SSD'],['psu','Fonte'],['case','Gabinete'],['cool','Cooler']];
+let B=ls('cp-build')||{};const saveB=()=>ls('cp-build',B);
+const idOf=o=>o.url+'|'+o.nome;
+const pick=c=>B[c]&&B[c]!=='tenho'?L.find(o=>o.cat===c&&idOf(o)===B[c])||null:null;
+const txt=o=>(o.nome+' '+(o.nota||'')+' '+(o.modelo||'')).toLowerCase();
+function sock(o){const s=txt(o);if(/intel|core i\d|core ultra|lga ?1[78]\d\d|\b[bhz][67][69]0m?\b|\bh610/.test(s))return'Intel';
+if(o.cat==='mb'){if(/b550|b450|a520|x570|a320|b350|x470|\bam4\b/.test(s))return'AM4';if(/b650|x670|a620|b850|x870|b840|\bam5\b/.test(s))return'AM5'}
+if(o.cat==='cpu'){const m=s.match(/ryzen\s*\d\s*(\d)\d{2,3}/);if(m)return'345'.includes(m[1])?'AM4':'AM5';if(/\bam4\b/.test(s))return'AM4';if(/\bam5\b/.test(s))return'AM5'}return null}
+function ddr(o){const s=txt(o);if(/ddr5/.test(s))return 5;if(/ddr4/.test(s))return 4;const k=sock(o);return o.cat==='mb'?(k==='AM4'?4:k==='AM5'?5:null):null}
+function form(o){const s=txt(o);if(/mini-?itx|\bitx\b/.test(s))return'ITX';if(/m-?atx|matx|micro-?atx|\b[abxhz]\d{2,3}m\b|\b[abxhz]\d{2,3}m-/.test(s))return'mATX';if(/\batx\b/.test(s))return'ATX';return null}
+const caseATX=o=>/(^|[^m-])atx/.test(txt(o).replace(/m-?atx|matx|micro-?atx/g,''));
+const noIgpu=o=>{const s=txt(o),k=sock(o);if(/\d{4,5}f\b/.test(s))return true;if(k==='AM4')return!/\d{4}g/.test(s);return false};
+const watts=o=>{const m=txt(o).match(/(\d{3,4})\s*w\b/);return m?+m[1]:null};
+const needW=o=>/rtx\s*50[789]0|rtx\s*40[789]0|rx\s*(79|78|90)\d0/.test(txt(o))?750:550;
+function checks(){const P=Object.fromEntries(SL.map(([c])=>[c,pick(c)])),r=[],bad=new Set(),warn=new Set(),have=c=>P[c]||B[c]==='tenho';
+const add=(k,t,cs=[])=>{r.push([k,t]);cs.forEach(c=>(k==='bad'?bad:k==='warn'?warn:new Set()).add(c))};
+if(P.cpu&&P.mb){const a=sock(P.cpu),b=sock(P.mb);if(a&&b)a===b?add('ok',`Processador e placa-mãe usam o mesmo soquete (${a}).`):add('bad',`Não encaixa: o processador é ${a} e a placa-mãe é ${b}.`,['cpu','mb'])}
+if(P.ram&&P.mb){const a=ddr(P.ram),b=ddr(P.mb);if(a&&b)a===b?add('ok',`Memória DDR${a} combina com a placa-mãe.`):add('bad',`A memória é DDR${a}, mas a placa-mãe usa DDR${b}.`,['ram','mb'])}
+if(P.mb&&P.case){const f=form(P.mb);if(f==='ATX'&&!caseATX(P.case))add('bad','A placa-mãe é ATX e esse gabinete só aceita M-ATX.',['mb','case']);else if(f)add('ok',`O gabinete aceita placa ${f}.`)}
+if(P.cpu&&!have('gpu')&&noIgpu(P.cpu))add('warn','Esse processador não tem vídeo integrado: você vai precisar de uma placa de vídeo para ter imagem.',['gpu']);
+if(P.psu&&P.gpu){const w=watts(P.psu),n=needW(P.gpu);if(w)w>=n?add('ok',`A fonte de ${w}W dá conta dessa placa de vídeo.`):add('warn',`Para essa placa de vídeo, o ideal é uma fonte de ${n}W ou mais.`,['psu'])}
+else if(P.gpu&&!have('psu'))add('warn',`Escolha uma fonte de pelo menos ${needW(P.gpu)}W, de marca boa.`,['psu']);
+if(P.cool&&P.cpu)add('ok',`Confira na página do cooler se ele tem suporte ao soquete ${sock(P.cpu)||'do processador'}.`);
+const falta=SL.filter(([c])=>!have(c)&&!(c==='gpu'&&P.cpu&&!noIgpu(P.cpu))&&!(c==='cool')).map(x=>x[1].toLowerCase());
+if(falta.length)add('warn','Ainda falta: '+falta.join(', ')+'.');
+if(!r.length)add('warn','Escolha as peças ao lado e eu confiro se tudo encaixa.');
+return{r,bad,warn,P}}
+function drawMontar(){const el=$('pMontar');
+el.innerHTML=`<div class="head"><h2 id="hMontar">Monte seu PC</h2></div><p class="lead">Escolha as peças entre as ofertas de hoje. O site soma tudo, compara com o seu orçamento e confere se as peças encaixam. Fica salvo neste navegador.</p>
+<div class="mt"><div id="slots">${SL.map(([c,n])=>{const opts=L.filter(o=>o.cat===c).sort((a,b)=>a.preco-b.preco);return`<div class="slot" data-c="${c}"><div class="th" id="th-${c}"></div><div><label for="s-${c}">${n}</label><select id="s-${c}" data-c="${c}"><option value="">Ainda não escolhi</option><option value="tenho">Já tenho / não preciso</option>${opts.map(o=>`<option value="${esc(idOf(o))}">${esc(o.nome)} · ${brl(o.preco)} · ${esc(o.loja)}</option>`).join('')}</select></div><b id="pz-${c}">—</b></div>`}).join('')}</div>
+<aside class="side" aria-live="polite"><h3>Seu PC</h3><div class="tot" id="mTot">R$ 0</div><label for="orc">Orçamento R$<input id="orc" type="number" inputmode="numeric" min="0" step="50" value="${ls('cp-orc')||2500}"></label><div class="bud" id="bud"><i></i></div><div id="mRest" style="color:var(--mut);font-size:15px"></div><ul class="chk" id="chk"></ul><div class="btns"><a class="btn2" id="mWa" target="_blank" rel="noopener" style="color:#25d366">${waIco.replace('<svg','<svg width="20" height="20"')} Mandar lista</a><button class="btn2" type="button" id="mClr">Limpar</button></div></aside></div>`;
+SL.forEach(([c])=>{$('s-'+c).value=B[c]&&( B[c]==='tenho'||pick(c))?B[c]:''});
+el.querySelectorAll('select').forEach(s=>s.addEventListener('change',()=>{B[s.dataset.c]=s.value;saveB();sideM()}));
+$('orc').addEventListener('input',()=>{ls('cp-orc',+$('orc').value||0);sideM()});
+$('mClr').addEventListener('click',()=>{B={};saveB();drawMontar()});
+sideM()}
+function sideM(){const{r,bad,warn,P}=checks();let tot=0;
+SL.forEach(([c])=>{const p=P[c];tot+=p?p.preco:0;$('th-'+c).innerHTML=p?pic(p,false):art(c,false);$('pz-'+c).textContent=p?brl(p.preco):B[c]==='tenho'?'✓':'—';
+const sl=$('th-'+c).parentNode;sl.classList.toggle('bad',bad.has(c));sl.classList.toggle('warn',!bad.has(c)&&warn.has(c)&&!!B[c])});
+const orc=+$('orc').value||0;$('mTot').textContent=brl(tot);const pct=orc?Math.min(100,tot/orc*100):0;
+$('bud').classList.toggle('over',orc&&tot>orc);requestAnimationFrame(()=>$('bud').firstChild.style.width=pct+'%');
+$('mRest').textContent=!orc?'':tot>orc?`Passou ${brl(tot-orc)} do orçamento`:`Sobram ${brl(orc-tot)} do orçamento`;
+$('chk').innerHTML=r.map(([k,t])=>`<li class="${k}"><i>${k==='ok'?'✓':k==='bad'?'✕':'!'}</i><span>${esc(t)}</span></li>`).join('');
+const lst=SL.filter(([c])=>P[c]).map(([c,n])=>`• ${n}: ${P[c].nome} — ${brl(P[c].preco)} (${P[c].loja})`).join('\n');
+$('mWa').href=wa(`🧩 Meu PC no Caça Peças\n${lst||'(ainda escolhendo)'}\n\nTotal: ${brl(tot)}\n${site}#montar`)}
+
+/* jogos */
+function drawJogos(){const J=(D.jogos||[]).filter(j=>j&&j.nome);const g=(j,i)=>`<a class="game" style="--i:${i}" href="${safe(j.url)}" target="_blank" rel="noopener"><div class="gi">${/^https:/.test(j.img||'')?`<img src="${esc(j.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</div>${j.embreve?`<span class="free soon">GRÁTIS a partir de ${esc(j.embreve)}</span>`:j.gratis?'<span class="free">GRÁTIS</span>':j.antes>j.preco?`<span class="off">-${off(j)}%</span>`:''}<h3>${esc(j.nome)}</h3><div class="ln">${j.gratis||j.embreve?'<span class="pz">R$ 0</span>':`<span class="pz">${brl(j.preco)}</span>`}${j.antes>j.preco?`<s>${brl(j.antes)}</s>`:''}</div><div class="lj">${esc(j.loja)}${j.ate?' · até '+esc(j.ate):''}</div></a>`;
+const fr=J.filter(j=>j.gratis||j.embreve),pr=J.filter(j=>!j.gratis&&!j.embreve).sort((a,b)=>off(b)-off(a));
+$('pJogos').innerHTML=`<div class="head"><h2 id="hJogos">Jogos grátis e em promoção</h2></div><p class="lead">Jogos grátis para resgatar e os maiores descontos de PC na Epic Games e na Steam. Resgate os grátis antes da data: depois, o jogo fica seu para sempre.</p>
+${fr.length?`<h3 class="sub2">🎁 Grátis</h3><div class="gg">${fr.map(g).join('')}</div>`:''}${pr.length?`<h3 class="sub2">💸 Em promoção</h3><div class="gg">${pr.map(g).join('')}</div>`:''}${J.length?'':'<div class="empty">Nenhum jogo agora. A próxima atualização pode trazer.</div>'}`}
+
+/* cupons */
+function drawCupons(){const C=(D.cupons||[]).filter(c=>c&&c.codigo);
+$('pCupons').innerHTML=`<div class="head"><h2 id="hCupons">Cupons de desconto</h2></div><p class="lead">Copie o código e cole no carrinho da loja. Leia as regras: muitos cupons valem só para alguns produtos ou para a primeira compra.</p>
+<div class="cg">${C.length?C.map(c=>`<div class="cup"><h3>${esc(c.loja)}</h3><b style="font-size:18px">${esc(c.desc)}</b><div class="code"><span>${esc(c.codigo)}</span><button type="button" data-c="${esc(c.codigo)}">Copiar</button></div>${c.regras?`<p>${esc(c.regras)}</p>`:''}${c.ate?`<p>Válido até ${esc(c.ate)}</p>`:''}${c.url?`<a class="btn2" href="${safe(c.url)}" target="_blank" rel="noopener" style="align-self:flex-start">Ir para a loja ↗</a>`:''}</div>`).join(''):'<div class="empty">Nenhum cupom bom agora. A próxima atualização pode trazer.</div>'}</div>`;
+$('pCupons').querySelectorAll('[data-c]').forEach(b=>b.addEventListener('click',()=>{const done=()=>{b.textContent='Copiado ✓';toast('Cupom '+b.dataset.c+' copiado');setTimeout(()=>b.textContent='Copiar',1800)};navigator.clipboard?navigator.clipboard.writeText(b.dataset.c).then(done,done):done()}))}
+
+/* instalar como aplicativo */
+let dp=null;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;$('inst').hidden=false});
+$('inst').addEventListener('click',async()=>{if(!dp)return;dp.prompt();try{await dp.userChoice}catch(e){}dp=null;$('inst').hidden=true});
+addEventListener('appinstalled',()=>{$('inst').hidden=true;toast('📱 App instalado!')});
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+/* barra de progresso */
+addEventListener('scroll',()=>{const h=document.documentElement;$('prog').style.transform=`scaleX(${h.scrollTop/Math.max(1,h.scrollHeight-h.clientHeight)})`},{passive:true});
+addEventListener('hashchange',()=>{route();document.querySelector('main').scrollIntoView({behavior:motion?'smooth':'auto'})});
+$('q').addEventListener('input',()=>{if(pages[view]){location.hash='todas';return}draw()});$('ord').addEventListener('change',draw);
+route();
+{const n=L.filter(hit).length;if(n)setTimeout(()=>toast(`🔔 ${n} ${n>1?'ofertas chegaram':'oferta chegou'} no preço que você queria!`),1200)}
+}
+</script>
+</body>
+</html>

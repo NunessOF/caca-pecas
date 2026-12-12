@@ -209,7 +209,11 @@ dialog::backdrop{background:rgba(5,10,18,.7);backdrop-filter:blur(4px)}
 .mq h2{font-size:clamp(24px,3vw,32px);margin:8px 0 4px}
 .mq .pz{font-family:"Archivo",Inter,sans-serif;font-size:44px;font-weight:700;line-height:1;margin-top:10px}
 .mq s{color:var(--mut)}
-.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(0,0,0,.55);color:#fff;font-size:22px}
+.dtop{position:sticky;top:0;z-index:5;height:0;display:flex;justify-content:space-between;align-items:flex-start;padding:0 12px;pointer-events:none}
+.dtop button{pointer-events:auto;margin-top:12px;border:0;color:#fff;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);cursor:pointer}
+.x{width:44px;height:44px;border-radius:50%;font-size:22px;margin-left:auto}
+.vb{display:none;height:44px;padding:0 16px;border-radius:999px;font:600 16px Inter,sans-serif}
+@media(max-width:700px){.vb{display:block}.x{display:none}}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:14px;font-weight:600;z-index:30;transition:transform .4s cubic-bezier(.2,1.4,.4,1)}
 .toast.on{transform:translate(-50%,0)}
 .how{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px;margin-top:clamp(30px,5vw,60px)}
@@ -319,7 +323,7 @@ footer b{color:#fff}
 </div>
 </main>
 
-<dialog id="dlg"><button class="x" id="dx" type="button" aria-label="Fechar">×</button><div class="mq" id="mq"></div></dialog>
+<dialog id="dlg"><div class="dtop"><button class="vb" id="dv" type="button">← Voltar</button><button class="x" id="dx" type="button" aria-label="Fechar">×</button></div><div class="mq" id="mq"></div></dialog>
 <div class="toast" id="toast" role="status"></div>
 
 <footer class="px"><div class="wrap"><b>Caça Peças</b> · ofertas de hardware e setup gamer · não vendemos nada: os links levam às lojas · ilustrações genéricas por tipo de produto</div></footer>
@@ -468,15 +472,22 @@ function openQ(o){$('mq').innerHTML=`${pic(o,motion)}<div><span class="pill">${e
 <div><h4>🏪 Comparar lojas</h4>${grp(o).length?`<ul>${grp(o).map(x=>`<li><a href="${safe(x.url)}" target="_blank" rel="noopener"><span>${esc(x.loja)}${x===grp(o)[0]?' 🏆':''}</span><b>${brl(x.preco)}</b></a></li>`).join('')}</ul>`:'<small style="margin:0 0 4px">Só achamos esta oferta por enquanto. Procure o mesmo produto em:</small>'}<div class="lk">${buscas(o).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></div>
 <div><h4>📤 Compartilhar</h4><div class="btns"><a class="btn2" href="${wa(waTxt(o))}" target="_blank" rel="noopener" style="color:#25d366">${waIco.replace('<svg','<svg width="20" height="20"')} WhatsApp</a>${navigator.share?'<button class="btn2" type="button" id="shr">Outros apps</button>':''}<button class="btn2" type="button" id="cpl">Copiar link</button>${pcs.includes(o.cat)?'<button class="btn2" type="button" id="tob">🧩 Pôr no montador</button>':''}</div></div>
 </div>`;
-const d=$('dlg');if(d.showModal)d.showModal();else d.setAttribute('open','');
+abrirDlg();
 $('fal').addEventListener('submit',e=>{e.preventDefault();const v=parseFloat($('alv').value);if(!(v>0))return;AL[o.url]=v;saveAL();toast(o.preco<=v?'🎉 Esse já está no seu preço!':'🔔 Alerta criado: '+brl(v));refresh();openQ(o)});
 $('alx')?.addEventListener('click',()=>{delete AL[o.url];saveAL();toast('Alerta removido');refresh();openQ(o)});
 $('shr')?.addEventListener('click',()=>navigator.share({title:o.nome,text:waTxt(o)}).catch(()=>{}));
 $('cpl').addEventListener('click',()=>navigator.clipboard?.writeText(o.url).then(()=>toast('Link copiado')).catch(()=>{}));
-$('tob')?.addEventListener('click',()=>{B[o.cat]=o.url+'|'+o.nome;saveB();toast('🧩 Colocado no montador');$('dlg').close();location.hash='montar'})}
+$('tob')?.addEventListener('click',()=>{B[o.cat]=o.url+'|'+o.nome;saveB();toast('🧩 Colocado no montador');fecharDlg(()=>{location.hash='montar'})})}
+/* a janela ocupa um passo do histórico: o "voltar" do celular fecha a janela em vez de sair do site */
+let dlgHist=false,depois=null;
+function abrirDlg(){const d=$('dlg');if(d.open)return;if(d.showModal)d.showModal();else d.setAttribute('open','');try{history.pushState({dlg:1},'');dlgHist=true}catch(e){}}
+function fecharDlg(fn){const d=$('dlg');depois=fn||null;if(!d.open){const f=depois;depois=null;f&&f();return}if(d.close)d.close();else{d.removeAttribute('open');d.dispatchEvent(new Event('close'))}}
+$('dlg').addEventListener('close',()=>{if(dlgHist){dlgHist=false;history.back()}else{const f=depois;depois=null;f&&f()}});
+addEventListener('popstate',()=>{if(dlgHist){dlgHist=false;const d=$('dlg');if(d.open)fecharDlg();return}const f=depois;depois=null;f&&f()});
 function refresh(){markNav();if(!pages[view])draw()}
-$('dx').addEventListener('click',()=>$('dlg').close());
-$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))$('dlg').close()});
+$('dx').addEventListener('click',()=>fecharDlg());
+$('dv').addEventListener('click',()=>fecharDlg());
+$('dlg').addEventListener('click',e=>{if(e.target===$('dlg'))fecharDlg()});
 $('grid').addEventListener('click',e=>{const card=e.target.closest('.card');if(!card)return;const o=L[+card.dataset.k];
 const f=e.target.closest('.fav');if(f){const id=o.url+'|'+o.nome;const on=!favs.includes(id);favs=on?[...favs,id]:favs.filter(x=>x!==id);saveFavs();
 f.classList.toggle('on',on);f.textContent=on?'♥':'♡';f.setAttribute('aria-pressed',on);f.classList.remove('pop');void f.offsetWidth;f.classList.add('pop');

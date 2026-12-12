@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 às 00:13",
+ "atualizado": "12/12/2026 às 01:57",
  "ofertas": [
   {
    "cat": "cpu",
@@ -1111,16 +1111,6 @@
    "antes": 249,
    "url": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Red Dead Redemption",
-   "loja": "Steam",
-   "preco": 99.8,
-   "antes": 249.5,
-   "url": "https://store.steampowered.com/app/2668510",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_brazilian.jpg?t=1781132266",
    "gratis": false,
    "ate": "17/12"
   },

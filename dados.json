@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12/2026 às 22:27",
+ "atualizado": "12/12/2026 às 00:13",
  "ofertas": [
   {
    "cat": "cpu",
@@ -210,20 +210,6 @@
    "precisa": true,
    "selo": "",
    "nota": ""
-  },
-  {
-   "cat": "gpu",
-   "nome": "Gigabyte RTX 5060 Eagle OC Ice 8GB",
-   "modelo": "Gigabyte RTX 5060 Eagle OC Ice",
-   "loja": "KaBuM!",
-   "preco": 3799.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/777074/placa-de-video-gigabyte-rtx-5060-eagleoc-ice-8g-nvidia-geforce-8gb-gddr7-128bits-dlss-ray-tracing-gv-n5060eagleoc-ice-8gd",
-   "img": "https://images.kabum.com.br/produtos/fotos/777074/placa-de-video-gigabyte-rtx-5060-eagleoc-ice-8g-nvidia-geforce-8gb-gddr7-128bits-dlss-ray-tracing-gv-n5060eagleoc-ice-8gd_1747327590_original.jpg",
-   "serve": true,
-   "precisa": true,
-   "selo": "",
-   "nota": "cupom ZAFADINHO10: ~R$ 3.420"
   },
   {
    "cat": "ssd",
@@ -962,6 +948,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
    "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
+   "selo": "",
+   "nota": "campanha 12DO12",
+   "serve": true,
+   "precisa": true
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RTX 3060 12GB",
+   "modelo": "RTX 3060",
+   "loja": "KaBuM!",
+   "preco": 3599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
    "selo": "",
    "nota": "campanha 12DO12",
    "serve": true,

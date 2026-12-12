@@ -11,6 +11,7 @@ dados.jogos=dados.jogos||[];dados.cupons=dados.cupons||[];
 // histórico de preços
 const hoje=new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
 dados.data=hoje;
+dados.v=Date.now(); // carimbo: o site aberto compara com versao.json e se atualiza sozinho
 let H={};try{H=JSON.parse(fs.readFileSync(P('historico.json'),'utf8'))}catch(e){}
 for(const o of dados.ofertas){if(typeof o.preco!=='number'||!o.url)continue;const a=H[o.url]=H[o.url]||[];const u=a[a.length-1];
   if(u&&u[0]===hoje)u[1]=Math.min(u[1],o.preco);else a.push([hoje,o.preco])}
@@ -29,4 +30,5 @@ t=t.replace('__ART__',()=>a).replace('__EXTRA__',()=>fs.readFileSync(P('fonte','
    .replace('__DADOS__',()=>js(dados)).replace('__HIST__',()=>js(Hpag));
 fs.mkdirSync(P('publicar'),{recursive:true});
 fs.writeFileSync(P(process.argv[3]||path.join('publicar','index.html')),t);
+fs.writeFileSync(P('publicar','versao.json'),JSON.stringify({v:dados.v,atualizado:dados.atualizado||''}));
 console.log('ok',dados.ofertas.length,'ofertas,',dados.jogos.length,'jogos,',dados.cupons.length,'cupons');

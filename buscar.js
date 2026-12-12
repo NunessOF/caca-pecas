@@ -6,7 +6,8 @@
 const fs = require('fs'), path = require('path');
 const P = (...a) => path.join(__dirname, ...a);
 const ler = (f, d) => { try { return JSON.parse(fs.readFileSync(P(f), 'utf8')); } catch { return d; } };
-const UA = { 'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0 Safari/537.36', 'accept-language': 'pt-BR,pt;q=0.9' };
+// Identificação honesta do robô, com link para o projeto (recomendação do conselho).
+const UA = { 'user-agent': 'Mozilla/5.0 (compatible; CacaPecasBot/1.0; +https://github.com/NunessOF/caca-pecas)', 'accept-language': 'pt-BR,pt;q=0.9' };
 const esperar = ms => new Promise(r => setTimeout(r, ms));
 const agoraBR = () => new Date(Date.now() - 3 * 36e5); // horário de Brasília
 const hojeBR = () => agoraBR().toISOString().slice(0, 10);
@@ -86,6 +87,7 @@ async function kabum(H, OBS) {
   for (const [cat, termo] of BUSCAS) {
     try {
       const r = await fetch(`https://www.kabum.com.br/busca/${termo}`, { headers: UA });
+      if (r.status === 403 || r.status === 429) { log('KaBuM recusou o acesso (' + r.status + '): parando esta rodada sem insistir'); break; }
       if (!r.ok) { log('KaBuM', termo, r.status); continue; }
       const lista = produtosDe(await r.text());
       let n = 0;

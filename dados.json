@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 às 09:24",
+ "atualizado": "12/12/2026 às 13:37",
  "ofertas": [
   {
    "cat": "cpu",
@@ -272,7 +272,7 @@
    "nome": "Gigabyte P650G 650W 80 Plus Gold",
    "modelo": "Gigabyte P650G PG5",
    "loja": "KaBuM!",
-   "preco": 299.99,
+   "preco": 309.99,
    "antes": 355.54,
    "url": "https://www.kabum.com.br/produto/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr",
    "img": "https://images.kabum.com.br/produtos/fotos/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr_1767367149_original.jpg",
@@ -927,13 +927,13 @@
   },
   {
    "cat": "psu",
-   "nome": "Fonte Husky Sledger 650W",
-   "modelo": "Fonte Husky Sledger 650W",
+   "nome": "Fonte Corsair CX Series CX650 650W",
+   "modelo": "Fonte Corsair CX Series",
    "loja": "KaBuM!",
-   "preco": 279.99,
+   "preco": 399.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt_1765564037_original.jpg",
+   "url": "https://www.kabum.com.br/produto/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-com-cabo-preto-cp-9020278-br",
+   "img": "https://images.kabum.com.br/produtos/fotos/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-sem-cabo-preto-cp-9020278-br_1714483460_original.jpg",
    "selo": "",
    "nota": "campanha 12DO12",
    "serve": true,
@@ -1141,6 +1141,16 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "gratis": false,
    "ate": "17/12"
+  },
+  {
+   "nome": "Hollow Knight",
+   "loja": "Steam",
+   "preco": 23.49,
+   "antes": 46.99,
+   "url": "https://store.steampowered.com/app/367520",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
+   "gratis": false,
+   "ate": "14/12"
   }
  ],
  "cupons": [

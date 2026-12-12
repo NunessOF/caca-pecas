@@ -1,5 +1,5 @@
 {
- "atualizado": "11/12/2026 às 22:08",
+ "atualizado": "11/12/2026 às 22:12",
  "ofertas": [
   {
    "cat": "cpu",
@@ -772,6 +772,34 @@
    "nota": "sem hub, Wi-Fi"
   },
   {
+   "cat": "mb",
+   "nome": "ASUS PRIME B550M-A DDR4",
+   "modelo": "ASUS PRIME B550M-A DDR4",
+   "loja": "KaBuM!",
+   "preco": 666.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
+   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
+   "selo": "otimo",
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "cpu",
+   "nome": "AMD Ryzen 5 5500",
+   "modelo": "Ryzen 5 5500",
+   "loja": "KaBuM!",
+   "preco": 951.3,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/320799/processador-amd-ryzen-5-5500-3-6ghz-4-2ghz-max-turbo-cache-19mb-6-nucleos-12-threads-am4-sem-video-integrado-100-100000457box",
+   "img": "https://images.kabum.com.br/produtos/fotos/320799/processador-amd-ryzen-5-5500-cache-19mb-3-7ghz-4-2ghz-max-turbo-am4-100-100000457box_1647636796_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "ram",
    "nome": "Corsair Vengeance LPX 16GB DDR4",
    "modelo": "Corsair Vengeance LPX 16GB",
@@ -800,6 +828,20 @@
    "precisa": false
   },
   {
+   "cat": "cool",
+   "nome": "Water Cooler Rise Mode Gamer Black",
+   "modelo": "Water Cooler Rise Mode",
+   "loja": "KaBuM!",
+   "preco": 229.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/130043/water-cooler-rise-mode-gamer-black-rgb-240mm-amd-intel-preto-rm-wcb-02-rgb",
+   "img": "https://images.kabum.com.br/produtos/fotos/130043/water-cooler-rise-mode-gamer-black-rgb-240mm-preto-rm-wcb-02-rgb_1663776681_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "tec",
    "nome": "Teclado Mecânico Gamer Machenike K500B-B87",
    "modelo": "Teclado Mecânico Gamer Machenike",
@@ -812,6 +854,76 @@
    "nota": "campanha 12DO12",
    "serve": false,
    "precisa": false
+  },
+  {
+   "cat": "tec",
+   "nome": "Teclado Mecânico Gamer Rise Mode GM1 White",
+   "modelo": "Teclado Mecânico Gamer Rise",
+   "loja": "KaBuM!",
+   "preco": 199.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/506051/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-brown-rm-tcm-gm1-wbro",
+   "img": "https://images.kabum.com.br/produtos/fotos/506051/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-brown-rm-tcm-gm1-wbro_1719261036_original.jpg",
+   "selo": "",
+   "nota": "campanha 12DO12",
+   "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "fone",
+   "nome": "Headset Gamer Havit",
+   "modelo": "Headset Gamer Havit",
+   "loja": "KaBuM!",
+   "preco": 223.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
+   "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "pad",
+   "nome": "Mousepad Gamer Rise Mode RGB",
+   "modelo": "Mousepad Gamer Rise Mode",
+   "loja": "KaBuM!",
+   "preco": 99.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb",
+   "img": "https://images.kabum.com.br/produtos/fotos/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb_1747227673_original.jpg",
+   "selo": "",
+   "nota": "campanha 12DO12",
+   "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "case",
+   "nome": "Gabinete Gamer Rise Mode Galaxy Glass M Mini",
+   "modelo": "Gabinete Gamer Rise Mode",
+   "loja": "KaBuM!",
+   "preco": 189.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-sem-fans-preto-rm-ga-ggmn-fb",
+   "img": "https://images.kabum.com.br/produtos/fotos/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggmn-fb_1752856894_original.jpg",
+   "selo": "",
+   "nota": "campanha 12DO12",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer LG UltraGear 24\" 180Hz",
+   "modelo": "Monitor Gamer LG UltraGear",
+   "loja": "KaBuM!",
+   "preco": 1199.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/614879/monitor-gamer-lg-ultragear-24-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-24gs60f-b",
+   "img": "https://images.kabum.com.br/produtos/fotos/614879/monitor-gamer-lg-ultragear-24-full-hd-ips-180hz-1ms-displayport-e-hdmi-nvidia-g-sync-amd-freesync-hdr10-srgb-99-24gs60f-b_1722881105_original.jpg",
+   "selo": "",
+   "nota": "campanha ESQUENTA 12DO12",
+   "serve": false,
+   "precisa": true
   },
   {
    "cat": "cad",
@@ -839,6 +951,34 @@
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RX 580 8GB",
+   "modelo": "RX 580",
+   "loja": "KaBuM!",
+   "preco": 1099.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
+   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
+   "selo": "",
+   "nota": "campanha 12DO12",
+   "serve": true,
+   "precisa": true
+  },
+  {
+   "cat": "deco",
+   "nome": "Luminária Led para Monitor Rise Mode Lumina 40cm 27\"",
+   "modelo": "Luminária Led para Monitor",
+   "loja": "KaBuM!",
+   "preco": 120,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/531317/luminaria-led-para-monitor-rise-mode-lumina-40cm-monitores-27-a-31-5-polegadas-plano-preto-rm-lmf-40-b",
+   "img": "https://images.kabum.com.br/produtos/fotos/531317/luminaria-led-para-monitor-rise-mode-lumina-40cm-monitores-27-a-31-5-polegadas-plano-preto-rm-lmf-40-b_1729275015_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
    "precisa": false
   }
  ],

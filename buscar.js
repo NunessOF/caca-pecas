@@ -33,7 +33,7 @@ const FAIXA = { cpu: [350, 3500], mb: [350, 2500], ram: [90, 1500], gpu: [700, 6
 // preço que já é bom (PIX) para as peças do PC do usuário
 const REFERENCIA = [[/ryzen 5 5500(?!x)/i, 650], [/ryzen 5 5600(?![xgt])/i, 750], [/ryzen 7 5700x3d/i, 2400], [/b550m?/i, 700, 'mb'], [/rx 6600(?! xt)/i, 1500], [/rx 580/i, 820]];
 const TETO = [[/echo dot/i, 450], [/echo pop/i, 400], [/l[âa]mpada/i, 200]];
-const LIMITE_CAT = { cpu: 5, mb: 4, ram: 4, gpu: 5, ssd: 4, psu: 3, case: 3, cool: 4, mon: 4, mouse: 4, tec: 3, fone: 3, cad: 2, pad: 2, mesa: 3, deco: 3, casa: 3 };
+const LIMITE_CAT = { cpu: 7, mb: 6, ram: 5, gpu: 7, ssd: 5, psu: 4, case: 4, cool: 5, mon: 6, mouse: 6, tec: 4, fone: 4, cad: 3, pad: 3, mesa: 4, deco: 4, casa: 4 };
 
 function produtosDe(html) {
   const m = html.match(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/);
@@ -222,7 +222,7 @@ function cupomValido(c) {
   const cupons = [...(cur?.cupons || []), ...(anterior.cupons || [])].filter(cupomValido).filter((c, i, a) => a.findIndex(x => x.codigo === c.codigo) === i).slice(0, 8);
 
   const h = agoraBR();
-  const dados = { atualizado: `${ddmm(h)}/${h.getUTCFullYear()} às ${String(h.getUTCHours()).padStart(2, '0')}:${String(h.getUTCMinutes()).padStart(2, '0')}`, ofertas: ofertas.slice(0, 60), jogos: js, cupons };
+  const dados = { atualizado: `${ddmm(h)}/${h.getUTCFullYear()} às ${String(h.getUTCHours()).padStart(2, '0')}:${String(h.getUTCMinutes()).padStart(2, '0')}`, ofertas: ofertas.slice(0, 85), jogos: js, cupons };
   fs.writeFileSync(P('dados.json'), JSON.stringify(dados, null, 1));
   log(`ok: ${dados.ofertas.length} ofertas (${auto.length} achados na KaBuM), ${js.length} jogos, ${cupons.length} cupons`);
   if (dados.ofertas.length === 0) process.exit(1);

@@ -1,5 +1,5 @@
 {
- "atualizado": "12/12/2026 às 01:57",
+ "atualizado": "12/12/2026 às 07:34",
  "ofertas": [
   {
    "cat": "cpu",
@@ -907,7 +907,7 @@
    "url": "https://www.kabum.com.br/produto/614879/monitor-gamer-lg-ultragear-24-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-24gs60f-b",
    "img": "https://images.kabum.com.br/produtos/fotos/614879/monitor-gamer-lg-ultragear-24-full-hd-ips-180hz-1ms-displayport-e-hdmi-nvidia-g-sync-amd-freesync-hdr10-srgb-99-24gs60f-b_1722881105_original.jpg",
    "selo": "",
-   "nota": "campanha ESQUENTA 12DO12",
+   "nota": "campanha 12DO12",
    "serve": false,
    "precisa": true
   },
@@ -1111,6 +1111,16 @@
    "antes": 249,
    "url": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Red Dead Redemption",
+   "loja": "Steam",
+   "preco": 99.8,
+   "antes": 249.5,
+   "url": "https://store.steampowered.com/app/2668510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_brazilian.jpg?t=1781132266",
    "gratis": false,
    "ate": "17/12"
   },

@@ -1,5 +1,5 @@
 {
- "atualizado": "13/12/2026 às 09:06",
+ "atualizado": "13/12/2026 às 13:37",
  "ofertas": [
   {
    "cat": "cpu",
@@ -13,7 +13,7 @@
    "serve": false,
    "precisa": false,
    "selo": "otimo",
-   "nota": "LGA 1851, exige DDR5"
+   "nota": "preço visto em 12/12 · LGA 1851, exige DDR5"
   },
   {
    "cat": "cpu",
@@ -27,7 +27,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "abaixo da referência de R$ 650"
+   "nota": "preço visto em 12/12 · abaixo da referência de R$ 650"
   },
   {
    "cat": "cpu",
@@ -41,7 +41,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "no preço de referência do kit"
+   "nota": "preço visto em 12/12 · no preço de referência do kit"
   },
   {
    "cat": "cpu",
@@ -55,7 +55,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": "com cooler, frete grátis"
+   "nota": "preço visto em 12/12 · com cooler, frete grátis"
   },
   {
    "cat": "mb",
@@ -69,7 +69,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "B550M mais barata de marca"
+   "nota": "preço visto em 12/12 · B550M mais barata de marca"
   },
   {
    "cat": "mb",
@@ -83,7 +83,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "caiu R$ 50"
+   "nota": "preço visto em 12/12 · caiu R$ 50"
   },
   {
    "cat": "mb",
@@ -97,7 +97,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "mb",
@@ -125,7 +125,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "ram",
@@ -139,7 +139,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": "RAM cara no mercado todo"
+   "nota": "preço visto em 12/12 · RAM cara no mercado todo"
   },
   {
    "cat": "ram",
@@ -167,7 +167,7 @@
    "serve": true,
    "precisa": true,
    "selo": "bom",
-   "nota": "RX 6600 nova sem estoque"
+   "nota": "preço visto em 12/12 · RX 6600 nova sem estoque"
   },
   {
    "cat": "gpu",
@@ -181,7 +181,7 @@
    "serve": true,
    "precisa": true,
    "selo": "",
-   "nota": "RX 6600 sem estoque nas lojas"
+   "nota": "preço visto em 12/12 · RX 6600 sem estoque nas lojas"
   },
   {
    "cat": "gpu",
@@ -195,7 +195,7 @@
    "serve": true,
    "precisa": true,
    "selo": "",
-   "nota": "RTX 5060 mais barata"
+   "nota": "preço visto em 12/12 · RTX 5060 mais barata"
   },
   {
    "cat": "ssd",
@@ -209,7 +209,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "ssd",
@@ -237,7 +237,7 @@
    "serve": true,
    "precisa": false,
    "selo": "",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "psu",
@@ -251,7 +251,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "cupom NATALFONTES5 pode valer"
+   "nota": "preço visto em 12/12 · cupom NATALFONTES5 pode valer"
   },
   {
    "cat": "psu",
@@ -265,7 +265,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "Gold por preço de Bronze"
+   "nota": "preço visto em 12/12 · Gold por preço de Bronze"
   },
   {
    "cat": "psu",
@@ -293,7 +293,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "case",
@@ -307,7 +307,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "bem votado no Pelando"
+   "nota": "preço visto em 12/12 · bem votado no Pelando"
   },
   {
    "cat": "case",
@@ -335,7 +335,7 @@
    "serve": true,
    "precisa": false,
    "selo": "",
-   "nota": "cupom NATALGABINETES10 pode valer"
+   "nota": "preço visto em 12/12 · cupom NATALGABINETES10 pode valer"
   },
   {
    "cat": "cool",
@@ -349,7 +349,7 @@
    "serve": true,
    "precisa": false,
    "selo": "otimo",
-   "nota": "preço com cupom DINGOBELLS"
+   "nota": "preço visto em 12/12 · preço com cupom DINGOBELLS"
   },
   {
    "cat": "cool",
@@ -363,7 +363,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "cool",
@@ -377,7 +377,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": "bom para o 5700X3D"
+   "nota": "preço visto em 12/12 · bom para o 5700X3D"
   },
   {
    "cat": "cool",
@@ -391,7 +391,7 @@
    "serve": true,
    "precisa": false,
    "selo": "bom",
-   "nota": "bom para o 5700X3D"
+   "nota": "preço visto em 12/12 · bom para o 5700X3D"
   },
   {
    "cat": "mon",
@@ -405,7 +405,7 @@
    "serve": false,
    "precisa": true,
    "selo": "otimo",
-   "nota": "achado do Pelando, confira"
+   "nota": "preço visto em 12/12 · achado do Pelando, confira"
   },
   {
    "cat": "mon",
@@ -419,7 +419,7 @@
    "serve": false,
    "precisa": true,
    "selo": "otimo",
-   "nota": "QHD 180Hz Fast IPS"
+   "nota": "preço visto em 12/12 · QHD 180Hz Fast IPS"
   },
   {
    "cat": "mon",
@@ -433,7 +433,7 @@
    "serve": false,
    "precisa": true,
    "selo": "bom",
-   "nota": "1080p IPS 144Hz"
+   "nota": "preço visto em 12/12 · 1080p IPS 144Hz"
   },
   {
    "cat": "mon",
@@ -447,7 +447,7 @@
    "serve": false,
    "precisa": true,
    "selo": "bom",
-   "nota": "1080p IPS 144Hz"
+   "nota": "preço visto em 12/12 · 1080p IPS 144Hz"
   },
   {
    "cat": "mon",
@@ -461,7 +461,7 @@
    "serve": false,
    "precisa": true,
    "selo": "bom",
-   "nota": "27\" IPS 144Hz"
+   "nota": "preço visto em 12/12 · 27\" IPS 144Hz"
   },
   {
    "cat": "mouse",
@@ -475,7 +475,7 @@
    "serve": false,
    "precisa": true,
    "selo": "otimo",
-   "nota": "perto do mínimo histórico"
+   "nota": "preço visto em 12/12 · perto do mínimo histórico"
   },
   {
    "cat": "mouse",
@@ -503,7 +503,7 @@
    "serve": false,
    "precisa": true,
    "selo": "bom",
-   "nota": "DINGOBELLS: ~R$ 115"
+   "nota": "preço visto em 12/12 · DINGOBELLS: ~R$ 115"
   },
   {
    "cat": "mouse",
@@ -517,7 +517,7 @@
    "serve": false,
    "precisa": true,
    "selo": "bom",
-   "nota": "sem fio, ótimo custo-benefício"
+   "nota": "preço visto em 12/12 · sem fio, ótimo custo-benefício"
   },
   {
    "cat": "mouse",
@@ -531,7 +531,7 @@
    "serve": false,
    "precisa": true,
    "selo": "bom",
-   "nota": "sem fio, sensor top"
+   "nota": "preço visto em 12/12 · sem fio, sensor top"
   },
   {
    "cat": "tec",
@@ -545,7 +545,7 @@
    "serve": false,
    "precisa": false,
    "selo": "otimo",
-   "nota": "bem votado no Pelando"
+   "nota": "preço visto em 12/12 · bem votado no Pelando"
   },
   {
    "cat": "fone",
@@ -559,7 +559,7 @@
    "serve": false,
    "precisa": false,
    "selo": "otimo",
-   "nota": "P2, serve no PC"
+   "nota": "preço visto em 12/12 · P2, serve no PC"
   },
   {
    "cat": "fone",
@@ -573,7 +573,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": "preço visto na busca"
+   "nota": "preço visto em 12/12 · preço visto na busca"
   },
   {
    "cat": "fone",
@@ -587,7 +587,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": "sem fio 2,4GHz"
+   "nota": "preço visto em 12/12 · sem fio 2,4GHz"
   },
   {
    "cat": "cad",
@@ -601,7 +601,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": "braço 4D, reclinável"
+   "nota": "preço visto em 12/12 · braço 4D, reclinável"
   },
   {
    "cat": "cad",
@@ -615,7 +615,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "pad",
@@ -629,7 +629,7 @@
    "serve": false,
    "precisa": false,
    "selo": "otimo",
-   "nota": "desk pad estendido"
+   "nota": "preço visto em 12/12 · desk pad estendido"
   },
   {
    "cat": "pad",
@@ -643,7 +643,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": ""
+   "nota": "preço visto em 12/12"
   },
   {
    "cat": "mesa",
@@ -657,7 +657,7 @@
    "serve": false,
    "precisa": false,
    "selo": "otimo",
-   "nota": "altura regulável"
+   "nota": "preço visto em 12/12 · altura regulável"
   },
   {
    "cat": "mesa",
@@ -685,7 +685,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": "RGB, porta-copo"
+   "nota": "preço visto em 12/12 · RGB, porta-copo"
   },
   {
    "cat": "deco",
@@ -713,7 +713,7 @@
    "serve": false,
    "precisa": false,
    "selo": "",
-   "nota": "funciona com Alexa"
+   "nota": "preço visto em 12/12 · funciona com Alexa"
   },
   {
    "cat": "deco",
@@ -741,7 +741,7 @@
    "serve": false,
    "precisa": false,
    "selo": "otimo",
-   "nota": "Wi-Fi, funciona com Alexa"
+   "nota": "preço visto em 12/12 · Wi-Fi, funciona com Alexa"
   },
   {
    "cat": "casa",
@@ -755,7 +755,7 @@
    "serve": false,
    "precisa": false,
    "selo": "bom",
-   "nota": "já saiu por R$ 289"
+   "nota": "preço visto em 12/12 · já saiu por R$ 289"
   },
   {
    "cat": "mb",
@@ -1139,16 +1139,6 @@
    "antes": 249,
    "url": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Dying Light 2: Stay Human Digital Extras Edition",
-   "loja": "Steam",
-   "preco": 29,
-   "antes": 290,
-   "url": "https://store.steampowered.com/app/1150220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
    "gratis": false,
    "ate": "17/12"
   }

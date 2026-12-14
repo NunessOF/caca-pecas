@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12/2026 às 09:29",
+ "atualizado": "14/12/2026 às 14:14",
  "ofertas": [
   {
    "cat": "cpu",
@@ -885,15 +885,15 @@
   },
   {
    "cat": "fone",
-   "nome": "Headset Gamer Sem Fio Corsair HS80 Premium",
-   "modelo": "Headset Gamer Sem Fio",
+   "nome": "Headset Gamer Havit",
+   "modelo": "Headset Gamer Havit",
    "loja": "KaBuM!",
-   "preco": 899.99,
+   "preco": 223.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na",
-   "img": "https://images.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_original.jpg",
+   "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
+   "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -949,7 +949,7 @@
    "url": "https://www.kabum.com.br/produto/614879/monitor-gamer-lg-ultragear-24-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-24gs60f-b",
    "img": "https://images.kabum.com.br/produtos/fotos/614879/monitor-gamer-lg-ultragear-24-full-hd-ips-180hz-1ms-displayport-e-hdmi-nvidia-g-sync-amd-freesync-hdr10-srgb-99-24gs60f-b_1722881105_original.jpg",
    "selo": "",
-   "nota": "campanha 12DO12",
+   "nota": "campanha PLAY NO NATAL",
    "serve": false,
    "precisa": true
   },
@@ -1043,16 +1043,6 @@
    "ate": "17/12"
   },
   {
-   "nome": "Dying Light 2: Reloaded Edition",
-   "loja": "Steam",
-   "preco": 24.9,
-   "antes": 249,
-   "url": "https://store.steampowered.com/app/129576",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "Spyro™ Reignited Trilogy",
    "loja": "Steam",
    "preco": 21.99,
@@ -1063,12 +1053,32 @@
    "ate": "17/12"
   },
   {
+   "nome": "Dying Light 2: Reloaded Edition",
+   "loja": "Steam",
+   "preco": 24.9,
+   "antes": 249,
+   "url": "https://store.steampowered.com/app/129576",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "Assassin's Creed Valhalla",
    "loja": "Steam",
    "preco": 19.99,
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/2208920",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Red Dead Redemption",
+   "loja": "Steam",
+   "preco": 99.8,
+   "antes": 249.5,
+   "url": "https://store.steampowered.com/app/2668510",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_brazilian.jpg?t=1781132266",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1091,16 +1101,6 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
    "gratis": false,
    "ate": "14/12"
-  },
-  {
-   "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "loja": "Steam",
-   "preco": 128.95,
-   "antes": 257.9,
-   "url": "https://store.steampowered.com/app/1888160",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-   "gratis": false,
-   "ate": "17/12"
   },
   {
    "nome": "Resident Evil Requiem",

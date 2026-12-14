@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12/2026 às 17:14",
+ "atualizado": "14/12/2026 às 20:50",
  "ofertas": [
   {
    "cat": "cpu",
@@ -266,20 +266,6 @@
    "precisa": false,
    "selo": "otimo",
    "nota": "preço visto em 12/12 · Gold por preço de Bronze"
-  },
-  {
-   "cat": "psu",
-   "nome": "Gigabyte P650G 650W 80 Plus Gold",
-   "modelo": "Gigabyte P650G PG5",
-   "loja": "KaBuM!",
-   "preco": 319.99,
-   "antes": 355.54,
-   "url": "https://www.kabum.com.br/produto/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr",
-   "img": "https://images.kabum.com.br/produtos/fotos/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr_1767367149_original.jpg",
-   "serve": true,
-   "precisa": false,
-   "selo": "bom",
-   "nota": "Gold, ATX 3.1"
   },
   {
    "cat": "case",
@@ -1033,6 +1019,26 @@
    "ate": "17/12"
   },
   {
+   "nome": "ICARUS",
+   "loja": "Steam",
+   "preco": 10.99,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1149460",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Dying Light 2: Reloaded Edition",
+   "loja": "Steam",
+   "preco": 24.9,
+   "antes": 249,
+   "url": "https://store.steampowered.com/app/129576",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "ASTRONEER",
    "loja": "Steam",
    "preco": 8.89,
@@ -1049,16 +1055,6 @@
    "antes": 219.9,
    "url": "https://store.steampowered.com/app/996580",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Dying Light 2: Reloaded Edition",
-   "loja": "Steam",
-   "preco": 24.9,
-   "antes": 249,
-   "url": "https://store.steampowered.com/app/129576",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1093,16 +1089,6 @@
    "ate": "17/12"
   },
   {
-   "nome": "007 First Light",
-   "loja": "Steam",
-   "preco": 169.95,
-   "antes": 339.9,
-   "url": "https://store.steampowered.com/app/3768760",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
-   "gratis": false,
-   "ate": "16/12"
-  },
-  {
    "nome": "Resident Evil Requiem",
    "loja": "Steam",
    "preco": 170.43,
@@ -1123,14 +1109,14 @@
    "ate": "17/12"
   },
   {
-   "nome": "Standard Procedures",
+   "nome": "Dirt Town",
    "loja": "Steam",
-   "preco": 30.59,
-   "antes": 33.99,
-   "url": "https://store.steampowered.com/app/3585490",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3585490/ee05f7ecf526cd8810f84cb2b8d0953ad66c2875/header.jpg?t=1797271228",
+   "preco": 63.99,
+   "antes": 79.99,
+   "url": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
    "gratis": false,
-   "ate": "26/12"
+   "ate": "18/12"
   }
  ],
  "cupons": [

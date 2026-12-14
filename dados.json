@@ -1,5 +1,5 @@
 {
- "atualizado": "13/12/2026 às 20:34",
+ "atualizado": "14/12/2026 às 00:09",
  "ofertas": [
   {
    "cat": "cpu",
@@ -814,20 +814,6 @@
    "precisa": false
   },
   {
-   "cat": "gpu",
-   "nome": "ASRock RX 9060 XT CL 16GO AMD Radeon 16GB",
-   "modelo": "RX 9060 XT",
-   "loja": "KaBuM!",
-   "preco": 5099.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/779095/placa-de-video-asrock-rx-9060-xt-cl-16go-amd-radeon-16gb-gddr6-128bits-opengl-4-6-rdna-4-rx9060xt-cl-16go",
-   "img": "https://images.kabum.com.br/produtos/fotos/779095/placa-de-video-asrock-rx9060xt-cl-16go_1748868930_original.jpg",
-   "selo": "",
-   "nota": "campanha 12DO12",
-   "serve": false,
-   "precisa": false
-  },
-  {
    "cat": "cool",
    "nome": "Water Cooler Rise Mode Gamer Black",
    "modelo": "Water Cooler Rise Mode",
@@ -996,6 +982,20 @@
    "precisa": true
   },
   {
+   "cat": "gpu",
+   "nome": "Husky Alpha RTX 3060 12GB",
+   "modelo": "RTX 3060",
+   "loja": "KaBuM!",
+   "preco": 3599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
+   "selo": "",
+   "nota": "campanha 12DO12",
+   "serve": true,
+   "precisa": true
+  },
+  {
    "cat": "deco",
    "nome": "Luminária Led para Monitor Rise Mode Lumina 40cm 27\"",
    "modelo": "Luminária Led para Monitor",
@@ -1141,26 +1141,6 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "gratis": false,
    "ate": "17/12"
-  },
-  {
-   "nome": "Hollow Knight",
-   "loja": "Steam",
-   "preco": 23.49,
-   "antes": 46.99,
-   "url": "https://store.steampowered.com/app/367520",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
-   "gratis": false,
-   "ate": "14/12"
-  },
-  {
-   "nome": "Dirt Town",
-   "loja": "Steam",
-   "preco": 63.99,
-   "antes": 79.99,
-   "url": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "gratis": false,
-   "ate": "18/12"
   }
  ],
  "cupons": [
@@ -1171,14 +1151,6 @@
    "regras": "Login; 1 por CPF, 1 unidade; itens da lista vendidos pela KaBuM!; exceto open box",
    "url": "https://www.kabum.com.br/promocao/12DO12",
    "ate": "14/12"
-  },
-  {
-   "loja": "KaBuM!",
-   "codigo": "12DO12AMD",
-   "desc": "12% OFF em processadores AMD selecionados",
-   "regras": "1 por CPF, 1 unidade; lista inclui Ryzen 7 5700 e 5800X3D; vendido pela KaBuM!",
-   "url": "https://www.kabum.com.br/promocao/12DO12AMD",
-   "ate": "13/12"
   },
   {
    "loja": "KaBuM!",

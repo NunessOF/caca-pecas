@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 às 14:03",
+ "atualizado": "15/12/2026 às 17:18",
  "ofertas": [
   {
    "cat": "cpu",
@@ -104,7 +104,7 @@
    "nome": "MSI PRO B550M-P WiFi 6E",
    "modelo": "MSI PRO B550M-P WiFi6E",
    "loja": "KaBuM!",
-   "preco": 599.99,
+   "preco": 699.99,
    "antes": 777.77,
    "url": "https://www.kabum.com.br/produto/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e",
    "img": "https://images.kabum.com.br/produtos/fotos/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e_1791914241_original.jpg",
@@ -146,7 +146,7 @@
    "nome": "Patriot Viper Elite II 16GB DDR4 3200",
    "modelo": "Patriot Viper Elite II 16GB",
    "loja": "KaBuM!",
-   "preco": 989.99,
+   "preco": 1039.99,
    "antes": 1179,
    "url": "https://www.kabum.com.br/produto/1078362/memoria-patriot-viper-elite-ii-16gb-3200mhz-ddr4-cl18-vermelho-e-preto-pve2416g320c8",
    "img": "https://images.kabum.com.br/produtos/fotos/1078362/memoria-ram-patriot-viper-elite-ii-16gb-3200mhz-ddr4-cl18-vermelho-e-preto-pve2416g320c8_1794318849_original.jpg",
@@ -814,6 +814,20 @@
    "precisa": false
   },
   {
+   "cat": "gpu",
+   "nome": "ASRock RX 9060 XT CL 16GO AMD Radeon 16GB",
+   "modelo": "RX 9060 XT",
+   "loja": "KaBuM!",
+   "preco": 5099.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/779095/placa-de-video-asrock-rx-9060-xt-cl-16go-amd-radeon-16gb-gddr6-128bits-opengl-4-6-rdna-4-rx9060xt-cl-16go",
+   "img": "https://images.kabum.com.br/produtos/fotos/779095/placa-de-video-asrock-rx9060xt-cl-16go_1748868930_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": false
+  },
+  {
    "cat": "cool",
    "nome": "Water Cooler Rise Mode Gamer Black",
    "modelo": "Water Cooler Rise Mode",
@@ -968,20 +982,6 @@
    "precisa": true
   },
   {
-   "cat": "gpu",
-   "nome": "Husky Alpha RTX 3060 12GB",
-   "modelo": "RTX 3060",
-   "loja": "KaBuM!",
-   "preco": 3599.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
-   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": true
-  },
-  {
    "cat": "deco",
    "nome": "Luminária Led para Monitor Rise Mode Lumina 40cm 27\"",
    "modelo": "Luminária Led para Monitor",
@@ -1019,22 +1019,22 @@
    "ate": "17/12"
   },
   {
-   "nome": "Dying Light 2: Reloaded Edition",
-   "loja": "Steam",
-   "preco": 24.9,
-   "antes": 249,
-   "url": "https://store.steampowered.com/app/129576",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "ICARUS",
    "loja": "Steam",
    "preco": 10.99,
    "antes": 109.99,
    "url": "https://store.steampowered.com/app/1149460",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Dying Light 2: Reloaded Edition",
+   "loja": "Steam",
+   "preco": 24.9,
+   "antes": 249,
+   "url": "https://store.steampowered.com/app/129576",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1109,14 +1109,14 @@
    "ate": "17/12"
   },
   {
-   "nome": "Dirt Town",
+   "nome": "Palworld",
    "loja": "Steam",
-   "preco": 63.99,
-   "antes": 79.99,
-   "url": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "preco": 62.29,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1623730",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
    "gratis": false,
-   "ate": "18/12"
+   "ate": "17/12"
   }
  ],
  "cupons": [

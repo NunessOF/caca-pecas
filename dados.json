@@ -1,5 +1,5 @@
 {
- "atualizado": "14/12/2026 às 20:50",
+ "atualizado": "15/12/2026 às 00:08",
  "ofertas": [
   {
    "cat": "cpu",
@@ -1019,6 +1019,16 @@
    "ate": "17/12"
   },
   {
+   "nome": "ASTRONEER",
+   "loja": "Steam",
+   "preco": 8.89,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/361420",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "ICARUS",
    "loja": "Steam",
    "preco": 10.99,
@@ -1035,16 +1045,6 @@
    "antes": 249,
    "url": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "ASTRONEER",
-   "loja": "Steam",
-   "preco": 8.89,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/361420",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1089,6 +1089,16 @@
    "ate": "17/12"
   },
   {
+   "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "loja": "Steam",
+   "preco": 128.95,
+   "antes": 257.9,
+   "url": "https://store.steampowered.com/app/1888160",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "Resident Evil Requiem",
    "loja": "Steam",
    "preco": 170.43,
@@ -1107,27 +1117,9 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/3b8e3d031e8e660378eaf91fa5c0f6722c5ea8a8/header.jpg?t=1796970183",
    "gratis": false,
    "ate": "17/12"
-  },
-  {
-   "nome": "Dirt Town",
-   "loja": "Steam",
-   "preco": 63.99,
-   "antes": 79.99,
-   "url": "https://store.steampowered.com/app/5275590",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
-   "gratis": false,
-   "ate": "18/12"
   }
  ],
  "cupons": [
-  {
-   "loja": "KaBuM!",
-   "codigo": "12DO12",
-   "desc": "12% OFF em produtos selecionados (monitores, headsets, fontes)",
-   "regras": "Login; 1 por CPF, 1 unidade; itens da lista vendidos pela KaBuM!; exceto open box",
-   "url": "https://www.kabum.com.br/promocao/12DO12",
-   "ate": "14/12"
-  },
   {
    "loja": "KaBuM!",
    "codigo": "ZAFADINHO10",
@@ -1135,14 +1127,6 @@
    "regras": "1 por CPF, 1 unidade; lista com RTX 5060/5070, RX 9070; vendido pela KaBuM!",
    "url": "https://www.kabum.com.br/promocao/CP1ZAFADINHO10",
    "ate": "31/12"
-  },
-  {
-   "loja": "KaBuM!",
-   "codigo": "MENOS10",
-   "desc": "10% OFF em monitores selecionados",
-   "regras": "1 por CPF, 1 unidade; itens da lista vendidos pela KaBuM!",
-   "url": "https://www.kabum.com.br/promocao/MENOS10",
-   "ate": "14/12"
   },
   {
    "loja": "Terabyte",

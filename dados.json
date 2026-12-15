@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 às 09:19",
+ "atualizado": "15/12/2026 às 14:03",
  "ofertas": [
   {
    "cat": "cpu",
@@ -744,6 +744,20 @@
    "nota": "preço visto em 12/12 · já saiu por R$ 289"
   },
   {
+   "cat": "tec",
+   "nome": "Teclado Mecânico Gamer Machenike K500-B61",
+   "modelo": "Teclado Mecânico Gamer Machenike",
+   "loja": "KaBuM!",
+   "preco": 159.99,
+   "antes": 229.99,
+   "url": "https://www.kabum.com.br/produto/621205/teclado-mecanico-gamer-machenike-k500-b61-rgb-switch-blue-hotswap-c-fio-pt-br-cinza-e-branco",
+   "img": "https://images.kabum.com.br/produtos/fotos/621205/teclado-mecanico-gamer-machenike-k500-b61-rgb-switch-blue-layout-60-compacto-hotswap-usb-c-abnt2-cinza-jj02g300f_1776284280_original.jpg",
+   "selo": "otimo",
+   "nota": "30% abaixo da média dos últimos dias",
+   "serve": false,
+   "precisa": false
+  },
+  {
    "cat": "mb",
    "nome": "ASUS PRIME B550M-A DDR4",
    "modelo": "ASUS PRIME B550M-A DDR4",
@@ -800,20 +814,6 @@
    "precisa": false
   },
   {
-   "cat": "gpu",
-   "nome": "ASRock RX 9060 XT CL 16GO AMD Radeon 16GB",
-   "modelo": "RX 9060 XT",
-   "loja": "KaBuM!",
-   "preco": 5099.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/779095/placa-de-video-asrock-rx-9060-xt-cl-16go-amd-radeon-16gb-gddr6-128bits-opengl-4-6-rdna-4-rx9060xt-cl-16go",
-   "img": "https://images.kabum.com.br/produtos/fotos/779095/placa-de-video-asrock-rx9060xt-cl-16go_1748868930_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": false
-  },
-  {
    "cat": "cool",
    "nome": "Water Cooler Rise Mode Gamer Black",
    "modelo": "Water Cooler Rise Mode",
@@ -850,20 +850,6 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/531158/teclado-mecanico-gamer-machenike-k500b-b87-switch-brown-abnt-azul-ref-jj02g200a",
    "img": "https://images.kabum.com.br/produtos/fotos/531158/teclado-mecanico-gamer-machenike-k500b-b87-switch-brown-abnt-azul-k500b-b87bbr_1724095692_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": false
-  },
-  {
-   "cat": "tec",
-   "nome": "Teclado Mecânico Gamer Rise Mode GM1 White",
-   "modelo": "Teclado Mecânico Gamer Rise",
-   "loja": "KaBuM!",
-   "preco": 199.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/506051/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-brown-rm-tcm-gm1-wbro",
-   "img": "https://images.kabum.com.br/produtos/fotos/506051/teclado-mecanico-gamer-rise-mode-gm1-white-rgb-switch-outemu-brown-rm-tcm-gm1-wbro_1719261036_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
@@ -927,13 +913,13 @@
   },
   {
    "cat": "mon",
-   "nome": "Monitor Gamer LG UltraGear 24\" 180Hz",
-   "modelo": "Monitor Gamer LG UltraGear",
+   "nome": "Monitor Gamer ASUS ROG Strix 27\" 180Hz",
+   "modelo": "Monitor Gamer ASUS ROG",
    "loja": "KaBuM!",
-   "preco": 1199.99,
+   "preco": 2099.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/614879/monitor-gamer-lg-ultragear-24-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-24gs60f-b",
-   "img": "https://images.kabum.com.br/produtos/fotos/614879/monitor-gamer-lg-ultragear-24-full-hd-ips-180hz-1ms-displayport-e-hdmi-nvidia-g-sync-amd-freesync-hdr10-srgb-99-24gs60f-b_1722881105_original.jpg",
+   "url": "https://www.kabum.com.br/produto/626864/monitor-gamer-asus-rog-strix-27-qhd-180hz-1ms-fast-ips-vrr-g-sync-freesync-hdr-400-usb-c-altura-ajustavel-xg27acs",
+   "img": "https://images.kabum.com.br/produtos/fotos/626864/monitor-gamer-asus-rog-strix-xg27acs-27-ips-qhd-180hz-1ms-displayport-hdmi-e-usb-c-g-sync-freesync-hdr-preto-90lm09q0-b011x1_1741381526_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
@@ -966,6 +952,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RX 580 8GB",
+   "modelo": "RX 580",
+   "loja": "KaBuM!",
+   "preco": 1099.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
+   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": true
   },
   {
    "cat": "gpu",
@@ -1029,16 +1029,6 @@
    "ate": "17/12"
   },
   {
-   "nome": "ASTRONEER",
-   "loja": "Steam",
-   "preco": 8.89,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/361420",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "ICARUS",
    "loja": "Steam",
    "preco": 10.99,
@@ -1049,12 +1039,12 @@
    "ate": "17/12"
   },
   {
-   "nome": "Assassin's Creed Valhalla",
+   "nome": "ASTRONEER",
    "loja": "Steam",
-   "preco": 19.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/2208920",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+   "preco": 8.89,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/361420",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1065,6 +1055,16 @@
    "antes": 219.9,
    "url": "https://store.steampowered.com/app/996580",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Assassin's Creed Valhalla",
+   "loja": "Steam",
+   "preco": 19.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/2208920",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1089,22 +1089,22 @@
    "ate": "17/12"
   },
   {
+   "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "loja": "Steam",
+   "preco": 128.95,
+   "antes": 257.9,
+   "url": "https://store.steampowered.com/app/1888160",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "Resident Evil Requiem",
    "loja": "Steam",
    "preco": 170.43,
    "antes": 299,
    "url": "https://store.steampowered.com/app/3764200",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Palworld",
-   "loja": "Steam",
-   "preco": 62.29,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/1623730",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
    "gratis": false,
    "ate": "17/12"
   },

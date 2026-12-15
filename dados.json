@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 às 02:13",
+ "atualizado": "15/12/2026 às 09:19",
  "ofertas": [
   {
    "cat": "cpu",
@@ -1019,6 +1019,16 @@
    "ate": "17/12"
   },
   {
+   "nome": "Dying Light 2: Reloaded Edition",
+   "loja": "Steam",
+   "preco": 24.9,
+   "antes": 249,
+   "url": "https://store.steampowered.com/app/129576",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "ASTRONEER",
    "loja": "Steam",
    "preco": 8.89,
@@ -1039,12 +1049,12 @@
    "ate": "17/12"
   },
   {
-   "nome": "Dying Light 2: Reloaded Edition",
+   "nome": "Assassin's Creed Valhalla",
    "loja": "Steam",
-   "preco": 24.9,
-   "antes": 249,
-   "url": "https://store.steampowered.com/app/129576",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+   "preco": 19.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/2208920",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1055,16 +1065,6 @@
    "antes": 219.9,
    "url": "https://store.steampowered.com/app/996580",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Assassin's Creed Valhalla",
-   "loja": "Steam",
-   "preco": 19.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/2208920",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1089,16 +1089,6 @@
    "ate": "17/12"
   },
   {
-   "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
-   "loja": "Steam",
-   "preco": 128.95,
-   "antes": 257.9,
-   "url": "https://store.steampowered.com/app/1888160",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "Resident Evil Requiem",
    "loja": "Steam",
    "preco": 170.43,
@@ -1117,6 +1107,16 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
    "gratis": false,
    "ate": "17/12"
+  },
+  {
+   "nome": "Dirt Town",
+   "loja": "Steam",
+   "preco": 63.99,
+   "antes": 79.99,
+   "url": "https://store.steampowered.com/app/5275590",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+   "gratis": false,
+   "ate": "18/12"
   }
  ],
  "cupons": [

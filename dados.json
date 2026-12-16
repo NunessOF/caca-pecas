@@ -1,5 +1,5 @@
 {
- "atualizado": "16/12/2026 às 01:16",
+ "atualizado": "16/12/2026 às 08:37",
  "ofertas": [
   {
    "cat": "cpu",
@@ -104,7 +104,7 @@
    "nome": "MSI PRO B550M-P WiFi 6E",
    "modelo": "MSI PRO B550M-P WiFi6E",
    "loja": "KaBuM!",
-   "preco": 699.99,
+   "preco": 599.99,
    "antes": 777.77,
    "url": "https://www.kabum.com.br/produto/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e",
    "img": "https://images.kabum.com.br/produtos/fotos/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e_1791914241_original.jpg",
@@ -266,6 +266,20 @@
    "precisa": false,
    "selo": "otimo",
    "nota": "preço visto em 12/12 · Gold por preço de Bronze"
+  },
+  {
+   "cat": "psu",
+   "nome": "Gigabyte P650G 650W 80 Plus Gold",
+   "modelo": "Gigabyte P650G PG5",
+   "loja": "KaBuM!",
+   "preco": 319.99,
+   "antes": 355.54,
+   "url": "https://www.kabum.com.br/produto/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr",
+   "img": "https://images.kabum.com.br/produtos/fotos/907600/fonte-gigabyte-p650g-pg5-650w-80-plus-gold-pfc-ativo-preto-28200-p65g5-1cbrr_1767367149_original.jpg",
+   "serve": true,
+   "precisa": false,
+   "selo": "bom",
+   "nota": "Gold, ATX 3.1"
   },
   {
    "cat": "case",
@@ -1055,6 +1069,16 @@
    "ate": "17/12"
   },
   {
+   "nome": "Dying Light 2: Stay Human Digital Extras Edition",
+   "loja": "Steam",
+   "preco": 29,
+   "antes": 290,
+   "url": "https://store.steampowered.com/app/1150220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
    "nome": "Red Dead Redemption",
    "loja": "Steam",
    "preco": 99.8,
@@ -1073,16 +1097,6 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
    "gratis": false,
    "ate": "17/12"
-  },
-  {
-   "nome": "007 First Light",
-   "loja": "Steam",
-   "preco": 169.95,
-   "antes": 339.9,
-   "url": "https://store.steampowered.com/app/3768760",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
-   "gratis": false,
-   "ate": "16/12"
   },
   {
    "nome": "Resident Evil Requiem",

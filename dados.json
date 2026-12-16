@@ -1,5 +1,5 @@
 {
- "atualizado": "15/12/2026 às 23:25",
+ "atualizado": "16/12/2026 às 01:16",
  "ofertas": [
   {
    "cat": "cpu",
@@ -752,23 +752,23 @@
    "antes": 229.99,
    "url": "https://www.kabum.com.br/produto/621205/teclado-mecanico-gamer-machenike-k500-b61-rgb-switch-blue-hotswap-c-fio-pt-br-cinza-e-branco",
    "img": "https://images.kabum.com.br/produtos/fotos/621205/teclado-mecanico-gamer-machenike-k500-b61-rgb-switch-blue-layout-60-compacto-hotswap-usb-c-abnt2-cinza-jj02g300f_1776284280_original.jpg",
-   "selo": "otimo",
+   "selo": "bom",
    "nota": "30% abaixo da média dos últimos dias",
    "serve": false,
    "precisa": false
   },
   {
    "cat": "mb",
-   "nome": "ASUS TUF Gaming B650M-E DDR5",
-   "modelo": "ASUS TUF Gaming B650M-E",
+   "nome": "ASUS PRIME B550M-A DDR4",
+   "modelo": "ASUS PRIME B550M-A DDR4",
    "loja": "KaBuM!",
-   "preco": 1199.99,
-   "antes": 1460,
-   "url": "https://www.kabum.com.br/produto/523145/placa-mae-asus-tuf-gaming-b650m-e-wifi-amd-am5-b650-ddr5-preto-90mb1fv0-m0eay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/523145/placa-mae-asus-tuf-gaming-b650m-e-wifi-amd-am5-b650-ddr5-90mb1fv0-m0eay0_1721831617_original.jpg",
+   "preco": 666.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
+   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
    "selo": "otimo",
-   "nota": "18% abaixo da média dos últimos dias",
-   "serve": false,
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
    "precisa": false
   },
   {
@@ -899,13 +899,13 @@
   },
   {
    "cat": "psu",
-   "nome": "Fonte Husky Sledger 650W",
-   "modelo": "Fonte Husky Sledger 650W",
+   "nome": "Fonte Corsair CX Series CX650 650W",
+   "modelo": "Fonte Corsair CX Series",
    "loja": "KaBuM!",
-   "preco": 279.99,
+   "preco": 399.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt_1765564037_original.jpg",
+   "url": "https://www.kabum.com.br/produto/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-com-cabo-preto-cp-9020278-br",
+   "img": "https://images.kabum.com.br/produtos/fotos/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-sem-cabo-preto-cp-9020278-br_1714483460_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
@@ -1005,22 +1005,22 @@
    "ate": "17/12"
   },
   {
-   "nome": "ICARUS",
-   "loja": "Steam",
-   "preco": 10.99,
-   "antes": 109.99,
-   "url": "https://store.steampowered.com/app/1149460",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "Dying Light 2: Reloaded Edition",
    "loja": "Steam",
    "preco": 24.9,
    "antes": 249,
    "url": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "ICARUS",
+   "loja": "Steam",
+   "preco": 10.99,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1149460",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
    "gratis": false,
    "ate": "17/12"
   },
@@ -1075,14 +1075,14 @@
    "ate": "17/12"
   },
   {
-   "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "nome": "007 First Light",
    "loja": "Steam",
-   "preco": 128.95,
-   "antes": 257.9,
-   "url": "https://store.steampowered.com/app/1888160",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "preco": 169.95,
+   "antes": 339.9,
+   "url": "https://store.steampowered.com/app/3768760",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "16/12"
   },
   {
    "nome": "Resident Evil Requiem",
@@ -1113,22 +1113,6 @@
    "regras": "1 por CPF, 1 unidade; lista com RTX 5060/5070, RX 9070; vendido pela KaBuM!",
    "url": "https://www.kabum.com.br/promocao/CP1ZAFADINHO10",
    "ate": "31/12"
-  },
-  {
-   "loja": "Terabyte",
-   "codigo": "NATALGABINETES10",
-   "desc": "10% OFF em gabinetes selecionados",
-   "regras": "Pedido mín. R$ 40, 72 produtos, poucos usos restantes",
-   "url": "https://www.terabyteshop.com.br/cupons",
-   "ate": "15/12"
-  },
-  {
-   "loja": "Terabyte",
-   "codigo": "NATALFONTES5",
-   "desc": "5% OFF em fontes selecionadas",
-   "regras": "Pedido mín. R$ 40, 44 produtos",
-   "url": "https://www.terabyteshop.com.br/cupons",
-   "ate": "15/12"
   },
   {
    "loja": "Terabyte",

@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12/2026 às 01:16",
+ "atualizado": "17/12/2026 às 08:31",
  "ofertas": [
   {
    "cat": "tec",
@@ -595,22 +595,22 @@
    "ate": "17/12"
   },
   {
-   "nome": "Spyro™ Reignited Trilogy",
-   "loja": "Steam",
-   "preco": 21.99,
-   "antes": 219.9,
-   "url": "https://store.steampowered.com/app/996580",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "ICARUS",
    "loja": "Steam",
    "preco": 10.99,
    "antes": 109.99,
    "url": "https://store.steampowered.com/app/1149460",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Spyro™ Reignited Trilogy",
+   "loja": "Steam",
+   "preco": 21.99,
+   "antes": 219.9,
+   "url": "https://store.steampowered.com/app/996580",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
    "gratis": false,
    "ate": "17/12"
   },
@@ -631,6 +631,16 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/2208920",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Dying Light 2: Stay Human Digital Extras Edition",
+   "loja": "Steam",
+   "preco": 29,
+   "antes": 290,
+   "url": "https://store.steampowered.com/app/1150220",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
    "gratis": false,
    "ate": "17/12"
   },
@@ -673,16 +683,6 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
    "gratis": false,
    "ate": "17/12"
-  },
-  {
-   "nome": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
-   "loja": "Steam",
-   "preco": 91.99,
-   "antes": 114.99,
-   "url": "https://store.steampowered.com/app/4818880",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/a1b16bae84c9daf9edbb37ccd87f1b6fb47a3c0c/header.jpg?t=1797475390",
-   "gratis": false,
-   "ate": "30/12"
   }
  ],
  "cupons": [

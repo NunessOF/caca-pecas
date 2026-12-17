@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12/2026 às 13:08",
+ "atualizado": "17/12/2026 às 16:39",
  "ofertas": [
   {
    "cat": "tec",
@@ -13,6 +13,20 @@
    "selo": "bom",
    "nota": "30% abaixo da média dos últimos dias",
    "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "mb",
+   "nome": "ASUS PRIME B550M-A DDR4",
+   "modelo": "ASUS PRIME B550M-A DDR4",
+   "loja": "KaBuM!",
+   "preco": 666.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
+   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
+   "selo": "otimo",
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
    "precisa": false
   },
   {
@@ -292,20 +306,6 @@
    "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "mb",
-   "nome": "Gigabyte B550M Aorus Elite Rev. 1.3 DDR4",
-   "modelo": "Gigabyte B550M Aorus Elite",
-   "loja": "KaBuM!",
-   "preco": 860.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/114781/placa-mae-gigabyte-b550m-aorus-elite-rev-1-3-amd-am4-micro-atx-ddr4-preto-b550m-aorus-elite",
-   "img": "https://images.kabum.com.br/produtos/fotos/114781/placa-mae-gigabyte-b550m-aorus-elite-amd-am4-micro-atx-ddr4_1594908595_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
    "serve": true,
    "precisa": false
   },
@@ -606,7 +606,7 @@
    "url": "https://store.steampowered.com/app/129576",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/129576/361f974102857da0d3ad6e6d5a85b7b52be59b6e/header_ratio.jpg?t=1738590788",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
   },
   {
    "nome": "ICARUS",
@@ -616,47 +616,17 @@
    "url": "https://store.steampowered.com/app/1149460",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
   },
   {
-   "nome": "ASTRONEER",
+   "nome": "Red Dead Redemption 2",
    "loja": "Steam",
-   "preco": 8.89,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/361420",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+   "preco": 74.97,
+   "antes": 299.9,
+   "url": "https://store.steampowered.com/app/1174180",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
    "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Spyro™ Reignited Trilogy",
-   "loja": "Steam",
-   "preco": 21.99,
-   "antes": 219.9,
-   "url": "https://store.steampowered.com/app/996580",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Assassin's Creed Valhalla",
-   "loja": "Steam",
-   "preco": 19.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/2208920",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/header.jpg?t=1795528347",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
-   "nome": "Dying Light 2: Stay Human Digital Extras Edition",
-   "loja": "Steam",
-   "preco": 29,
-   "antes": 290,
-   "url": "https://store.steampowered.com/app/1150220",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/25c3428214b800e5bd8df0194b94a0dbb449551d/header_ratio.jpg?t=1738590604",
-   "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
   },
   {
    "nome": "Red Dead Redemption",
@@ -666,7 +636,7 @@
    "url": "https://store.steampowered.com/app/2668510",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_brazilian.jpg?t=1781132266",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
   },
   {
    "nome": "Grand Theft Auto V Enhanced",
@@ -676,17 +646,17 @@
    "url": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
   },
   {
-   "nome": "ARMORED CORE™ VI FIRES OF RUBICON™",
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
    "loja": "Steam",
-   "preco": 128.95,
-   "antes": 257.9,
-   "url": "https://store.steampowered.com/app/1888160",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888160/header.jpg?t=1748630736",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
   },
   {
    "nome": "Resident Evil Requiem",
@@ -696,7 +666,27 @@
    "url": "https://store.steampowered.com/app/3764200",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
    "gratis": false,
-   "ate": "17/12"
+   "ate": "04/01"
+  },
+  {
+   "nome": "ELDEN RING",
+   "loja": "Steam",
+   "preco": 178.42,
+   "antes": 274.5,
+   "url": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Baldur's Gate 3",
+   "loja": "Steam",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
   }
  ],
  "cupons": [

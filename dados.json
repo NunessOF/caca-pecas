@@ -1,5 +1,5 @@
 {
- "atualizado": "17/12/2026 às 08:31",
+ "atualizado": "17/12/2026 às 13:08",
  "ofertas": [
   {
    "cat": "tec",
@@ -13,20 +13,6 @@
    "selo": "bom",
    "nota": "30% abaixo da média dos últimos dias",
    "serve": false,
-   "precisa": false
-  },
-  {
-   "cat": "mb",
-   "nome": "ASUS PRIME B550M-A DDR4",
-   "modelo": "ASUS PRIME B550M-A DDR4",
-   "loja": "KaBuM!",
-   "preco": 666.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
-   "selo": "otimo",
-   "nota": "abaixo da referência de R$ 700",
-   "serve": true,
    "precisa": false
   },
   {
@@ -310,6 +296,20 @@
    "precisa": false
   },
   {
+   "cat": "mb",
+   "nome": "Gigabyte B550M Aorus Elite Rev. 1.3 DDR4",
+   "modelo": "Gigabyte B550M Aorus Elite",
+   "loja": "KaBuM!",
+   "preco": 860.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/114781/placa-mae-gigabyte-b550m-aorus-elite-rev-1-3-amd-am4-micro-atx-ddr4-preto-b550m-aorus-elite",
+   "img": "https://images.kabum.com.br/produtos/fotos/114781/placa-mae-gigabyte-b550m-aorus-elite-amd-am4-micro-atx-ddr4_1594908595_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "psu",
    "nome": "Fonte Corsair CX Series CX650 650W",
    "modelo": "Fonte Corsair CX Series",
@@ -339,20 +339,6 @@
   },
   {
    "cat": "case",
-   "nome": "Gabinete Gamer Rise Mode Galaxy Glass M Mini",
-   "modelo": "Gabinete Gamer Rise Mode",
-   "loja": "KaBuM!",
-   "preco": 189.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-sem-fans-preto-rm-ga-ggmn-fb",
-   "img": "https://images.kabum.com.br/produtos/fotos/485726/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-preto-rm-ga-ggmn-fb_1752856894_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "case",
    "nome": "Gabinete Gamer Redragon Wideload Lite 604W",
    "modelo": "Gabinete Gamer Redragon Wideload",
    "loja": "KaBuM!",
@@ -360,6 +346,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/473176/gabinete-gamer-redragon-wideload-lite-mid-tower-atx-e-m-atx-lateral-e-frontal-em-vidro-temperado-branco-ca-604w",
    "img": "https://images.kabum.com.br/produtos/fotos/473176/gabinete-gamer-redragon-wideload-lite-branco-ca-604w_1698430786_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "case",
+   "nome": "Gabinete Gamer Rise Mode Galaxy Glass M Mini",
+   "modelo": "Gabinete Gamer Rise Mode",
+   "loja": "KaBuM!",
+   "preco": 229.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/485727/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-sem-fans-branco-rm-ga-ggmn-fw",
+   "img": "https://images.kabum.com.br/produtos/fotos/485727/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-branco-rm-ga-ggmn-fw_1753368499_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
@@ -422,6 +422,20 @@
    "precisa": true
   },
   {
+   "cat": "mon",
+   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
+   "modelo": "Monitor Gamer Curvo Husky",
+   "loja": "KaBuM!",
+   "preco": 1699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
+   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": true
+  },
+  {
    "cat": "cad",
    "nome": "Cadeira Gamer Husky Storm 100",
    "modelo": "Cadeira Gamer Husky Storm",
@@ -450,20 +464,6 @@
    "precisa": false
   },
   {
-   "cat": "mon",
-   "nome": "Monitor Gamer Husky Boreal 25\" 144Hz",
-   "modelo": "Monitor Gamer Husky Boreal",
-   "loja": "KaBuM!",
-   "preco": 699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt_1781118278_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": true
-  },
-  {
    "cat": "ram",
    "nome": "XPG Spectrix D35G 8GB DDR4",
    "modelo": "XPG Spectrix D35G 8GB",
@@ -490,6 +490,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RX 580 8GB",
+   "modelo": "RX 580",
+   "loja": "KaBuM!",
+   "preco": 1099.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
+   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": true
   },
   {
    "cat": "ssd",
@@ -564,6 +578,16 @@
  ],
  "jogos": [
   {
+   "nome": "My Time at Sandrock",
+   "loja": "Epic Games",
+   "preco": 0,
+   "antes": 0,
+   "url": "https://store.epicgames.com/pt-BR/p/my-time-at-sandrock",
+   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+   "gratis": true,
+   "ate": "18/12"
+  },
+  {
    "nome": "Jogo misterioso grátis",
    "loja": "Epic Games",
    "preco": 0,
@@ -571,18 +595,8 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "17/12",
-   "ate": "18/12"
-  },
-  {
-   "nome": "Skull and Bones Deluxe Edition",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/skull-and-bones--deluxe-edition",
-   "img": "https://cdn1.epicgames.com/offer/0c05e0889c3e42a4be1d81077d6e653a/EGST_Edition_Thumbnail_1920X1080_1920x1080-2d37d0c820514baa97ee137291b9b4c9",
-   "gratis": true,
-   "ate": "17/12"
+   "embreve": "18/12",
+   "ate": "19/12"
   },
   {
    "nome": "Dying Light 2: Reloaded Edition",
@@ -605,22 +619,22 @@
    "ate": "17/12"
   },
   {
-   "nome": "Spyro™ Reignited Trilogy",
-   "loja": "Steam",
-   "preco": 21.99,
-   "antes": 219.9,
-   "url": "https://store.steampowered.com/app/996580",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
-   "gratis": false,
-   "ate": "17/12"
-  },
-  {
    "nome": "ASTRONEER",
    "loja": "Steam",
    "preco": 8.89,
    "antes": 88.99,
    "url": "https://store.steampowered.com/app/361420",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/9a8a3fd6647673e32beed65fb82347d195598712/header_alt_assets_0.jpg?t=1797445319",
+   "gratis": false,
+   "ate": "17/12"
+  },
+  {
+   "nome": "Spyro™ Reignited Trilogy",
+   "loja": "Steam",
+   "preco": 21.99,
+   "antes": 219.9,
+   "url": "https://store.steampowered.com/app/996580",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
    "gratis": false,
    "ate": "17/12"
   },

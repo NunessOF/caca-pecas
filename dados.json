@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 às 13:09",
+ "atualizado": "18/12/2026 às 16:39",
  "ofertas": [
   {
    "cat": "tec",
@@ -381,6 +381,20 @@
   },
   {
    "cat": "mon",
+   "nome": "Monitor Gamer LG UltraGear 24\" 180Hz",
+   "modelo": "Monitor Gamer LG UltraGear",
+   "loja": "KaBuM!",
+   "preco": 1199.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/614879/monitor-gamer-lg-ultragear-24-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-24gs60f-b",
+   "img": "https://images.kabum.com.br/produtos/fotos/614879/monitor-gamer-lg-ultragear-24-full-hd-ips-180hz-1ms-displayport-e-hdmi-nvidia-g-sync-amd-freesync-hdr10-srgb-99-24gs60f-b_1722881105_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mon",
    "nome": "Monitor Gamer ASUS ROG Strix 27\" 180Hz",
    "modelo": "Monitor Gamer ASUS ROG",
    "loja": "KaBuM!",
@@ -436,20 +450,6 @@
    "precisa": false
   },
   {
-   "cat": "mon",
-   "nome": "Monitor Gamer Husky Boreal 25\" 144Hz",
-   "modelo": "Monitor Gamer Husky Boreal",
-   "loja": "KaBuM!",
-   "preco": 699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt_1781118278_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": true
-  },
-  {
    "cat": "ram",
    "nome": "XPG Spectrix D35G 8GB DDR4",
    "modelo": "XPG Spectrix D35G 8GB",
@@ -476,20 +476,6 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
-  },
-  {
-   "cat": "gpu",
-   "nome": "Husky Alpha RX 580 8GB",
-   "modelo": "RX 580",
-   "loja": "KaBuM!",
-   "preco": 1099.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
-   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": true
   },
   {
    "cat": "ssd",
@@ -609,6 +595,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "It Takes Two",
+   "loja": "Steam",
+   "preco": 39.8,
+   "antes": 199,
+   "url": "https://store.steampowered.com/app/1426210",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/header_brazilian.jpg?t=1796999535",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Red Dead Redemption 2",
    "loja": "Steam",
    "preco": 74.97,
@@ -649,6 +645,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "God of War Ragnarök",
+   "loja": "Steam",
+   "preco": 149.94,
+   "antes": 249.9,
+   "url": "https://store.steampowered.com/app/2322010",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "ELDEN RING",
    "loja": "Steam",
    "preco": 178.42,
@@ -665,26 +671,6 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Black Myth: Wukong",
-   "loja": "Steam",
-   "preco": 160.99,
-   "antes": 229.99,
-   "url": "https://store.steampowered.com/app/2358720",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Forza Horizon 6",
-   "loja": "Steam",
-   "preco": 224.25,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/2483190",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
    "gratis": false,
    "ate": "04/01"
   }

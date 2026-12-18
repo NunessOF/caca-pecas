@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 às 16:39",
+ "atualizado": "18/12/2026 às 20:08",
  "ofertas": [
   {
    "cat": "tec",
@@ -24,20 +24,6 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
    "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
-   "selo": "otimo",
-   "nota": "abaixo da referência de R$ 700",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "mb",
-   "nome": "MSI PRO B550M-P WIFI6E DDR4",
-   "modelo": "MSI PRO B550M-P WIFI6E",
-   "loja": "KaBuM!",
-   "preco": 699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e",
-   "img": "https://images.kabum.com.br/produtos/fotos/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e_1791914241_original.jpg",
    "selo": "otimo",
    "nota": "abaixo da referência de R$ 700",
    "serve": true,
@@ -140,20 +126,6 @@
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
    "precisa": true
-  },
-  {
-   "cat": "cool",
-   "nome": "Water Cooler Rise Mode Gamer Black",
-   "modelo": "Water Cooler Rise Mode",
-   "loja": "KaBuM!",
-   "preco": 229.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/130043/water-cooler-rise-mode-gamer-black-rgb-240mm-amd-intel-preto-rm-wcb-02-rgb",
-   "img": "https://images.kabum.com.br/produtos/fotos/130043/water-cooler-rise-mode-gamer-black-rgb-240mm-preto-rm-wcb-02-rgb_1663776681_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
   },
   {
    "cat": "mouse",
@@ -283,15 +255,15 @@
   },
   {
    "cat": "mesa",
-   "nome": "Suporte de Mesa Articulado para Monitores de 13\" a 32\" Xtrike Me",
+   "nome": "Suporte de Mesa Articulado para Monitor de 17\" a 35\" ELG",
    "modelo": "Suporte de Mesa Articulado",
    "loja": "KaBuM!",
-   "preco": 169.99,
+   "preco": 199.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/884877/suporte-de-mesa-articulado-para-monitores-de-13-a-32-xtrike-me-ajuste-de-altura-pistao-a-gas-vesa-preto-ht-20",
-   "img": "https://images.kabum.com.br/produtos/fotos/884877/suporte-de-mesa-articulado-para-monitores-de-13-a-32-xtrike-me-ajuste-de-altura-pistao-a-gas-vesa-preto-ht-20_1755546623_original.jpg",
+   "url": "https://www.kabum.com.br/produto/469012/suporte-de-mesa-articulado-para-monitor-de-17-a-35-elg-com-pistao-a-gas-e-cabo-hdmi-2-0-vesa-grafite-f98hdmi",
+   "img": "https://images.kabum.com.br/produtos/fotos/469012/suporte-ergonomico-multiarticulado-de-mesa-para-monitor-17-a-35-elg-f98hdmi-pistao-a-gas-vesa-grafite-f98hdmi_1758798019_original.jpg",
    "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
+   "nota": "campanha PLAY NO NATAL",
    "serve": false,
    "precisa": false
   },
@@ -304,6 +276,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
    "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "mb",
+   "nome": "Gigabyte B550M Aorus Elite Rev. 1.3 DDR4",
+   "modelo": "Gigabyte B550M Aorus Elite",
+   "loja": "KaBuM!",
+   "preco": 860.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/114781/placa-mae-gigabyte-b550m-aorus-elite-rev-1-3-amd-am4-micro-atx-ddr4-preto-b550m-aorus-elite",
+   "img": "https://images.kabum.com.br/produtos/fotos/114781/placa-mae-gigabyte-b550m-aorus-elite-amd-am4-micro-atx-ddr4_1594908595_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
@@ -374,6 +360,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/716001/water-cooler-msi-mag-coreliquid-a12-argb-240mm-intel-e-amd-preto-cla12240",
    "img": "https://images.kabum.com.br/produtos/fotos/716001/water-cooler-msi-mag-coreliquid-a12-argb-24mm-intel-e-amd-preto-cla12240_1753452184_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "cool",
+   "nome": "Water Cooler Husky Glacier",
+   "modelo": "Water Cooler Husky Glacier",
+   "loja": "KaBuM!",
+   "preco": 299.9,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/593863/water-cooler-husky-glacier-iluminacao-argb-240mm-amd-e-intel-preto-hwt600pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/593863/water-cooler-husky-glacier-iluminacao-argb-240mm-amd-e-intel-preto-hwt600pt_1778609645_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
@@ -476,6 +476,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RX 580 8GB",
+   "modelo": "RX 580",
+   "loja": "KaBuM!",
+   "preco": 1099.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
+   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": true
   },
   {
    "cat": "ssd",
@@ -585,16 +599,6 @@
    "ate": "20/12"
   },
   {
-   "nome": "Yakuza Kiwami",
-   "loja": "Steam",
-   "preco": 9.09,
-   "antes": 90.9,
-   "url": "https://store.steampowered.com/app/3717330",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3717330/07bf98df23eb154febbf878a79ff02b915b6cc43/header.jpg?t=1796997636",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "It Takes Two",
    "loja": "Steam",
    "preco": 39.8,
@@ -645,16 +649,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "ELDEN RING",
    "loja": "Steam",
    "preco": 178.42,
@@ -671,6 +665,26 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Black Myth: Wukong",
+   "loja": "Steam",
+   "preco": 160.99,
+   "antes": 229.99,
+   "url": "https://store.steampowered.com/app/2358720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Bodycam",
+   "loja": "Steam",
+   "preco": 76.49,
+   "antes": 101.99,
+   "url": "https://store.steampowered.com/app/2406770",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
    "gratis": false,
    "ate": "04/01"
   }

@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 às 08:32",
+ "atualizado": "18/12/2026 às 13:09",
  "ofertas": [
   {
    "cat": "tec",
@@ -283,15 +283,15 @@
   },
   {
    "cat": "mesa",
-   "nome": "Suporte de Mesa Articulado para Monitor de 17\" a 35\" ELG",
+   "nome": "Suporte de Mesa Articulado para Monitores de 13\" a 32\" Xtrike Me",
    "modelo": "Suporte de Mesa Articulado",
    "loja": "KaBuM!",
-   "preco": 199.99,
+   "preco": 169.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/469012/suporte-de-mesa-articulado-para-monitor-de-17-a-35-elg-com-pistao-a-gas-e-cabo-hdmi-2-0-vesa-grafite-f98hdmi",
-   "img": "https://images.kabum.com.br/produtos/fotos/469012/suporte-ergonomico-multiarticulado-de-mesa-para-monitor-17-a-35-elg-f98hdmi-pistao-a-gas-vesa-grafite-f98hdmi_1758798019_original.jpg",
+   "url": "https://www.kabum.com.br/produto/884877/suporte-de-mesa-articulado-para-monitores-de-13-a-32-xtrike-me-ajuste-de-altura-pistao-a-gas-vesa-preto-ht-20",
+   "img": "https://images.kabum.com.br/produtos/fotos/884877/suporte-de-mesa-articulado-para-monitores-de-13-a-32-xtrike-me-ajuste-de-altura-pistao-a-gas-vesa-preto-ht-20_1755546623_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -305,7 +305,7 @@
    "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
    "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
    "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
+   "nota": "campanha PLAY NO NATAL",
    "serve": true,
    "precisa": false
   },
@@ -346,20 +346,6 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/473176/gabinete-gamer-redragon-wideload-lite-mid-tower-atx-e-m-atx-lateral-e-frontal-em-vidro-temperado-branco-ca-604w",
    "img": "https://images.kabum.com.br/produtos/fotos/473176/gabinete-gamer-redragon-wideload-lite-branco-ca-604w_1698430786_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "case",
-   "nome": "Gabinete Gamer Rise Mode Galaxy Glass M Mini",
-   "modelo": "Gabinete Gamer Rise Mode",
-   "loja": "KaBuM!",
-   "preco": 229.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/485727/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-sem-fans-branco-rm-ga-ggmn-fw",
-   "img": "https://images.kabum.com.br/produtos/fotos/485727/gabinete-gamer-rise-mode-galaxy-glass-m-mini-m-atx-lateral-e-frontal-em-vidro-temperado-branco-rm-ga-ggmn-fw_1753368499_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
@@ -422,20 +408,6 @@
    "precisa": true
   },
   {
-   "cat": "mon",
-   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
-   "modelo": "Monitor Gamer Curvo Husky",
-   "loja": "KaBuM!",
-   "preco": 1699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
-   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": true
-  },
-  {
    "cat": "cad",
    "nome": "Cadeira Gamer Husky Storm 100",
    "modelo": "Cadeira Gamer Husky Storm",
@@ -462,6 +434,20 @@
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
    "precisa": false
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer Husky Boreal 25\" 144Hz",
+   "modelo": "Monitor Gamer Husky Boreal",
+   "loja": "KaBuM!",
+   "preco": 699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt_1781118278_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": true
   },
   {
    "cat": "ram",
@@ -562,6 +548,20 @@
    "precisa": false
   },
   {
+   "cat": "case",
+   "nome": "Gabinete Gamer Montech Heritage Pro",
+   "modelo": "Gabinete Gamer Montech Heritage",
+   "loja": "KaBuM!",
+   "preco": 749.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/905364/gabinete-gamer-montech-heritage-pro-m-atx-mid-tower-vidro-temperado-4x-fans-preto-e-marrom-hrtgpbk",
+   "img": "https://images.kabum.com.br/produtos/fotos/905364/gabinete-gamer-montech-heritage-pro-mid-tower-vidro-temperado-preto-hrtgpbk_1756412406_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "ssd",
    "nome": "SSD SanDisk Optimus GX 7100 500GB",
    "modelo": "SSD SanDisk Optimus GX",
@@ -578,14 +578,14 @@
  ],
  "jogos": [
   {
-   "nome": "My Time at Sandrock",
+   "nome": "PlateUp!",
    "loja": "Epic Games",
    "preco": 0,
    "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/my-time-at-sandrock",
-   "img": "https://cdn1.epicgames.com/offer/e65d8864e0e84d6eb7fe228b2041c15f/EGS_MyTimeatSandrock_PatheaGames_S1_2560x1440-12c91c4639a51adc5d9064f72a35efe5",
+   "url": "https://store.epicgames.com/pt-BR/p/plateup-a99631",
+   "img": "https://cdn1.epicgames.com/spt-assets/c77b556bacac4a69b76989c30e1731a7/plateup-komv5.png",
    "gratis": true,
-   "ate": "18/12"
+   "ate": "19/12"
   },
   {
    "nome": "Jogo misterioso grátis",
@@ -595,8 +595,8 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "18/12",
-   "ate": "19/12"
+   "embreve": "19/12",
+   "ate": "20/12"
   },
   {
    "nome": "Yakuza Kiwami",
@@ -629,16 +629,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Grand Theft Auto V Enhanced",
    "loja": "Steam",
    "preco": 74.95,
@@ -649,22 +639,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Resident Evil Requiem",
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
    "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "gratis": false,
    "ate": "04/01"
   },
@@ -685,6 +665,26 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Black Myth: Wukong",
+   "loja": "Steam",
+   "preco": 160.99,
+   "antes": 229.99,
+   "url": "https://store.steampowered.com/app/2358720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Forza Horizon 6",
+   "loja": "Steam",
+   "preco": 224.25,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/2483190",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/4b9a052f98890bffe6af6ae6b60eab8e382a49b5/header_alt_assets_7.jpg?t=1797379308",
    "gratis": false,
    "ate": "04/01"
   }

@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12/2026 às 16:35",
+ "atualizado": "19/12/2026 às 19:59",
  "ofertas": [
   {
    "cat": "tec",
@@ -185,20 +185,6 @@
   },
   {
    "cat": "fone",
-   "nome": "Headset Gamer Havit",
-   "modelo": "Headset Gamer Havit",
-   "loja": "KaBuM!",
-   "preco": 223.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
-   "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": false
-  },
-  {
-   "cat": "fone",
    "nome": "Headset Gamer Sem Fio Corsair HS80 Premium",
    "modelo": "Headset Gamer Sem Fio",
    "loja": "KaBuM!",
@@ -206,6 +192,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na",
    "img": "https://images.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "fone",
+   "nome": "Headset Gamer Corsair Void Elite Wireless",
+   "modelo": "Headset Gamer Corsair Void",
+   "loja": "KaBuM!",
+   "preco": 749.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/109994/headset-gamer-corsair-void-elite-wireless-rgb-7-1-surround-drivers-50mm-branco-ca-9011202-na",
+   "img": "https://images.kabum.com.br/produtos/fotos/109994/headset-gamer-wireless-corsair-void-elite-rgb-7-1-som-surround-drivers-50mm-branco-ca-9011202_1583766390_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,

@@ -1,5 +1,5 @@
 {
- "atualizado": "18/12/2026 às 23:16",
+ "atualizado": "19/12/2026 às 01:10",
  "ofertas": [
   {
    "cat": "tec",
@@ -7,11 +7,11 @@
    "modelo": "Teclado Mecânico Gamer Machenike",
    "loja": "KaBuM!",
    "preco": 159.99,
-   "antes": 229.99,
+   "antes": 194.99,
    "url": "https://www.kabum.com.br/produto/621205/teclado-mecanico-gamer-machenike-k500-b61-rgb-switch-blue-hotswap-c-fio-pt-br-cinza-e-branco",
    "img": "https://images.kabum.com.br/produtos/fotos/621205/teclado-mecanico-gamer-machenike-k500-b61-rgb-switch-blue-layout-60-compacto-hotswap-usb-c-abnt2-cinza-jj02g300f_1776284280_original.jpg",
    "selo": "bom",
-   "nota": "30% abaixo da média dos últimos dias",
+   "nota": "18% abaixo da média dos últimos dias",
    "serve": false,
    "precisa": false
   },
@@ -353,20 +353,6 @@
   },
   {
    "cat": "cool",
-   "nome": "Water Cooler MSI MAG Coreliquid A12",
-   "modelo": "Water Cooler MSI MAG",
-   "loja": "KaBuM!",
-   "preco": 389.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/716001/water-cooler-msi-mag-coreliquid-a12-argb-240mm-intel-e-amd-preto-cla12240",
-   "img": "https://images.kabum.com.br/produtos/fotos/716001/water-cooler-msi-mag-coreliquid-a12-argb-24mm-intel-e-amd-preto-cla12240_1753452184_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "cool",
    "nome": "Water Cooler Husky Glacier",
    "modelo": "Water Cooler Husky Glacier",
    "loja": "KaBuM!",
@@ -447,6 +433,20 @@
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "cool",
+   "nome": "Water Cooler Husky Icy Comet",
+   "modelo": "Water Cooler Husky Icy",
+   "loja": "KaBuM!",
+   "preco": 399.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/593866/water-cooler-husky-icy-comet-iluminacao-argb-240mm-amd-e-intel-branco-hwt650br",
+   "img": "https://images.kabum.com.br/produtos/fotos/593866/water-cooler-husky-icy-comet-iluminacao-argb-240mm-amd-e-intel-branco-hwt650br_1778614918_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
    "precisa": false
   },
   {
@@ -615,16 +615,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Grand Theft Auto V Enhanced",
    "loja": "Steam",
    "preco": 74.95,
@@ -635,22 +625,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Resident Evil Requiem",
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
    "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "gratis": false,
    "ate": "04/01"
   },
@@ -671,6 +651,26 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Black Myth: Wukong",
+   "loja": "Steam",
+   "preco": 160.99,
+   "antes": 229.99,
+   "url": "https://store.steampowered.com/app/2358720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Bodycam",
+   "loja": "Steam",
+   "preco": 76.49,
+   "antes": 101.99,
+   "url": "https://store.steampowered.com/app/2406770",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
    "gratis": false,
    "ate": "04/01"
   }

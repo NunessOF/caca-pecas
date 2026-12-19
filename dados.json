@@ -1,5 +1,5 @@
 {
- "atualizado": "19/12/2026 às 13:05",
+ "atualizado": "19/12/2026 às 16:35",
  "ofertas": [
   {
    "cat": "tec",
@@ -367,20 +367,6 @@
   },
   {
    "cat": "mon",
-   "nome": "Monitor Gamer LG UltraGear 24\" 180Hz",
-   "modelo": "Monitor Gamer LG UltraGear",
-   "loja": "KaBuM!",
-   "preco": 1199.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/614879/monitor-gamer-lg-ultragear-24-fhd-180hz-1ms-ips-dp-e-hdmi-hdr10-freesync-g-sync-24gs60f-b",
-   "img": "https://images.kabum.com.br/produtos/fotos/614879/monitor-gamer-lg-ultragear-24-full-hd-ips-180hz-1ms-displayport-e-hdmi-nvidia-g-sync-amd-freesync-hdr10-srgb-99-24gs60f-b_1722881105_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": true
-  },
-  {
-   "cat": "mon",
    "nome": "Monitor Gamer ASUS ROG Strix 27\" 180Hz",
    "modelo": "Monitor Gamer ASUS ROG",
    "loja": "KaBuM!",
@@ -402,6 +388,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
    "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer LG UltraGear 27\" 240Hz",
+   "modelo": "Monitor Gamer LG UltraGear",
+   "loja": "KaBuM!",
+   "preco": 1799.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz",
+   "img": "https://images.kabum.com.br/produtos/fotos/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz_1763379681_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
@@ -476,20 +476,6 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
-  },
-  {
-   "cat": "gpu",
-   "nome": "Husky Alpha RX 580 8GB",
-   "modelo": "RX 580",
-   "loja": "KaBuM!",
-   "preco": 1099.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
-   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": true
   },
   {
    "cat": "ssd",
@@ -605,6 +591,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sea of Thieves: 2026 Edition",
+   "loja": "Steam",
+   "preco": 27.49,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1172620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -635,22 +631,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Ghost of Tsushima VERSÃO DO DIRETOR",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 124.95,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2215430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
    "gratis": false,
    "ate": "04/01"
   },

@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12/2026 às 13:07",
+ "atualizado": "20/12/2026 às 16:35",
  "ofertas": [
   {
    "cat": "mb",
@@ -297,20 +297,6 @@
   },
   {
    "cat": "psu",
-   "nome": "Fonte Corsair CX Series CX650 650W",
-   "modelo": "Fonte Corsair CX Series",
-   "loja": "KaBuM!",
-   "preco": 399.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-com-cabo-preto-cp-9020278-br",
-   "img": "https://images.kabum.com.br/produtos/fotos/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-sem-cabo-preto-cp-9020278-br_1714483460_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "psu",
    "nome": "Fonte Husky Sledger 650W",
    "modelo": "Fonte Husky Sledger 650W",
    "loja": "KaBuM!",
@@ -464,6 +450,20 @@
    "precisa": false
   },
   {
+   "cat": "psu",
+   "nome": "Fonte MACH1 Steady 750W",
+   "modelo": "Fonte MACH1 Steady 750W",
+   "loja": "KaBuM!",
+   "preco": 289.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/912176/fonte-mach1-steady-750w-80-plus-bronze-pfc-ativo-preto-750steady",
+   "img": "https://images.kabum.com.br/produtos/fotos/912176/fonte-mach1-steady-750w-80-plus-bronze-pfc-ativo-preto-750steady_1761245030_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "ssd",
    "nome": "SSD SanDisk Plus 1TB",
    "modelo": "SSD SanDisk Plus 1TB",
@@ -590,6 +590,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -616,16 +626,6 @@
    "antes": 274,
    "url": "https://store.steampowered.com/app/814380",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Ghost of Tsushima VERSÃO DO DIRETOR",
-   "loja": "Steam",
-   "preco": 124.95,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2215430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
    "gratis": false,
    "ate": "04/01"
   },

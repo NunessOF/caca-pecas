@@ -1,5 +1,5 @@
 {
- "atualizado": "20/12/2026 às 08:26",
+ "atualizado": "20/12/2026 às 13:07",
  "ofertas": [
   {
    "cat": "mb",
@@ -550,25 +550,14 @@
  ],
  "jogos": [
   {
-   "nome": "Jogo misterioso grátis",
+   "nome": "Graveyard Keeper",
    "loja": "Epic Games",
    "preco": 0,
    "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "url": "https://store.epicgames.com/pt-BR/p/graveyard-keeper-fa5116",
+   "img": "https://cdn1.epicgames.com/spt-assets/63b9c2996a694b0f8e0d5c6809437352/graveyard-keeper-1edcw.png",
    "gratis": true,
-   "embreve": "20/12",
    "ate": "21/12"
-  },
-  {
-   "nome": "1000xRESIST",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/1000xresist-fd0537",
-   "img": "https://cdn1.epicgames.com/spt-assets/5c9efe4c33014823b7975b59edc59d5d/1000xresist-1igwe.jpg",
-   "gratis": true,
-   "ate": "20/12"
   },
   {
    "nome": "It Takes Two",
@@ -587,6 +576,16 @@
    "antes": 299.9,
    "url": "https://store.steampowered.com/app/1174180",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/header.jpg?t=1759502961",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Sea of Thieves: 2026 Edition",
+   "loja": "Steam",
+   "preco": 27.49,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1172620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
    "gratis": false,
    "ate": "04/01"
   },
@@ -627,16 +626,6 @@
    "antes": 249.9,
    "url": "https://store.steampowered.com/app/2215430",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
    "gratis": false,
    "ate": "04/01"
   },

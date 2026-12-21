@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 às 16:41",
+ "atualizado": "21/12/2026 às 20:03",
  "ofertas": [
   {
    "cat": "mb",
@@ -115,6 +115,20 @@
   },
   {
    "cat": "mouse",
+   "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB",
+   "modelo": "Mouse Gamer Logitech G203",
+   "loja": "KaBuM!",
+   "preco": 169.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
+   "img": "https://images.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mouse",
    "nome": "Mouse Gamer Rise Mode G2 Black RGB",
    "modelo": "Mouse Gamer Rise Mode",
    "loja": "KaBuM!",
@@ -171,13 +185,13 @@
   },
   {
    "cat": "fone",
-   "nome": "Headset Gamer Sem Fio Corsair HS80 Premium",
-   "modelo": "Headset Gamer Sem Fio",
+   "nome": "Headset Gamer Havit",
+   "modelo": "Headset Gamer Havit",
    "loja": "KaBuM!",
-   "preco": 899.99,
+   "preco": 223.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na",
-   "img": "https://images.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_original.jpg",
+   "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
+   "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
@@ -185,13 +199,13 @@
   },
   {
    "cat": "fone",
-   "nome": "Headset Gamer Corsair Void Elite Wireless",
-   "modelo": "Headset Gamer Corsair Void",
+   "nome": "Headset Gamer Sem Fio Corsair HS80 Premium",
+   "modelo": "Headset Gamer Sem Fio",
    "loja": "KaBuM!",
-   "preco": 749.99,
+   "preco": 899.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/109994/headset-gamer-corsair-void-elite-wireless-rgb-7-1-surround-drivers-50mm-branco-ca-9011202-na",
-   "img": "https://images.kabum.com.br/produtos/fotos/109994/headset-gamer-wireless-corsair-void-elite-rgb-7-1-som-surround-drivers-50mm-branco-ca-9011202_1583766390_original.jpg",
+   "url": "https://www.kabum.com.br/produto/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na",
+   "img": "https://images.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
@@ -254,20 +268,6 @@
    "precisa": false
   },
   {
-   "cat": "mouse",
-   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro",
-   "modelo": "Mouse Gamer Sem Fio",
-   "loja": "KaBuM!",
-   "preco": 199.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-preto-m719rgb-pro",
-   "img": "https://images.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
-   "precisa": true
-  },
-  {
    "cat": "mb",
    "nome": "Gigabyte B550M Aorus Elite Rev. 1.3 DDR4",
    "modelo": "Gigabyte B550M Aorus Elite",
@@ -290,6 +290,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
    "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "psu",
+   "nome": "Fonte Corsair CX Series CX650 650W",
+   "modelo": "Fonte Corsair CX Series",
+   "loja": "KaBuM!",
+   "preco": 399.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-com-cabo-preto-cp-9020278-br",
+   "img": "https://images.kabum.com.br/produtos/fotos/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-sem-cabo-preto-cp-9020278-br_1714483460_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
@@ -450,20 +464,6 @@
    "precisa": false
   },
   {
-   "cat": "psu",
-   "nome": "Fonte MACH1 Steady 750W",
-   "modelo": "Fonte MACH1 Steady 750W",
-   "loja": "KaBuM!",
-   "preco": 289.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/912176/fonte-mach1-steady-750w-80-plus-bronze-pfc-ativo-preto-750steady",
-   "img": "https://images.kabum.com.br/produtos/fotos/912176/fonte-mach1-steady-750w-80-plus-bronze-pfc-ativo-preto-750steady_1761245030_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
    "cat": "ssd",
    "nome": "SSD SanDisk Plus 1TB",
    "modelo": "SSD SanDisk Plus 1TB",
@@ -605,6 +605,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -635,12 +645,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Resident Evil Requiem",
+   "nome": "Baldur's Gate 3",
    "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   },
@@ -651,16 +661,6 @@
    "antes": 274.5,
    "url": "https://store.steampowered.com/app/1245620",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Baldur's Gate 3",
-   "loja": "Steam",
-   "preco": 129.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   }

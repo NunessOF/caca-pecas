@@ -1,5 +1,5 @@
 {
- "atualizado": "21/12/2026 às 01:29",
+ "atualizado": "21/12/2026 às 08:38",
  "ofertas": [
   {
    "cat": "mb",
@@ -10,6 +10,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
    "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
+   "selo": "otimo",
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "mb",
+   "nome": "MSI PRO B550M-P WIFI6E DDR4",
+   "modelo": "MSI PRO B550M-P WIFI6E",
+   "loja": "KaBuM!",
+   "preco": 699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e",
+   "img": "https://images.kabum.com.br/produtos/fotos/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e_1791914241_original.jpg",
    "selo": "otimo",
    "nota": "abaixo da referência de R$ 700",
    "serve": true,
@@ -282,20 +296,6 @@
    "precisa": false
   },
   {
-   "cat": "mb",
-   "nome": "ASUS TUF Gaming B550M-Plus DDR4",
-   "modelo": "ASUS TUF Gaming B550M-Plus",
-   "loja": "KaBuM!",
-   "preco": 919.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
    "cat": "psu",
    "nome": "Fonte Husky Sledger 650W",
    "modelo": "Fonte Husky Sledger 650W",
@@ -367,20 +367,6 @@
   },
   {
    "cat": "mon",
-   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
-   "modelo": "Monitor Gamer Curvo Husky",
-   "loja": "KaBuM!",
-   "preco": 1699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
-   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": true
-  },
-  {
-   "cat": "mon",
    "nome": "Monitor Gamer LG UltraGear 27\" 240Hz",
    "modelo": "Monitor Gamer LG UltraGear",
    "loja": "KaBuM!",
@@ -388,6 +374,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz",
    "img": "https://images.kabum.com.br/produtos/fotos/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz_1763379681_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
+   "modelo": "Monitor Gamer Curvo Husky",
+   "loja": "KaBuM!",
+   "preco": 1699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
+   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
@@ -478,6 +478,20 @@
    "precisa": false
   },
   {
+   "cat": "gpu",
+   "nome": "Husky Alpha RX 580 8GB",
+   "modelo": "RX 580",
+   "loja": "KaBuM!",
+   "preco": 1099.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580",
+   "img": "https://images.kabum.com.br/produtos/fotos/692461/placa-de-video-husky-alpha-rx-580-amd-8gb-gddr5-256-bit-hdmi-dvi-displayport-hvg580_1773838121_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": true
+  },
+  {
    "cat": "ssd",
    "nome": "SSD Husky ThunderBoost 1TB",
    "modelo": "SSD Husky ThunderBoost 1TB",
@@ -490,6 +504,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RTX 3060 12GB",
+   "modelo": "RTX 3060",
+   "loja": "KaBuM!",
+   "preco": 3599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": true
   },
   {
    "cat": "deco",
@@ -620,16 +648,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "ELDEN RING",
    "loja": "Steam",
    "preco": 178.42,
@@ -646,6 +664,16 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Black Myth: Wukong",
+   "loja": "Steam",
+   "preco": 160.99,
+   "antes": 229.99,
+   "url": "https://store.steampowered.com/app/2358720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
    "gratis": false,
    "ate": "04/01"
   }

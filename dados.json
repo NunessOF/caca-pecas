@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 às 01:17",
+ "atualizado": "22/12/2026 às 08:29",
  "ofertas": [
   {
    "cat": "mb",
@@ -595,22 +595,22 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sea of Thieves: 2026 Edition",
+   "loja": "Steam",
+   "preco": 27.49,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1172620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
    "antes": 199.9,
    "url": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Marvel’s Spider-Man Remastered",
-   "loja": "Steam",
-   "preco": 99.96,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/1817070",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
    "gratis": false,
    "ate": "04/01"
   },
@@ -625,22 +625,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Stardew Valley",
-   "loja": "Steam",
-   "preco": 14.99,
-   "antes": 24.99,
-   "url": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
    "gratis": false,
    "ate": "04/01"
   },
@@ -661,6 +651,16 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Black Myth: Wukong",
+   "loja": "Steam",
+   "preco": 160.99,
+   "antes": 229.99,
+   "url": "https://store.steampowered.com/app/2358720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
    "gratis": false,
    "ate": "04/01"
   }

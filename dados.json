@@ -1,5 +1,5 @@
 {
- "atualizado": "22/12/2026 às 08:29",
+ "atualizado": "22/12/2026 às 13:18",
  "ofertas": [
   {
    "cat": "mb",
@@ -112,6 +112,20 @@
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
    "precisa": true
+  },
+  {
+   "cat": "cool",
+   "nome": "Water Cooler Rise Mode Gamer Black",
+   "modelo": "Water Cooler Rise Mode",
+   "loja": "KaBuM!",
+   "preco": 229.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/130043/water-cooler-rise-mode-gamer-black-rgb-240mm-amd-intel-preto-rm-wcb-02-rgb",
+   "img": "https://images.kabum.com.br/produtos/fotos/130043/water-cooler-rise-mode-gamer-black-rgb-240mm-preto-rm-wcb-02-rgb_1663776681_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
   },
   {
    "cat": "mouse",
@@ -366,20 +380,6 @@
    "precisa": false
   },
   {
-   "cat": "cool",
-   "nome": "Water Cooler Husky Glacier",
-   "modelo": "Water Cooler Husky Glacier",
-   "loja": "KaBuM!",
-   "preco": 299.9,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/593863/water-cooler-husky-glacier-iluminacao-argb-240mm-amd-e-intel-preto-hwt600pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/593863/water-cooler-husky-glacier-iluminacao-argb-240mm-amd-e-intel-preto-hwt600pt_1778609645_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
    "cat": "mon",
    "nome": "Monitor Gamer ASUS ROG Strix 27\" 180Hz",
    "modelo": "Monitor Gamer ASUS ROG",
@@ -564,6 +564,16 @@
  ],
  "jogos": [
   {
+   "nome": "Dungeon Clawler",
+   "loja": "Epic Games",
+   "preco": 0,
+   "antes": 0,
+   "url": "https://store.epicgames.com/pt-BR/p/dungeon-clawler-e9f16f",
+   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
+   "gratis": true,
+   "ate": "23/12"
+  },
+  {
    "nome": "Jogo misterioso grátis",
    "loja": "Epic Games",
    "preco": 0,
@@ -571,8 +581,8 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "22/12",
-   "ate": "23/12"
+   "embreve": "23/12",
+   "ate": "24/12"
   },
   {
    "nome": "It Takes Two",
@@ -625,12 +635,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Resident Evil Requiem",
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
    "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "gratis": false,
    "ate": "04/01"
   },
@@ -655,12 +665,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Black Myth: Wukong",
+   "nome": "Bodycam",
    "loja": "Steam",
-   "preco": 160.99,
-   "antes": 229.99,
-   "url": "https://store.steampowered.com/app/2358720",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "preco": 76.49,
+   "antes": 101.99,
+   "url": "https://store.steampowered.com/app/2406770",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2406770/36264077393918f3945447eed3d6374cdf21e69a/header.jpg?t=1797531809",
    "gratis": false,
    "ate": "04/01"
   }

@@ -1,6 +1,34 @@
 {
- "atualizado": "23/12/2026 às 08:33",
+ "atualizado": "23/12/2026 às 13:18",
  "ofertas": [
+  {
+   "cat": "mb",
+   "nome": "MSI PRO B550M-P WIFI6E DDR4",
+   "modelo": "MSI PRO B550M-P WIFI6E",
+   "loja": "KaBuM!",
+   "preco": 699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e",
+   "img": "https://images.kabum.com.br/produtos/fotos/1057572/placa-mae-msi-pro-b550m-p-wifi6e-amd-am4-matx-ddr4-wi-fi-6e-bluetooth-prob550mpwife6e_1791914241_original.jpg",
+   "selo": "otimo",
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "mb",
+   "nome": "MSI B550M-A PRO DDR4",
+   "modelo": "MSI B550M-A PRO DDR4",
+   "loja": "KaBuM!",
+   "preco": 699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/941257/placa-mae-msi-b550m-a-pro-amd-am4-micro-atx-ddr4-b550mapro",
+   "img": "https://images.kabum.com.br/produtos/fotos/941257/placa-mae-msi-b550m-a-pro-amd-am4-micro-atx-ddr4-b550mapro_1783963824_original.jpg",
+   "selo": "otimo",
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
+   "precisa": false
+  },
   {
    "cat": "cpu",
    "nome": "AMD Ryzen 5 5500",
@@ -282,34 +310,6 @@
    "precisa": false
   },
   {
-   "cat": "mb",
-   "nome": "ASUS TUF Gaming B550M-Plus DDR4",
-   "modelo": "ASUS TUF Gaming B550M-Plus",
-   "loja": "KaBuM!",
-   "preco": 919.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "mb",
-   "nome": "ASUS ROG Strix B550-F Gaming II DDR4",
-   "modelo": "ASUS ROG Strix B550-F",
-   "loja": "KaBuM!",
-   "preco": 1599.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/264899/placa-mae-asus-rog-strix-b550-f-gaming-ii-amd-am4-aura-sync-rgb-atx-ddr4-wi-fi-preto-90mb19v0-m0eay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/264899/placa-mae-asus-rog-strix-b550-f-gaming-ii-am4-atx-ddr4-wifi-aura-sync-rgb-90mb14s0-m0eay0_1637756349_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
    "cat": "psu",
    "nome": "Fonte Corsair CX Series CX650 650W",
    "modelo": "Fonte Corsair CX Series",
@@ -564,16 +564,6 @@
  ],
  "jogos": [
   {
-   "nome": "Dungeon Clawler",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/dungeon-clawler-e9f16f",
-   "img": "https://cdn1.epicgames.com/spt-assets/501429a4254b439b9786564447bf28dc/dungeon-clawler-7sfc6.png",
-   "gratis": true,
-   "ate": "23/12"
-  },
-  {
    "nome": "Jogo misterioso grátis",
    "loja": "Epic Games",
    "preco": 0,
@@ -581,7 +571,17 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "23/12",
+   "embreve": "24/12",
+   "ate": "25/12"
+  },
+  {
+   "nome": "Fortune Seller",
+   "loja": "Epic Games",
+   "preco": 0,
+   "antes": 0,
+   "url": "https://store.epicgames.com/pt-BR/p/fortune-seller-218103",
+   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
+   "gratis": true,
    "ate": "24/12"
   },
   {
@@ -605,22 +605,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sea of Thieves: 2026 Edition",
-   "loja": "Steam",
-   "preco": 27.49,
-   "antes": 109.99,
-   "url": "https://store.steampowered.com/app/1172620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
    "antes": 199.9,
    "url": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Marvel’s Spider-Man Remastered",
+   "loja": "Steam",
+   "preco": 99.96,
+   "antes": 249.9,
+   "url": "https://store.steampowered.com/app/1817070",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
    "gratis": false,
    "ate": "04/01"
   },
@@ -635,12 +635,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
    "gratis": false,
    "ate": "04/01"
   },
@@ -665,12 +665,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Black Myth: Wukong",
+   "nome": "Hollow Knight: Silksong",
    "loja": "Steam",
-   "preco": 160.99,
-   "antes": 229.99,
-   "url": "https://store.steampowered.com/app/2358720",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
+   "preco": 44.99,
+   "antes": 59.99,
+   "url": "https://store.steampowered.com/app/1030300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
    "gratis": false,
    "ate": "04/01"
   }

@@ -1,20 +1,6 @@
 {
- "atualizado": "23/12/2026 às 01:19",
+ "atualizado": "23/12/2026 às 08:33",
  "ofertas": [
-  {
-   "cat": "mb",
-   "nome": "ASUS PRIME B550M-A DDR4",
-   "modelo": "ASUS PRIME B550M-A DDR4",
-   "loja": "KaBuM!",
-   "preco": 666.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
-   "selo": "otimo",
-   "nota": "abaixo da referência de R$ 700",
-   "serve": true,
-   "precisa": false
-  },
   {
    "cat": "cpu",
    "nome": "AMD Ryzen 5 5500",
@@ -310,6 +296,20 @@
    "precisa": false
   },
   {
+   "cat": "mb",
+   "nome": "ASUS ROG Strix B550-F Gaming II DDR4",
+   "modelo": "ASUS ROG Strix B550-F",
+   "loja": "KaBuM!",
+   "preco": 1599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/264899/placa-mae-asus-rog-strix-b550-f-gaming-ii-amd-am4-aura-sync-rgb-atx-ddr4-wi-fi-preto-90mb19v0-m0eay0",
+   "img": "https://images.kabum.com.br/produtos/fotos/264899/placa-mae-asus-rog-strix-b550-f-gaming-ii-am4-atx-ddr4-wifi-aura-sync-rgb-90mb14s0-m0eay0_1637756349_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "psu",
    "nome": "Fonte Corsair CX Series CX650 650W",
    "modelo": "Fonte Corsair CX Series",
@@ -492,6 +492,20 @@
    "precisa": false
   },
   {
+   "cat": "gpu",
+   "nome": "Husky Alpha RTX 3060 12GB",
+   "modelo": "RTX 3060",
+   "loja": "KaBuM!",
+   "preco": 3599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": true
+  },
+  {
    "cat": "deco",
    "nome": "Luminária Led para Monitor Rise Mode Lumina 33cm 24\"",
    "modelo": "Luminária Led para Monitor",
@@ -591,12 +605,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sons Of The Forest",
+   "nome": "Sea of Thieves: 2026 Edition",
    "loja": "Steam",
-   "preco": 24.02,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/1326470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "preco": 27.49,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1172620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
    "gratis": false,
    "ate": "04/01"
   },
@@ -611,16 +625,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Marvel’s Spider-Man Remastered",
-   "loja": "Steam",
-   "preco": 99.96,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/1817070",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Grand Theft Auto V Enhanced",
    "loja": "Steam",
    "preco": 74.95,
@@ -631,12 +635,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "God of War Ragnarök",
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
    "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Baldur's Gate 3",
+   "loja": "Steam",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   },
@@ -651,12 +665,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Baldur's Gate 3",
+   "nome": "Black Myth: Wukong",
    "loja": "Steam",
-   "preco": 129.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "preco": 160.99,
+   "antes": 229.99,
+   "url": "https://store.steampowered.com/app/2358720",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header.jpg?t=1760601605",
    "gratis": false,
    "ate": "04/01"
   }

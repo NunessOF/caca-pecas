@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026 às 08:35",
+ "atualizado": "24/12/2026 às 13:21",
  "ofertas": [
   {
    "cat": "mb",
@@ -112,6 +112,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
+  },
+  {
+   "cat": "mouse",
+   "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB",
+   "modelo": "Mouse Gamer Logitech G203",
+   "loja": "KaBuM!",
+   "preco": 169.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
+   "img": "https://images.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": true
   },
   {
    "cat": "mouse",
@@ -252,20 +266,6 @@
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
    "precisa": false
-  },
-  {
-   "cat": "mouse",
-   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro",
-   "modelo": "Mouse Gamer Sem Fio",
-   "loja": "KaBuM!",
-   "preco": 199.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-preto-m719rgb-pro",
-   "img": "https://images.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
-   "precisa": true
   },
   {
    "cat": "mb",
@@ -478,6 +478,20 @@
    "precisa": false
   },
   {
+   "cat": "case",
+   "nome": "Gabinete Gamer Liketec Dasha V2",
+   "modelo": "Gabinete Gamer Liketec Dasha",
+   "loja": "KaBuM!",
+   "preco": 169.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/883979/gabinete-gamer-liketec-dasha-v2-cubo-m-atx-mini-tower-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-lc-mt-cubodashav2-sf",
+   "img": "https://images.kabum.com.br/produtos/fotos/883979/gabinete-gamer-liketec-dasha-v2-cubo-m-atx-mini-tower-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-lc-mt-cubodashav2-sf_1785862029_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "ssd",
    "nome": "SSD Husky ThunderBoost 1TB",
    "modelo": "SSD Husky ThunderBoost 1TB",
@@ -490,6 +504,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RTX 3060 12GB",
+   "modelo": "RTX 3060",
+   "loja": "KaBuM!",
+   "preco": 3599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": true
   },
   {
    "cat": "deco",
@@ -520,20 +548,6 @@
    "precisa": false
   },
   {
-   "cat": "case",
-   "nome": "Gabinete Gamer Montech Heritage Pro",
-   "modelo": "Gabinete Gamer Montech Heritage",
-   "loja": "KaBuM!",
-   "preco": 749.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/905364/gabinete-gamer-montech-heritage-pro-m-atx-mid-tower-vidro-temperado-4x-fans-preto-e-marrom-hrtgpbk",
-   "img": "https://images.kabum.com.br/produtos/fotos/905364/gabinete-gamer-montech-heritage-pro-mid-tower-vidro-temperado-preto-hrtgpbk_1756412406_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
    "cat": "ssd",
    "nome": "SSD SanDisk Optimus GX 7100 500GB",
    "modelo": "SSD SanDisk Optimus GX",
@@ -550,6 +564,16 @@
  ],
  "jogos": [
   {
+   "nome": "Sea of Stars: Sunset Edition",
+   "loja": "Epic Games",
+   "preco": 0,
+   "antes": 0,
+   "url": "https://store.epicgames.com/pt-BR/p/sea-of-stars-sunset-edition-c9cf97",
+   "img": "https://cdn1.epicgames.com/spt-assets/97b217e3fcfc497b8b465e415e100e91/sea-of-stars-sunset-edition-e1dt5.jpg",
+   "gratis": true,
+   "ate": "25/12"
+  },
+  {
    "nome": "Jogo misterioso grátis",
    "loja": "Epic Games",
    "preco": 0,
@@ -557,18 +581,8 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "24/12",
-   "ate": "25/12"
-  },
-  {
-   "nome": "Fortune Seller",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/fortune-seller-218103",
-   "img": "https://cdn1.epicgames.com/spt-assets/3c0718aa4b08464eb049d8c05afab31b/fortune-seller-dsox8.jpg",
-   "gratis": true,
-   "ate": "24/12"
+   "embreve": "25/12",
+   "ate": "26/12"
   },
   {
    "nome": "It Takes Two",
@@ -621,22 +635,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Resident Evil Requiem",
    "loja": "Steam",
    "preco": 170.43,
    "antes": 299,
    "url": "https://store.steampowered.com/app/3764200",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Baldur's Gate 3",
+   "loja": "Steam",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   },
@@ -651,12 +665,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Baldur's Gate 3",
+   "nome": "Hollow Knight: Silksong",
    "loja": "Steam",
-   "preco": 129.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "preco": 44.99,
+   "antes": 59.99,
+   "url": "https://store.steampowered.com/app/1030300",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
    "gratis": false,
    "ate": "04/01"
   }

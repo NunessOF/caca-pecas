@@ -1,5 +1,5 @@
 {
- "atualizado": "23/12/2026 às 20:08",
+ "atualizado": "23/12/2026 às 23:22",
  "ofertas": [
   {
    "cat": "mb",
@@ -59,16 +59,16 @@
   },
   {
    "cat": "cpu",
-   "nome": "AMD Ryzen 5 7600",
-   "modelo": "Ryzen 5 7600",
+   "nome": "AMD Ryzen 7 5700X",
+   "modelo": "Ryzen 7 5700X",
    "loja": "KaBuM!",
-   "preco": 1657.95,
+   "preco": 1994.22,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/405799/processador-amd-ryzen-5-7600-3-8ghz-5-1ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001015box",
-   "img": "https://images.kabum.com.br/produtos/fotos/405799/processador-amd-ryzen-5-7600-5-1ghz-max-turbo-cache-38mb-am5-6-nucleos-video-integrado-100-100001015box_1763580138_original.jpg",
+   "url": "https://www.kabum.com.br/produto/320797/processador-amd-ryzen-7-5700x-3-4ghz-4-6ghz-max-turbo-cache-36mb-8-nucleos-16-threads-am4-sem-video-integrado-100-100000926wof",
+   "img": "https://images.kabum.com.br/produtos/fotos/320797/processador-amd-ryzen-7-5700x-cache-36mb-3-8ghz-4-6ghz-max-turbo-am4-100-100000926wof_1647636511_original.jpg",
    "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
    "precisa": false
   },
   {
@@ -80,20 +80,6 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/89621/memoria-ram-corsair-vengeance-lpx-16gb-2400mhz-ddr4-cl16-preto-cmk16gx4m1a2400c16",
    "img": "https://images.kabum.com.br/produtos/fotos/89621/89621_index_gg.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "ram",
-   "nome": "Husky Impulse 8GB DDR4",
-   "modelo": "Husky Impulse 8GB DDR4",
-   "loja": "KaBuM!",
-   "preco": 1099.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/922165/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/922165/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt_1764013535_original.jpg",
    "selo": "",
    "nota": "campanha PLAY NO NATAL",
    "serve": true,
@@ -464,6 +450,20 @@
    "precisa": false
   },
   {
+   "cat": "ram",
+   "nome": "Kingston Fury Beast 8GB DDR4",
+   "modelo": "Kingston Fury Beast 8GB",
+   "loja": "KaBuM!",
+   "preco": 809.83,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/172365/memoria-ram-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8",
+   "img": "https://images.kabum.com.br/produtos/fotos/172365/memoria-ram-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8_1742845663_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "ssd",
    "nome": "SSD SanDisk Plus 1TB",
    "modelo": "SSD SanDisk Plus 1TB",
@@ -591,6 +591,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -621,22 +631,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "God of War Ragnarök",
-   "loja": "Steam",
-   "preco": 149.94,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2322010",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2322010/header.jpg?t=1776465233",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },

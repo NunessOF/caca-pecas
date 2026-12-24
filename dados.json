@@ -1,5 +1,5 @@
 {
- "atualizado": "24/12/2026 às 01:20",
+ "atualizado": "24/12/2026 às 08:35",
  "ofertas": [
   {
    "cat": "mb",
@@ -394,20 +394,6 @@
    "precisa": true
   },
   {
-   "cat": "mon",
-   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
-   "modelo": "Monitor Gamer Curvo Husky",
-   "loja": "KaBuM!",
-   "preco": 1699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
-   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": false,
-   "precisa": true
-  },
-  {
    "cat": "cad",
    "nome": "Cadeira Gamer Husky Storm 100",
    "modelo": "Cadeira Gamer Husky Storm",
@@ -434,6 +420,20 @@
    "nota": "campanha PLAY NO NATAL",
    "serve": false,
    "precisa": false
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer Husky Boreal 25\" 144Hz",
+   "modelo": "Monitor Gamer Husky Boreal",
+   "loja": "KaBuM!",
+   "preco": 699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt_1781118278_original.jpg",
+   "selo": "",
+   "nota": "campanha PLAY NO NATAL",
+   "serve": false,
+   "precisa": true
   },
   {
    "cat": "ram",
@@ -591,16 +591,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sons Of The Forest",
-   "loja": "Steam",
-   "preco": 24.02,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/1326470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -631,6 +621,26 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "loja": "Steam",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Resident Evil Requiem",
+   "loja": "Steam",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "ELDEN RING",
    "loja": "Steam",
    "preco": 178.42,
@@ -647,16 +657,6 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Hollow Knight: Silksong",
-   "loja": "Steam",
-   "preco": 44.99,
-   "antes": 59.99,
-   "url": "https://store.steampowered.com/app/1030300",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
    "gratis": false,
    "ate": "04/01"
   }

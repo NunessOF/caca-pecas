@@ -1,5 +1,5 @@
 {
- "atualizado": "26/12/2026 às 08:25",
+ "atualizado": "26/12/2026 às 13:03",
  "ofertas": [
   {
    "cat": "tec",
@@ -199,15 +199,15 @@
   },
   {
    "cat": "fone",
-   "nome": "Headset Gamer Rise Mode G1 Special Edition White",
-   "modelo": "Headset Gamer Rise Mode",
+   "nome": "Headset Gamer Sem Fio Corsair HS80 Premium",
+   "modelo": "Headset Gamer Sem Fio",
    "loja": "KaBuM!",
-   "preco": 266.99,
+   "preco": 899.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/544174/headset-gamer-rise-mode-g1-special-edition-white-driver-50mm-led-rainbow-usb-e-p3-35mm-branco-rm-hs-g1se-w",
-   "img": "https://images.kabum.com.br/produtos/fotos/544174/headset-gamer-rise-mode-g1-special-edition-white-driver-50mm-usb-e-3-5-branco-rm-hs-g1se-w_1729601903_original.jpg",
+   "url": "https://www.kabum.com.br/produto/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na",
+   "img": "https://images.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_original.jpg",
    "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
+   "nota": "campanha PLAY NO NATAL",
    "serve": false,
    "precisa": false
   },
@@ -550,16 +550,6 @@
  ],
  "jogos": [
   {
-   "nome": "DEATHLOOP",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/deathloop",
-   "img": "https://cdn1.epicgames.com/salesEvent/salesEvent/EGS_DEATHLOOP_ArkaneStudios_S1_2560x1440-bf6d342edbd2411ccf24e326852fca93",
-   "gratis": true,
-   "ate": "26/12"
-  },
-  {
    "nome": "Jogo misterioso grátis",
    "loja": "Epic Games",
    "preco": 0,
@@ -567,7 +557,17 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "26/12",
+   "embreve": "27/12",
+   "ate": "28/12"
+  },
+  {
+   "nome": "UNBEATABLE",
+   "loja": "Epic Games",
+   "preco": 0,
+   "antes": 0,
+   "url": "https://store.epicgames.com/pt-BR/p/unbeatable-e0ea49",
+   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
+   "gratis": true,
    "ate": "27/12"
   },
   {
@@ -631,16 +631,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Resident Evil Requiem",
-   "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "ELDEN RING",
    "loja": "Steam",
    "preco": 178.42,
@@ -657,6 +647,16 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Forza Horizon 6",
+   "loja": "Steam",
+   "preco": 224.25,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/2483190",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
    "gratis": false,
    "ate": "04/01"
   }

@@ -1,5 +1,5 @@
 {
- "atualizado": "27/12/2026 às 12:59",
+ "atualizado": "27/12/2026 às 16:33",
  "ofertas": [
   {
    "cat": "mb",
@@ -557,18 +557,7 @@
    "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
    "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
    "gratis": true,
-   "embreve": "27/12",
    "ate": "28/12"
-  },
-  {
-   "nome": "UNBEATABLE",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/unbeatable-e0ea49",
-   "img": "https://cdn1.epicgames.com/spt-assets/d87816d1c9bf4a348d604fe9e0eadf4e/unbeatable-1cwd2.jpg",
-   "gratis": true,
-   "ate": "27/12"
   },
   {
    "nome": "Jogo misterioso grátis",
@@ -580,6 +569,16 @@
    "gratis": true,
    "embreve": "28/12",
    "ate": "29/12"
+  },
+  {
+   "nome": "Hogwarts Legacy",
+   "loja": "Steam",
+   "preco": 24.99,
+   "antes": 249.99,
+   "url": "https://store.steampowered.com/app/990080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+   "gratis": false,
+   "ate": "04/01"
   },
   {
    "nome": "It Takes Two",
@@ -602,12 +601,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sons Of The Forest",
+   "nome": "Sea of Thieves: 2026 Edition",
    "loja": "Steam",
-   "preco": 24.02,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/1326470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "preco": 27.49,
+   "antes": 109.99,
+   "url": "https://store.steampowered.com/app/1172620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
    "gratis": false,
    "ate": "04/01"
   },
@@ -638,16 +637,6 @@
    "antes": 149.9,
    "url": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Resident Evil Requiem",
-   "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },

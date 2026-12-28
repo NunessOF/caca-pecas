@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 às 01:39",
+ "atualizado": "28/12/2026 às 08:44",
  "ofertas": [
   {
    "cat": "mb",
@@ -492,6 +492,34 @@
    "precisa": false
   },
   {
+   "cat": "ssd",
+   "nome": "SSD Husky ThunderBoost 1TB",
+   "modelo": "SSD Husky ThunderBoost 1TB",
+   "loja": "KaBuM!",
+   "preco": 1299.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/626786/ssd-pcie-husky-thunderboost-1tb-m-2-nvme-leitura-2400mb-s-gravacao-1700mb-s-preto-hssd0021000",
+   "img": "https://images.kabum.com.br/produtos/fotos/626786/ssd-pcie-husky-thunderboost-1tb-m-2-nvme-leitura-2400mb-s-gravacao-1700mb-s-preto-hssd0021000_1745951910_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "gpu",
+   "nome": "Husky Alpha RTX 3060 12GB",
+   "modelo": "RTX 3060",
+   "loja": "KaBuM!",
+   "preco": 3599.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
+   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": true
+  },
+  {
    "cat": "deco",
    "nome": "Luminária Led para Monitor Rise Mode Lumina 33cm 24\"",
    "modelo": "Luminária Led para Monitor",
@@ -532,20 +560,6 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
-  },
-  {
-   "cat": "ssd",
-   "nome": "SSD Kingston NV3 1TB",
-   "modelo": "SSD Kingston NV3 1TB",
-   "loja": "KaBuM!",
-   "preco": 1249.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g",
-   "img": "https://images.kabum.com.br/produtos/fotos/621162/ssd-pcie-kingston-nv3-1-tb-m-2-2280-nvme-leitura-6000-mb-s-e-gravacao-4000-mb-s-snv3s-1000g_1726082185_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
   }
  ],
  "jogos": [
@@ -569,6 +583,16 @@
    "gratis": true,
    "embreve": "28/12",
    "ate": "29/12"
+  },
+  {
+   "nome": "Hogwarts Legacy",
+   "loja": "Steam",
+   "preco": 24.99,
+   "antes": 249.99,
+   "url": "https://store.steampowered.com/app/990080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+   "gratis": false,
+   "ate": "04/01"
   },
   {
    "nome": "It Takes Two",
@@ -631,12 +655,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Stardew Valley",
+   "nome": "ELDEN RING",
    "loja": "Steam",
-   "preco": 14.99,
-   "antes": 24.99,
-   "url": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "preco": 178.42,
+   "antes": 274.5,
+   "url": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
    "gratis": false,
    "ate": "04/01"
   },
@@ -647,16 +671,6 @@
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "ELDEN RING",
-   "loja": "Steam",
-   "preco": 178.42,
-   "antes": 274.5,
-   "url": "https://store.steampowered.com/app/1245620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
    "gratis": false,
    "ate": "04/01"
   }

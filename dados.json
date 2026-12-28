@@ -1,6 +1,20 @@
 {
- "atualizado": "28/12/2026 às 08:44",
+ "atualizado": "28/12/2026 às 13:19",
  "ofertas": [
+  {
+   "cat": "mb",
+   "nome": "ASUS PRIME B550M-A DDR4",
+   "modelo": "ASUS PRIME B550M-A DDR4",
+   "loja": "KaBuM!",
+   "preco": 666.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
+   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
+   "selo": "otimo",
+   "nota": "abaixo da referência de R$ 700",
+   "serve": true,
+   "precisa": false
+  },
   {
    "cat": "mb",
    "nome": "MSI B550M-A PRO DDR4",
@@ -67,21 +81,21 @@
    "url": "https://www.kabum.com.br/produto/320797/processador-amd-ryzen-7-5700x-3-4ghz-4-6ghz-max-turbo-cache-36mb-8-nucleos-16-threads-am4-sem-video-integrado-100-100000926wof",
    "img": "https://images.kabum.com.br/produtos/fotos/320797/processador-amd-ryzen-7-5700x-cache-36mb-3-8ghz-4-6ghz-max-turbo-am4-100-100000926wof_1647636511_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": true,
    "precisa": false
   },
   {
    "cat": "ram",
-   "nome": "Corsair Vengeance LPX 16GB DDR4",
-   "modelo": "Corsair Vengeance LPX 16GB",
+   "nome": "Husky Impulse 8GB DDR4",
+   "modelo": "Husky Impulse 8GB DDR4",
    "loja": "KaBuM!",
-   "preco": 1129.99,
+   "preco": 1099.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/89621/memoria-ram-corsair-vengeance-lpx-16gb-2400mhz-ddr4-cl16-preto-cmk16gx4m1a2400c16",
-   "img": "https://images.kabum.com.br/produtos/fotos/89621/89621_index_gg.jpg",
+   "url": "https://www.kabum.com.br/produto/922165/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/922165/memoria-ram-husky-impulse-8gb-3200mhz-ddr4-cl22-preto-hrm001083222pt_1764013535_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": true,
    "precisa": false
   },
@@ -95,7 +109,7 @@
    "url": "https://www.kabum.com.br/produto/384627/placa-de-video-rtx-3060-ventus-2x-msi-nvidia-geforce-12gb-gddr6-dlss-ray-tracing-rtx-3060-ventus-2x-12g-oc",
    "img": "https://images.kabum.com.br/produtos/fotos/384627/placa-de-video-msi-nvidia-geforce-rtx-3060-ventus-2x-12gb-gddr6-dlss-ray-tracing-912-v397-272_1663850312_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": true
   },
@@ -123,7 +137,7 @@
    "url": "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
    "img": "https://images.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": true
   },
@@ -165,7 +179,7 @@
    "url": "https://www.kabum.com.br/produto/401376/teclado-gamer-redragon-lakshmi-switch-brown-layout-60-abnt2-preto-k606-og-bk-gy-pt-brown-",
    "img": "https://images.kabum.com.br/produtos/fotos/401376/teclado-gamer-redragon-lakshmi-switch-brown-layout-60-abnt2-preto-k606-og-bk-gy-pt-brown-_1700577178_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -179,7 +193,7 @@
    "url": "https://www.kabum.com.br/produto/506048/teclado-mecanico-gamer-rise-mode-gm1-black-rgb-switch-outemu-brown-rm-tcm-gm1-bbro",
    "img": "https://images.kabum.com.br/produtos/fotos/506048/teclado-mecanico-gamer-rise-mode-gm1-black-rgb-switch-outemu-brown-rm-tcm-gm1-bbro_1715631747_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -193,7 +207,7 @@
    "url": "https://www.kabum.com.br/produto/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d",
    "img": "https://images.kabum.com.br/produtos/fotos/102770/headset-gamer-havit-drivers-53mm-microfone-plugavel-3-5mm-pc-ps4-xbox-one-preto-hv-h2002d_1772477463_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": false
   },
@@ -207,7 +221,7 @@
    "url": "https://www.kabum.com.br/produto/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na",
    "img": "https://images.kabum.com.br/produtos/fotos/216705/headset-gamer-sem-fio-corsair-hs80-premium-rgb-surround-dolby-atmos-wireless-drivers-50mm-preto-ca-9011235-na_1636559754_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": false
   },
@@ -221,7 +235,7 @@
    "url": "https://www.kabum.com.br/produto/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb",
    "img": "https://images.kabum.com.br/produtos/fotos/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb_1747227673_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": false
   },
@@ -235,7 +249,7 @@
    "url": "https://www.kabum.com.br/produto/371589/mousepad-gamer-hyperx-pulsefire-mat-medio-300x360mm-preto-hmpm1-m-4z7x3aa",
    "img": "https://images.kabum.com.br/produtos/fotos/371589/mousepad-hyperx-pulsefire-medio-hmpm1-m-4z7x3aa_1659547447_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": false
   },
@@ -249,7 +263,7 @@
    "url": "https://www.kabum.com.br/produto/480097/suporte-de-mesa-articulado-para-monitor-de-17-a-32-north-bayou-ajustes-com-pistao-a-gas-grafite-f80-nb",
    "img": "https://images.kabum.com.br/produtos/fotos/480097/suporte-de-mesa-articulado-para-monitor-de-17-a-30-north-bayou-ajuste-de-altura-com-pistao-a-gas-f80-nb_1767190288_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -263,7 +277,7 @@
    "url": "https://www.kabum.com.br/produto/469012/suporte-de-mesa-articulado-para-monitor-de-17-a-35-elg-com-pistao-a-gas-e-cabo-hdmi-2-0-vesa-grafite-f98hdmi",
    "img": "https://images.kabum.com.br/produtos/fotos/469012/suporte-ergonomico-multiarticulado-de-mesa-para-monitor-17-a-35-elg-f98hdmi-pistao-a-gas-vesa-grafite-f98hdmi_1758798019_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -277,49 +291,7 @@
    "url": "https://www.kabum.com.br/produto/114781/placa-mae-gigabyte-b550m-aorus-elite-rev-1-3-amd-am4-micro-atx-ddr4-preto-b550m-aorus-elite",
    "img": "https://images.kabum.com.br/produtos/fotos/114781/placa-mae-gigabyte-b550m-aorus-elite-amd-am4-micro-atx-ddr4_1594908595_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "mb",
-   "nome": "ASUS TUF Gaming B550M-Plus DDR4",
-   "modelo": "ASUS TUF Gaming B550M-Plus",
-   "loja": "KaBuM!",
-   "preco": 919.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "psu",
-   "nome": "Fonte Corsair CX Series CX650 650W",
-   "modelo": "Fonte Corsair CX Series",
-   "loja": "KaBuM!",
-   "preco": 399.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-com-cabo-preto-cp-9020278-br",
-   "img": "https://images.kabum.com.br/produtos/fotos/516056/fonte-corsair-cx-series-cx650-650w-80-plus-bronze-sem-cabo-preto-cp-9020278-br_1714483460_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "psu",
-   "nome": "Fonte Husky Sledger 650W",
-   "modelo": "Fonte Husky Sledger 650W",
-   "loja": "KaBuM!",
-   "preco": 279.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt_1765564037_original.jpg",
-   "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
   },
@@ -333,7 +305,7 @@
    "url": "https://www.kabum.com.br/produto/473176/gabinete-gamer-redragon-wideload-lite-mid-tower-atx-e-m-atx-lateral-e-frontal-em-vidro-temperado-branco-ca-604w",
    "img": "https://images.kabum.com.br/produtos/fotos/473176/gabinete-gamer-redragon-wideload-lite-branco-ca-604w_1698430786_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": true,
    "precisa": false
   },
@@ -375,7 +347,7 @@
    "url": "https://www.kabum.com.br/produto/626864/monitor-gamer-asus-rog-strix-27-qhd-180hz-1ms-fast-ips-vrr-g-sync-freesync-hdr-400-usb-c-altura-ajustavel-xg27acs",
    "img": "https://images.kabum.com.br/produtos/fotos/626864/monitor-gamer-asus-rog-strix-xg27acs-27-ips-qhd-180hz-1ms-displayport-hdmi-e-usb-c-g-sync-freesync-hdr-preto-90lm09q0-b011x1_1741381526_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": true
   },
@@ -389,7 +361,7 @@
    "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
    "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": true
   },
@@ -403,7 +375,7 @@
    "url": "https://www.kabum.com.br/produto/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz",
    "img": "https://images.kabum.com.br/produtos/fotos/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz_1763379681_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": true
   },
@@ -417,7 +389,7 @@
    "url": "https://www.kabum.com.br/produto/311424/cadeira-gamer-husky-storm-100-ate-120kg-almofadas-reclinavel-135-pu-preta-hcg100pt",
    "img": "https://images.kabum.com.br/produtos/fotos/311424/cadeira-gamer-husky-storm-100-ate-120kg-almofadas-reclinavel-135-pu-preta-hcg100pt_1774547645_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -431,7 +403,7 @@
    "url": "https://www.kabum.com.br/produto/134176/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-preta-hcg700pt",
    "img": "https://images.kabum.com.br/produtos/fotos/134176/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-preta-hcg700pt_1760035650_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -445,7 +417,7 @@
    "url": "https://www.kabum.com.br/produto/943844/memoria-xpg-spectrix-d35g-8gb-rgb-ddr4-3200-mhz-cl16-preto-ax4u32008g16a-sbkd35g",
    "img": "https://images.kabum.com.br/produtos/fotos/943844/memoria-xpg-spectrix-d35g-8gb-rgb-ddr4-3200-mhz-cl16-preto-ax4u32008g16a-sbkd35g_1760548174_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": true,
    "precisa": false
   },
@@ -459,7 +431,7 @@
    "url": "https://www.kabum.com.br/produto/172365/memoria-ram-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8",
    "img": "https://images.kabum.com.br/produtos/fotos/172365/memoria-ram-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8_1742845663_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha RENOVA SETUP",
    "serve": true,
    "precisa": false
   },
@@ -478,16 +450,16 @@
    "precisa": false
   },
   {
-   "cat": "case",
-   "nome": "Gabinete Gamer Liketec Dasha V2",
-   "modelo": "Gabinete Gamer Liketec Dasha",
+   "cat": "psu",
+   "nome": "Fonte XPG Core Reactor II VE 750W",
+   "modelo": "Fonte XPG Core Reactor",
    "loja": "KaBuM!",
-   "preco": 169.99,
+   "preco": 699.89,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/883979/gabinete-gamer-liketec-dasha-v2-cubo-m-atx-mini-tower-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-lc-mt-cubodashav2-sf",
-   "img": "https://images.kabum.com.br/produtos/fotos/883979/gabinete-gamer-liketec-dasha-v2-cubo-m-atx-mini-tower-frontal-e-lateral-em-vidro-temperado-sem-fans-preto-lc-mt-cubodashav2-sf_1785862029_original.jpg",
+   "url": "https://www.kabum.com.br/produto/514895/fonte-xpg-core-reactor-ii-ve-750w-80-plus-gold-modular-pfc-ativo-preto-75261425",
+   "img": "https://images.kabum.com.br/produtos/fotos/514895/fonte-xpg-core-reactor-ii-ve-750w-75261425_1721238276_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
   },
@@ -506,20 +478,6 @@
    "precisa": false
   },
   {
-   "cat": "gpu",
-   "nome": "Husky Alpha RTX 3060 12GB",
-   "modelo": "RTX 3060",
-   "loja": "KaBuM!",
-   "preco": 3599.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/996572/placa-de-video-husky-alpha-rtx-3060-nvidia-12gb-gddr6-192-bit-dual-fan-hdmi-3x-displayport-hvg023060",
-   "img": "https://images.kabum.com.br/produtos/fotos/996572/placa-de-video-husky-alpha-rtx-3060-hvg023060_1772198737_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": true
-  },
-  {
    "cat": "deco",
    "nome": "Luminária Led para Monitor Rise Mode Lumina 33cm 24\"",
    "modelo": "Luminária Led para Monitor",
@@ -529,7 +487,7 @@
    "url": "https://www.kabum.com.br/produto/531312/luminaria-led-para-monitor-rise-mode-lumina-33cm-monitores-24-a-27-polegadas-plano-preto-rm-lmf-33-b",
    "img": "https://images.kabum.com.br/produtos/fotos/531312/luminaria-led-para-monitor-rise-mode-lumina-33cm-monitores-24-a-27-polegadas-plano-preto-rm-lmf-33-b_1730205981_original.jpg",
    "selo": "",
-   "nota": "campanha PLAY NO NATAL",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -545,6 +503,34 @@
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
+   "precisa": false
+  },
+  {
+   "cat": "psu",
+   "nome": "Fonte Montech Beta 2 750W",
+   "modelo": "Fonte Montech Beta 2",
+   "loja": "KaBuM!",
+   "preco": 419.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/993319/fonte-montech-beta-2-750w-preto-beta2750w",
+   "img": "https://images.kabum.com.br/produtos/fotos/993319/fonte-montech-beta-2-750w-preto-beta2750w_1775138239_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "case",
+   "nome": "Gabinete Gamer Montech Heritage Pro",
+   "modelo": "Gabinete Gamer Montech Heritage",
+   "loja": "KaBuM!",
+   "preco": 749.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/905364/gabinete-gamer-montech-heritage-pro-m-atx-mid-tower-vidro-temperado-4x-fans-preto-e-marrom-hrtgpbk",
+   "img": "https://images.kabum.com.br/produtos/fotos/905364/gabinete-gamer-montech-heritage-pro-mid-tower-vidro-temperado-preto-hrtgpbk_1756412406_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
+   "serve": true,
    "precisa": false
   },
   {
@@ -564,14 +550,14 @@
  ],
  "jogos": [
   {
-   "nome": "Monument Valley 3",
+   "nome": "Alien: Isolation",
    "loja": "Epic Games",
    "preco": 0,
    "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/monument-valley-3-e8f642",
-   "img": "https://cdn1.epicgames.com/spt-assets/4b555b48044646f78cb7a98425cc083e/monument-valley-3-128ta.png",
+   "url": "https://store.epicgames.com/pt-BR/p/alien-isolation",
+   "img": "https://cdn1.epicgames.com/df37f065c3f14eadbf011177396e2966/offer/EGS_AlienIsolation_CreativeAssembly_S5-1920x1080-1cf3b9a86adcefeebf903451b1b3fb49.jpg",
    "gratis": true,
-   "ate": "28/12"
+   "ate": "29/12"
   },
   {
    "nome": "Jogo misterioso grátis",
@@ -581,8 +567,8 @@
    "url": "https://store.epicgames.com/pt-BR/free-games",
    "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
    "gratis": true,
-   "embreve": "28/12",
-   "ate": "29/12"
+   "embreve": "29/12",
+   "ate": "30/12"
   },
   {
    "nome": "Hogwarts Legacy",
@@ -655,22 +641,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "ELDEN RING",
-   "loja": "Steam",
-   "preco": 178.42,
-   "antes": 274.5,
-   "url": "https://store.steampowered.com/app/1245620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Baldur's Gate 3",
    "loja": "Steam",
    "preco": 129.99,
    "antes": 199.99,
    "url": "https://store.steampowered.com/app/1086940",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "ELDEN RING",
+   "loja": "Steam",
+   "preco": 178.42,
+   "antes": 274.5,
+   "url": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
    "gratis": false,
    "ate": "04/01"
   }

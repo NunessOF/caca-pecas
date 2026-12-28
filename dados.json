@@ -1,5 +1,5 @@
 {
- "atualizado": "28/12/2026 às 13:19",
+ "atualizado": "28/12/2026 às 16:38",
  "ofertas": [
   {
    "cat": "mb",
@@ -80,6 +80,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/320797/processador-amd-ryzen-7-5700x-3-4ghz-4-6ghz-max-turbo-cache-36mb-8-nucleos-16-threads-am4-sem-video-integrado-100-100000926wof",
    "img": "https://images.kabum.com.br/produtos/fotos/320797/processador-amd-ryzen-7-5700x-cache-36mb-3-8ghz-4-6ghz-max-turbo-am4-100-100000926wof_1647636511_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "ram",
+   "nome": "Corsair Vengeance LPX 16GB DDR4",
+   "modelo": "Corsair Vengeance LPX 16GB",
+   "loja": "KaBuM!",
+   "preco": 1129.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/89621/memoria-ram-corsair-vengeance-lpx-16gb-2400mhz-ddr4-cl16-preto-cmk16gx4m1a2400c16",
+   "img": "https://images.kabum.com.br/produtos/fotos/89621/89621_index_gg.jpg",
    "selo": "",
    "nota": "campanha RENOVA SETUP",
    "serve": true,
@@ -422,20 +436,6 @@
    "precisa": false
   },
   {
-   "cat": "ram",
-   "nome": "Kingston Fury Beast 8GB DDR4",
-   "modelo": "Kingston Fury Beast 8GB",
-   "loja": "KaBuM!",
-   "preco": 809.83,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/172365/memoria-ram-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8",
-   "img": "https://images.kabum.com.br/produtos/fotos/172365/memoria-ram-kingston-fury-beast-8gb-3200mhz-ddr4-cl16-preto-kf432c16bb-8_1742845663_original.jpg",
-   "selo": "",
-   "nota": "campanha RENOVA SETUP",
-   "serve": true,
-   "precisa": false
-  },
-  {
    "cat": "ssd",
    "nome": "SSD SanDisk Plus 1TB",
    "modelo": "SSD SanDisk Plus 1TB",
@@ -444,20 +444,6 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/499278/ssd-sandisk-plus-nvme-1tb-m-2-pcle-gen3-leitura-3-200-e-gravacao-acima-de-3-200-preto-sdssda3n-1t00-g26",
    "img": "https://images.kabum.com.br/produtos/fotos/499278/ssd-1t-sandisk-plus-nvme-m-2-pcle-gen3-leitura-3-200-e-gravacao-acima-de-3-200-sdssda3n-1t00-g26_1704290603_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
-   "precisa": false
-  },
-  {
-   "cat": "psu",
-   "nome": "Fonte XPG Core Reactor II VE 750W",
-   "modelo": "Fonte XPG Core Reactor",
-   "loja": "KaBuM!",
-   "preco": 699.89,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/514895/fonte-xpg-core-reactor-ii-ve-750w-80-plus-gold-modular-pfc-ativo-preto-75261425",
-   "img": "https://images.kabum.com.br/produtos/fotos/514895/fonte-xpg-core-reactor-ii-ve-750w-75261425_1721238276_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
@@ -520,16 +506,16 @@
    "precisa": false
   },
   {
-   "cat": "case",
-   "nome": "Gabinete Gamer Montech Heritage Pro",
-   "modelo": "Gabinete Gamer Montech Heritage",
+   "cat": "psu",
+   "nome": "Fonte Corsair RMx Series RM750x 750W",
+   "modelo": "Fonte Corsair RMx Series",
    "loja": "KaBuM!",
-   "preco": 749.99,
+   "preco": 879.9,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/905364/gabinete-gamer-montech-heritage-pro-m-atx-mid-tower-vidro-temperado-4x-fans-preto-e-marrom-hrtgpbk",
-   "img": "https://images.kabum.com.br/produtos/fotos/905364/gabinete-gamer-montech-heritage-pro-mid-tower-vidro-temperado-preto-hrtgpbk_1756412406_original.jpg",
+   "url": "https://www.kabum.com.br/produto/872573/fonte-corsair-rmx-series-rm750x-750w-atx-3-1-cybenetics-gold-modular-preto-cp-9020285-br",
+   "img": "https://images.kabum.com.br/produtos/fotos/872573/fonte-corsair-rmx-series-rm750x-750w-atx-3-1-cybenetics-gold-modular-preto-cp-9020285-br_1753209910_original.jpg",
    "selo": "",
-   "nota": "campanha RENOVA SETUP",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
   },
@@ -544,6 +530,20 @@
    "img": "https://images.kabum.com.br/produtos/fotos/1003574/ssd-sandisk-optimus-gx-7100-500gb-m-2-nvme-pcie-gen4-leitura-6-800-mb-s-gravacao-5-800-mb-s-sdsp71500gan-000e0_1787668424_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "case",
+   "nome": "Gabinete Gamer Husky Dome 20",
+   "modelo": "Gabinete Gamer Husky Dome",
+   "loja": "KaBuM!",
+   "preco": 199.9,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/992307/gabinete-gamer-husky-dome-20-mini-tower-m-atx-lateral-e-frontal-em-vidro-usb-3-0-3-ventoinhas-rgb-preto-hgn20pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/992307/gabinete-com-fans-hpci001pt_1794847507_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
    "serve": true,
    "precisa": false
   }
@@ -601,6 +601,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -627,16 +637,6 @@
    "antes": 149.9,
    "url": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Resident Evil Requiem",
-   "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },

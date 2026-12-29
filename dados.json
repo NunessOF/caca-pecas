@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 às 02:31",
+ "atualizado": "29/12/2026 às 08:37",
  "ofertas": [
   {
    "cat": "mb",
@@ -126,20 +126,6 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
    "precisa": false
-  },
-  {
-   "cat": "mouse",
-   "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB",
-   "modelo": "Mouse Gamer Logitech G203",
-   "loja": "KaBuM!",
-   "preco": 169.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
-   "img": "https://images.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
-   "precisa": true
   },
   {
    "cat": "mouse",
@@ -280,6 +266,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
+  },
+  {
+   "cat": "mouse",
+   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro",
+   "modelo": "Mouse Gamer Sem Fio",
+   "loja": "KaBuM!",
+   "preco": 199.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-preto-m719rgb-pro",
+   "img": "https://images.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": true
   },
   {
    "cat": "mb",
@@ -591,22 +591,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sons Of The Forest",
-   "loja": "Steam",
-   "preco": 24.02,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/1326470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
    "antes": 199.9,
    "url": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "iRacing",
+   "loja": "Steam",
+   "preco": 14.51,
+   "antes": 36.29,
+   "url": "https://store.steampowered.com/app/266410",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
    "gratis": false,
    "ate": "04/01"
   },
@@ -621,32 +621,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Ghost of Tsushima VERSÃO DO DIRETOR",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 124.95,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2215430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Stardew Valley",
-   "loja": "Steam",
-   "preco": 14.99,
-   "antes": 24.99,
-   "url": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Baldur's Gate 3",
-   "loja": "Steam",
-   "preco": 129.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },
@@ -657,6 +637,16 @@
    "antes": 274.5,
    "url": "https://store.steampowered.com/app/1245620",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Baldur's Gate 3",
+   "loja": "Steam",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   }

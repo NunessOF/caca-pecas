@@ -1,20 +1,6 @@
 {
- "atualizado": "28/12/2026 às 20:10",
+ "atualizado": "29/12/2026 às 00:19",
  "ofertas": [
-  {
-   "cat": "mb",
-   "nome": "ASUS PRIME B550M-A DDR4",
-   "modelo": "ASUS PRIME B550M-A DDR4",
-   "loja": "KaBuM!",
-   "preco": 666.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0",
-   "img": "https://images.kabum.com.br/produtos/fotos/952750/placa-mae-asus-prime-b550m-a-amd-am4-matx-ddr4-preto-90mb15k0-m0eay0_1784215897_original.jpg",
-   "selo": "otimo",
-   "nota": "abaixo da referência de R$ 700",
-   "serve": true,
-   "precisa": false
-  },
   {
    "cat": "mb",
    "nome": "MSI B550M-A PRO DDR4",
@@ -310,6 +296,20 @@
    "precisa": false
   },
   {
+   "cat": "mb",
+   "nome": "ASUS TUF Gaming B550M-Plus DDR4",
+   "modelo": "ASUS TUF Gaming B550M-Plus",
+   "loja": "KaBuM!",
+   "preco": 919.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4-preto-90mb14a0-c1bay0",
+   "img": "https://images.kabum.com.br/produtos/fotos/115216/placa-mae-asus-tuf-gaming-b550m-plus-amd-am4-matx-ddr4_1724074976_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
    "cat": "case",
    "nome": "Gabinete Gamer Redragon Wideload Lite 604W",
    "modelo": "Gabinete Gamer Redragon Wideload",
@@ -571,16 +571,6 @@
    "ate": "30/12"
   },
   {
-   "nome": "Hogwarts Legacy",
-   "loja": "Steam",
-   "preco": 24.99,
-   "antes": 249.99,
-   "url": "https://store.steampowered.com/app/990080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "It Takes Two",
    "loja": "Steam",
    "preco": 39.8,
@@ -601,12 +591,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sea of Thieves: 2026 Edition",
+   "nome": "Sons Of The Forest",
    "loja": "Steam",
-   "preco": 27.49,
-   "antes": 109.99,
-   "url": "https://store.steampowered.com/app/1172620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172620/579c6d544424019a032f4add98e8f923925c1cef/header.jpg?t=1793617680",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
    "gratis": false,
    "ate": "04/01"
   },
@@ -641,12 +631,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "ELDEN RING",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 178.42,
-   "antes": 274.5,
-   "url": "https://store.steampowered.com/app/1245620",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },
@@ -659,6 +649,16 @@
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
+  },
+  {
+   "nome": "ELDEN RING",
+   "loja": "Steam",
+   "preco": 178.42,
+   "antes": 274.5,
+   "url": "https://store.steampowered.com/app/1245620",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "gratis": false,
+   "ate": "04/01"
   }
  ],
  "cupons": [
@@ -669,14 +669,6 @@
    "regras": "1 por CPF, 1 unidade; lista com RTX 5060/5070, RX 9070; vendido pela KaBuM!",
    "url": "https://www.kabum.com.br/promocao/CP1ZAFADINHO10",
    "ate": "31/12"
-  },
-  {
-   "loja": "Pichau",
-   "codigo": "DINGOBELLS",
-   "desc": "20% OFF em selecionados (mouses, Kraken Core 360, mousepads)",
-   "regras": "Só itens da lista do cupom; 1 cupom por pedido",
-   "url": "https://www.pichau.com.br/promocao/cupons/DINGOBELLS",
-   "ate": "28/12"
   }
  ]
 }

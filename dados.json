@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 às 13:17",
+ "atualizado": "29/12/2026 às 16:47",
  "ofertas": [
   {
    "cat": "mb",
@@ -41,6 +41,20 @@
    "selo": "otimo",
    "nota": "abaixo da referência de R$ 700",
    "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "ram",
+   "nome": "para Notebook Husky 8GB DDR4",
+   "modelo": "para Notebook Husky 8GB",
+   "loja": "KaBuM!",
+   "preco": 449.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/643765/memoria-ram-para-notebook-husky-8gb-3200mhz-ddr4-cl19-hrmn001083219pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/643765/memoria-ram-para-notebook-husky-8gb-3200mhz-ddr4-cl19-hrmn001083219pt_1745952493_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
+   "serve": false,
    "precisa": false
   },
   {
@@ -272,12 +286,12 @@
    "nome": "Mousepad Gamer HyperX Pulsefire Mat",
    "modelo": "Mousepad Gamer HyperX Pulsefire",
    "loja": "KaBuM!",
-   "preco": 99.99,
+   "preco": 199.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/371589/mousepad-gamer-hyperx-pulsefire-mat-medio-300x360mm-preto-hmpm1-m-4z7x3aa",
-   "img": "https://images.kabum.com.br/produtos/fotos/371589/mousepad-hyperx-pulsefire-medio-hmpm1-m-4z7x3aa_1659547447_original.jpg",
+   "url": "https://www.kabum.com.br/produto/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa",
+   "img": "https://images.kabum.com.br/produtos/fotos/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa_1770065869_original.jpg",
    "selo": "",
-   "nota": "campanha RENOVA SETUP",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -325,13 +339,13 @@
   },
   {
    "cat": "psu",
-   "nome": "Fonte Corsair CX Series CX750 750W",
-   "modelo": "Fonte Corsair CX Series",
+   "nome": "Fonte Husky Sledger 650W",
+   "modelo": "Fonte Husky Sledger 650W",
    "loja": "KaBuM!",
-   "preco": 449.99,
+   "preco": 279.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/516057/fonte-corsair-cx-series-cx750-750w-80-plus-bronze-com-cabo-preto-cp-9020279-br",
-   "img": "https://images.kabum.com.br/produtos/fotos/516057/fonte-corsair-cx-series-cx750-750w-80-plus-bronze-sem-cabo-preto-cp-9020279-br_1714484853_original.jpg",
+   "url": "https://www.kabum.com.br/produto/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt",
+   "img": "https://images.kabum.com.br/produtos/fotos/603223/fonte-husky-sledger-650w-80-plus-bronze-cybenetics-bronze-pfc-ativo-bivolt-hfn650pt_1765564037_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": true,
@@ -447,20 +461,6 @@
    "selo": "",
    "nota": "campanha RENOVA SETUP",
    "serve": false,
-   "precisa": false
-  },
-  {
-   "cat": "ram",
-   "nome": "XPG Spectrix D35G 8GB DDR4",
-   "modelo": "XPG Spectrix D35G 8GB",
-   "loja": "KaBuM!",
-   "preco": 699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/943844/memoria-xpg-spectrix-d35g-8gb-rgb-ddr4-3200-mhz-cl16-preto-ax4u32008g16a-sbkd35g",
-   "img": "https://images.kabum.com.br/produtos/fotos/943844/memoria-xpg-spectrix-d35g-8gb-rgb-ddr4-3200-mhz-cl16-preto-ax4u32008g16a-sbkd35g_1760548174_original.jpg",
-   "selo": "",
-   "nota": "campanha RENOVA SETUP",
-   "serve": true,
    "precisa": false
   },
   {
@@ -601,6 +601,16 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -621,12 +631,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Stardew Valley",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 14.99,
-   "antes": 24.99,
-   "url": "https://store.steampowered.com/app/413150",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg?t=1786554168",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },
@@ -647,16 +657,6 @@
    "antes": 274.5,
    "url": "https://store.steampowered.com/app/1245620",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Project Zomboid",
-   "loja": "Steam",
-   "preco": 56.27,
-   "antes": 83.99,
-   "url": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
    "gratis": false,
    "ate": "04/01"
   }

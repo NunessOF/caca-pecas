@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Caça Peças</title>
 <meta name="claude:search" content="Site animado de promoções de hardware, setup e quarto gamer em lojas brasileiras confiáveis, atualizado 6 vezes por dia. Tem destaques em carrossel, cartões 3D com foto real, histórico de preço com gráfico, alerta de preço, montador de PC com orçamento e checagem de compatibilidade, comparação entre lojas, jogos grátis e em promoção (Epic, Steam), cupons com botão de copiar, compartilhar no WhatsApp e instalação como aplicativo. Parecido com um agregador de ofertas como Pelando ou Promobit, focado em PC.">
-<meta name="theme-color" content="#0b0d12">
+<meta name="theme-color" content="#0b0b0d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -276,13 +276,234 @@ footer{background:#0b0d12;color:#9ca3af}
 footer b{color:#fff}
 ::selection{background:var(--acc);color:#fff}
 </style>
+<style id="repaginado">
+/* ===== Repaginação v4 (29/12/2026). Escolha do Vini, por escrito: PRETO E LARANJA.
+   Sistema simples: preto, cinzas e só o laranja como destaque (botões, preços, "Ver oferta", logo, item ativo,
+   hover e números). Nada de cor por categoria ou por grupo. Blocos e divisórias em cinza.
+   Passar o mouse sutil: só sombra, borda ou fundo, 220 ms ease-out. Sem a faixa que passa. ===== */
+:root{
+  color-scheme:dark;
+  --o:#ff7a1a;--o2:#ff9b45;--o3:#e0600a;   /* laranja: destaque (claro / escuro) */
+  --acc:var(--o);--acc2:var(--o2);--vi:var(--o);--vi2:var(--o2);--ok:var(--o);
+  --bg:#0b0b0d;
+  --card:#141518;--solid:#141518;--card2:#1b1c20;
+  --ink:#f1f1f3;--mut:#9b9ca3;--mut2:#6c6d74;
+  --line:#26272d;--line2:#33343b;
+  --deep:#0b0b0d;
+  --ease:cubic-bezier(.23,1,.32,1);--t:220ms;
+  --glow:0 12px 28px -20px rgba(0,0,0,.9);
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:
+  radial-gradient(50rem 36rem at -10% -8%,rgba(255,122,26,.07),transparent 60%),
+  radial-gradient(44rem 34rem at 110% 10%,rgba(255,255,255,.035),transparent 60%),
+  radial-gradient(48rem 38rem at 90% 105%,rgba(255,122,26,.05),transparent 60%)}
+h1,h2,h3{letter-spacing:-.01em}
+.prog{height:3px;background:var(--o)}
+.tick,#tick{display:none!important}
+::selection{background:var(--o);color:#111}
+
+/* topo */
+header{background:rgba(11,11,13,.85);color:var(--ink);border-bottom:1px solid var(--line);
+  backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .45s var(--ease),box-shadow .3s}
+header.rolou{box-shadow:0 10px 30px -22px rgba(0,0,0,.9)}
+.logo{color:var(--ink)}
+.logo b{color:var(--ink)}.logo b i{font-style:normal;color:var(--o)}
+.logo svg,.logo:hover svg{transform:none!important}
+.srch input{border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.srch input:focus{border-color:var(--o);box-shadow:0 0 0 4px rgba(255,122,26,.16)}
+.srch input::placeholder{color:var(--mut2)}
+.srch svg{stroke:var(--mut)}
+.mbtn,.inst{border:1px solid var(--line2);background:var(--card);color:var(--ink);transition:background var(--t) var(--ease),color var(--t) var(--ease),border-color var(--t) var(--ease)}
+.mbtn:hover,.inst:hover{border-color:var(--o)}
+.mbtn[aria-expanded=true]{background:var(--o);color:#140800;border-color:transparent}
+
+/* ===== menu: blocos e divisórias em cinza; laranja só no ativo, no hover e nos números ===== */
+.mp{background:#0f1012;border-bottom:1px solid var(--line);box-shadow:0 30px 60px -24px rgba(0,0,0,.8);transition:opacity .25s var(--ease),transform .4s var(--ease),visibility .25s}
+nav{gap:14px;padding-block:16px 22px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));align-items:start}
+.mg{border:1px solid var(--line);border-radius:16px;padding:12px 10px 10px;background:var(--card)}
+.mg h5{color:var(--mut);padding:0 6px 9px;margin:0 2px 8px;border-bottom:1px solid var(--line2)}
+nav a{color:var(--ink);border:1px solid transparent;margin:3px 0;min-height:44px;padding:8px 10px 8px 12px;gap:10px;justify-content:flex-start;background:var(--card2);
+  transition:background var(--t) var(--ease),border-color var(--t) var(--ease),color var(--t) var(--ease)}
+nav a::before{content:"";flex:none;width:3px;align-self:stretch;border-radius:3px;background:var(--line2);transition:background var(--t) var(--ease)}
+nav a b{margin-left:auto;background:rgba(255,122,26,.13);color:var(--o2);font-weight:800;min-width:26px;text-align:center}
+nav a:hover,nav a:focus-visible{transform:none;background:#202126;border-color:rgba(255,122,26,.45)}
+nav a:hover::before,nav a:focus-visible::before{background:var(--o)}
+nav a:active{background:#25262b}
+nav a.on{background:var(--o);color:#140800;border-color:transparent}
+nav a.on::before{background:rgba(0,0,0,.35)}
+nav a.on b{background:rgba(0,0,0,.2);color:#140800}
+nav a b.y{background:var(--o);color:#140800}
+
+/* destaque: preto com brilho laranja discreto */
+.hero{background:
+  radial-gradient(70% 80% at 100% 0%,rgba(255,122,26,.20),transparent 55%),
+  radial-gradient(60% 70% at 0% 100%,rgba(255,122,26,.07),transparent 60%),
+  linear-gradient(140deg,#111214,#17181b 60%,#1c1612);
+  margin:16px max(5vw,16px) 0;border-radius:24px;max-width:1240px;border:1px solid var(--line);box-shadow:0 30px 60px -34px rgba(0,0,0,.9)}
+@media(min-width:1340px){.hero{margin-inline:auto}}
+.hero::before{background:radial-gradient(420px circle at var(--sx) var(--sy),rgba(255,255,255,.05),transparent 70%)}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:28px 28px;
+  -webkit-mask-image:linear-gradient(to left,#000,transparent 75%);mask-image:linear-gradient(to left,#000,transparent 75%)}
+.hero .wrap{z-index:1}
+.hero h1 span{color:var(--o);animation:none}
+.fl{opacity:.08;filter:grayscale(1)}
+.stats div{background:rgba(255,255,255,.04);border:1px solid var(--line2)}
+.stats b{color:var(--ink)}
+.stats span{color:var(--mut)}
+.live i{background:var(--o);animation:none;box-shadow:0 0 0 3px rgba(255,122,26,.2)}
+.slide{background:rgba(255,255,255,.03);border:1px solid var(--line2);transform:none!important}
+.slide .lj,.slide s{color:var(--mut)}
+.slide .tg{background:var(--o);color:#140800}
+.slide .pz{color:var(--o)}
+.slide .art,.mq .art{background:radial-gradient(70% 75% at 50% 42%,#2a2b30,#111214 78%)}
+.go{background:var(--o);color:#140800;box-shadow:none;transition:background var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.go::after{display:none}
+.go:hover{transform:none;background:var(--o2);box-shadow:0 8px 22px -12px rgba(255,122,26,.8)}
+.cbar button{border:1px solid var(--line2);background:var(--card);color:var(--ink);transition:border-color var(--t) var(--ease)}
+.cbar button:hover{background:var(--card);border-color:var(--o)}
+.dots i{background:var(--line2)}.dots i b{background:var(--o)}
+
+/* ===== cartões: cinza, laranja só no preço, no desconto e no hover ===== */
+.card,.game,.cup,.slot,.side,.empty{background:var(--card);border:1px solid var(--line);box-shadow:var(--glow)}
+.card{border-radius:18px;transform:none!important;transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.card .gl{display:none}
+.card:hover{border-color:rgba(255,122,26,.55);box-shadow:0 16px 30px -22px rgba(255,122,26,.45)}
+.card:hover .art,.card:hover .ph img,.game:hover img{transform:none}
+.card .art{background:radial-gradient(80% 80% at 50% 40%,#2a2b30,#111214)}
+.ph img{background:radial-gradient(85% 85% at 50% 45%,#fff 55%,#e9e9ec)}
+.card h3{border-top:1px solid var(--line);padding-top:10px;margin-top:6px}
+.off{background:var(--o);color:#140800;font-weight:800;transform:none;box-shadow:none}
+.fav{background:rgba(11,11,13,.6);transform:none}
+.fav.on{background:var(--o);color:#140800}
+.card .pz,.game .pz,.tot,.code span{color:var(--o)}
+.card s,.game s{color:var(--mut2)}
+.card .lj,.card .nt,.hl{color:var(--mut)}.hl b{color:var(--ink)}
+.loja{font-weight:600;color:var(--ink)}
+.pill,.pill.low,.pill.lj2{background:var(--card2);color:var(--mut);border:1px solid var(--line2)}
+.pill.ok{background:rgba(255,122,26,.12);color:var(--o2);border:1px solid rgba(255,122,26,.3)}
+.pill.hit{background:var(--o);color:#140800;border:0}
+.card.hit{border-color:var(--o);box-shadow:0 0 0 1px var(--o)}
+.card a.v{background:var(--o);color:#140800;box-shadow:none;transition:background var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.card a.v:hover{background:var(--o2);color:#140800;box-shadow:0 8px 18px -12px rgba(255,122,26,.8)}
+.ib{background:var(--card2);color:var(--ink);border:1px solid var(--line2);transition:border-color var(--t) var(--ease),background var(--t) var(--ease),color var(--t) var(--ease)}
+.ib:hover{transform:none;border-color:var(--o)}
+.ib.on{background:var(--o);color:#140800;border-color:var(--o)}
+.ib.wa:hover{background:var(--card2);color:var(--ink);border-color:var(--o)}
+.head h2{display:flex;align-items:center;gap:12px;color:var(--ink)}
+.head h2::before{content:"";flex:none;width:5px;height:24px;border-radius:3px;background:var(--o)}
+.head label,.lead{color:var(--mut)}
+.head select,.slot select,.side input,.mx input{background:var(--card2);border-color:var(--line2);color:var(--ink)}
+.empty{color:var(--mut);border-style:dashed}
+.game{transition:border-color var(--t) var(--ease),box-shadow var(--t) var(--ease)}
+.game:hover{transform:none;border-color:rgba(255,122,26,.55);box-shadow:0 16px 30px -22px rgba(255,122,26,.45)}
+.game .gi{background:#111214}
+.free{background:var(--o);color:#140800}.free.soon{background:var(--card2);color:var(--ink);border:1px solid var(--line2)}
+.code{border-color:var(--o);background:rgba(255,122,26,.06)}
+.code button{background:var(--o);color:#140800}
+.cup p{color:var(--mut)}
+.slot.bad{border-color:#e5484d}.slot.warn{border-color:var(--o2)}
+.chk .ok i{background:var(--o);color:#140800}.chk .warn i{background:var(--o2);color:#140800}
+.btn2{background:var(--card2);color:var(--ink);border-color:var(--line2);transition:border-color var(--t) var(--ease)}
+.btn2:hover{border-color:var(--o)}
+.bud{background:var(--card2)}.bud i{background:var(--o)}
+.mx{border-color:var(--line)}.mx>div{background:var(--card2)}.mx small{color:var(--mut)}
+.mx li a:hover,.mx .lk a:hover{color:var(--o);border-color:var(--o)}
+dialog{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:24px}
+dialog[open]{animation:dz .4s var(--ease)}
+@keyframes dz{from{opacity:0;transform:scale(.97) translateY(10px)}}
+dialog::backdrop{background:rgba(0,0,0,.7);backdrop-filter:blur(5px)}
+.toast{background:var(--o);color:#140800;box-shadow:0 14px 30px -14px rgba(0,0,0,.9)}
+.how div{border:1px solid var(--line);border-top:3px solid var(--o);background:var(--card);border-radius:16px;padding:16px 18px;box-shadow:var(--glow)}
+.how b{color:var(--ink)}.how p{color:var(--mut)}
+footer{background:#08080a;color:var(--mut);border-top:1px solid var(--line)}
+footer b{color:var(--o)}
+
+/* ===== movimento: entradas suaves; mouse sutil ===== */
+.card{animation:in .55s var(--ease) both;animation-delay:calc(var(--i)*35ms)}
+.game{animation:in .55s var(--ease) both;animation-delay:calc(var(--i)*40ms)}
+@keyframes in{from{opacity:0;translate:0 16px}}
+.pg.on{animation:pgIn .4s var(--ease)}
+@keyframes pgIn{from{opacity:0;translate:0 10px}}
+.hero h1,.stats,#cw{animation:up .7s var(--ease) both}
+.stats{animation-delay:.06s}#cw{animation-delay:.12s}
+@keyframes up{from{opacity:0;translate:0 14px}}
+.mp.open .mg{animation:mi .35s var(--ease) both}
+.rv{opacity:0;translate:0 18px;transition:opacity .6s var(--ease),translate .6s var(--ease)}
+.rv.vi{opacity:1;translate:none}
+
+/* ===== celular: respiro, toques grandes ===== */
+@media(max-width:600px){
+  .px{padding-left:20px;padding-right:20px}
+  html{scroll-padding-top:90px}
+  .bar{gap:10px;padding-block:10px 12px;min-height:0}
+  .logo{font-size:19px;gap:8px}.logo svg{width:34px;height:34px}
+  .mbtn{margin-left:auto;max-width:46vw;min-height:46px;padding:0 14px 0 12px}
+  .srch{order:3}
+  .srch input{min-height:48px}
+  .srch svg{top:15px}
+  .inst{order:2;margin-left:0;min-height:46px;padding:0 12px}
+  header.esconde{transform:translateY(-100%)}
+  .hero{margin:14px 12px 0;border-radius:20px;padding:28px 18px 22px}
+  .hero h1{font-size:34px;line-height:1.08}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:20px 0 22px}
+  .stats div{padding:12px 14px;border-radius:14px}
+  .stats b{font-size:28px}
+  .stats b.live{font-size:14px;line-height:1.3;align-items:flex-start;min-height:28px}.stats b.live i{margin-top:5px;flex:none}
+  .slide{padding:12px 12px 18px;gap:14px;border-radius:18px}
+  .slide>div:last-child{padding:0 4px}
+  .slide h2{font-size:22px;line-height:1.15}
+  .go{min-height:50px;width:100%;justify-content:center;font-size:16px}
+  .cbar{margin-top:14px}
+  main{padding-block:30px 10px}
+  .head{margin-bottom:22px;gap:14px}
+  .head label{width:100%;justify-content:space-between}
+  .head select{flex:1;max-width:220px}
+  .grid,.gg,.cg{gap:22px}
+  .card{padding:12px 12px 16px;gap:10px;border-radius:20px}
+  .card h3{font-size:17px}
+  .card .pz{font-size:29px}
+  .card .lj,.card .nt,.hl{font-size:14px}
+  .acts{gap:8px;margin-top:6px}
+  .card a.v,.ib{min-height:48px}.ib{width:48px;height:48px}
+  .off{top:22px;left:22px}.fav{top:18px;right:18px}
+  .game,.cup{padding:12px 12px 16px;gap:10px;border-radius:18px}
+  .slot{padding:12px;gap:12px;margin-bottom:14px;border-radius:16px}
+  .side{position:static;padding:22px;border-radius:20px}
+  .lead{margin:-10px 0 22px;line-height:1.6}
+  .how{gap:14px}
+  .mq{padding:18px;gap:16px}
+  dialog{max-width:calc(100vw - 20px);border-radius:20px}
+  .toast{bottom:20px;max-width:calc(100vw - 32px);text-align:center}
+  nav{gap:12px;padding-block:14px 22px}
+  nav a{min-height:48px}
+  footer{line-height:1.7}
+}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;translate:none}header.esconde{transform:none}}
+@supports (animation-timeline:view()){@media(prefers-reduced-motion:no-preference){
+  .grid .card,.gg .game{animation:in linear both;animation-timeline:view();animation-range:entry 0% entry 40%;animation-delay:0s}
+}}
+/* ===== compatibilidade com o molde do site real (GitHub), que tinha um visual azul e amarelo por cima ===== */
+:root{--yel:var(--o);--acc-d:var(--o3)}
+.hero h1{letter-spacing:-.025em;line-height:1.02}
+.hero h1 span{color:var(--o);background:none;padding:0}
+.stats div{transition:border-color var(--t) var(--ease)}
+.stats div:hover{transform:none;border-color:rgba(255,122,26,.5)}
+.slide{color:var(--ink);box-shadow:none}
+.card a.v:hover,.go:hover{transform:none}
+.how div:nth-child(n){border-top:3px solid var(--o)}
+.head h2 span{color:var(--o)}
+.inst{font-weight:600}
+@media(max-width:600px){.logo{font-size:18px;letter-spacing:-.02em}.mbtn{max-width:44vw}.hero h1{font-size:33px;max-width:none}}
+</style>
 </head>
 <body>
 <div class="prog" id="prog"></div>
 <header class="px">
 <div class="wrap">
 <div class="bar">
-<a class="logo" href="#todas"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2457ff"/><stop offset="1" stop-color="#2457ff"/></linearGradient></defs><rect width="40" height="40" rx="10" fill="url(#lg)"/><circle cx="18" cy="18" r="9" fill="none" stroke="#0b0d12" stroke-width="3.5"/><path d="M25 25l8 8" stroke="#0b0d12" stroke-width="4" stroke-linecap="round"/><rect x="14" y="14" width="8" height="8" rx="1.5" fill="#0b0d12"/></svg>Caça Peças</a>
+<a class="logo" href="#todas"><svg viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8f3a"/><stop offset="1" stop-color="#e0600a"/></linearGradient></defs><rect width="40" height="40" rx="11" fill="url(#lg)"/><circle cx="18" cy="18" r="9" fill="none" stroke="#140800" stroke-width="3.5"/><path d="M25 25l8 8" stroke="#140800" stroke-width="4" stroke-linecap="round"/><rect x="14" y="14" width="8" height="8" rx="1.5" fill="#140800"/></svg><b>Caça <i>Peças</i></b></a>
 <button class="mbtn" id="mb" type="button" aria-expanded="false" aria-controls="mp"><span class="hb" aria-hidden="true"><i></i><i></i><i></i></span><span id="mbL">Todas as ofertas</span></button>
 <div class="srch"><svg viewBox="0 0 18 18" fill="none" stroke="#a9b9cc" stroke-width="2" aria-hidden="true"><circle cx="8" cy="8" r="6"/><path d="M13 13l4 4"/></svg><input id="q" type="search" placeholder="Buscar: RTX, monitor 144Hz, DDR4…" aria-label="Buscar ofertas"></div>
 <button class="inst" id="inst" type="button" hidden>📱 Instalar app</button>
@@ -290,7 +511,7 @@ footer b{color:#fff}
 </div>
 <div class="mp px" id="mp"><div class="wrap"><nav id="nav" aria-label="Seções e categorias"></nav></div></div>
 </header>
-<div class="tick" id="tick" aria-label="Ofertas em destaque"></div>
+<div class="tick" id="tick" hidden></div>
 
 <section class="hero px" id="hero">
 <div id="fls" aria-hidden="true"></div>
@@ -422,7 +643,7 @@ car.tabIndex=0;car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(ci+
 if(slides.length)go(0);
 
 /* inclinação 3D */
-function tilt(el,max){if(!fine||!motion)return;
+function tilt(el,max){return;
 el.addEventListener('pointermove',e=>{const r=el.getBoundingClientRect();const px=(e.clientX-r.left)/r.width,py=(e.clientY-r.top)/r.height;
 el.style.transform=`perspective(1000px) rotateX(${(.5-py)*max}deg) rotateY(${(px-.5)*max}deg) translateY(-4px)`;el.style.setProperty('--gx',px*100+'%');el.style.setProperty('--gy',py*100+'%')});
 el.addEventListener('pointerleave',()=>{el.style.transform=''})}
@@ -576,6 +797,26 @@ if(j.v&&D.v&&j.v>D.v&&!pend){let ja=null;try{ja=sessionStorage.getItem('cp-rl')}
 setInterval(checar,45000);document.addEventListener('visibilitychange',()=>{if(!document.hidden)checar()});setTimeout(checar,8000)})();
 }
 
+</script>
+<script>
+/* Repaginação 29/12/2026: topo que some ao rolar para baixo no celular e volta ao subir; blocos que surgem ao entrar na tela. */
+{
+const hd=document.querySelector('header'),mp=document.getElementById('mp');
+const calmo=matchMedia('(prefers-reduced-motion: reduce)').matches;
+let y0=scrollY,tk=false;
+addEventListener('scroll',()=>{if(tk)return;tk=true;requestAnimationFrame(()=>{const y=scrollY;
+  hd.classList.toggle('rolou',y>8);
+  const aberto=mp&&mp.classList.contains('open');
+  if(!aberto&&innerWidth<=600&&y>160&&y>y0+6)hd.classList.add('esconde');else if(y<y0-6||y<160||aberto)hd.classList.remove('esconde');
+  y0=y;tk=false})},{passive:true});
+if(mp)new MutationObserver(()=>{if(mp.classList.contains('open'))hd.classList.remove('esconde')}).observe(mp,{attributes:true,attributeFilter:['class']});
+document.addEventListener('focusin',e=>{if(hd.contains(e.target))hd.classList.remove('esconde')});
+if(!calmo&&'IntersectionObserver'in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('vi');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+  const marca=()=>document.querySelectorAll('.how>div,.cup,.slot,.side,.sub2').forEach((el,i)=>{if(el.dataset.rv)return;el.dataset.rv=1;el.classList.add('rv');el.style.transitionDelay=(i%4)*60+'ms';io.observe(el)});
+  marca();new MutationObserver(marca).observe(document.querySelector('main'),{childList:true,subtree:true});
+}
+}
 </script>
 </body>
 </html>

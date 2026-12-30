@@ -1,5 +1,5 @@
 {
- "atualizado": "29/12/2026 às 20:03",
+ "atualizado": "29/12/2026 às 21:20",
  "ofertas": [
   {
    "cat": "mb",
@@ -171,20 +171,6 @@
   },
   {
    "cat": "mouse",
-   "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB",
-   "modelo": "Mouse Gamer Logitech G203",
-   "loja": "KaBuM!",
-   "preco": 169.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
-   "img": "https://images.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
-   "precisa": true
-  },
-  {
-   "cat": "mouse",
    "nome": "Mouse Gamer Rise Mode G2 Black RGB",
    "modelo": "Mouse Gamer Rise Mode",
    "loja": "KaBuM!",
@@ -286,10 +272,10 @@
    "nome": "Mousepad Gamer HyperX Pulsefire Mat",
    "modelo": "Mousepad Gamer HyperX Pulsefire",
    "loja": "KaBuM!",
-   "preco": 199.99,
+   "preco": 99.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa",
-   "img": "https://images.kabum.com.br/produtos/fotos/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa_1770065869_original.jpg",
+   "url": "https://www.kabum.com.br/produto/371589/mousepad-gamer-hyperx-pulsefire-mat-medio-300x360mm-preto-hmpm1-m-4z7x3aa",
+   "img": "https://images.kabum.com.br/produtos/fotos/371589/mousepad-hyperx-pulsefire-medio-hmpm1-m-4z7x3aa_1659547447_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
@@ -322,6 +308,20 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
+  },
+  {
+   "cat": "mouse",
+   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro",
+   "modelo": "Mouse Gamer Sem Fio",
+   "loja": "KaBuM!",
+   "preco": 199.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-preto-m719rgb-pro",
+   "img": "https://images.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": true
   },
   {
    "cat": "psu",
@@ -601,22 +601,22 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
    "antes": 199.9,
    "url": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Marvel’s Spider-Man Remastered",
-   "loja": "Steam",
-   "preco": 99.96,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/1817070",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
    "gratis": false,
    "ate": "04/01"
   },
@@ -631,12 +631,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Baldur's Gate 3",
+   "nome": "Resident Evil Requiem",
    "loja": "Steam",
-   "preco": 129.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
+   "preco": 170.43,
+   "antes": 299,
+   "url": "https://store.steampowered.com/app/3764200",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
    "gratis": false,
    "ate": "04/01"
   },
@@ -651,12 +651,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Project Zomboid",
+   "nome": "Baldur's Gate 3",
    "loja": "Steam",
-   "preco": 56.27,
-   "antes": 83.99,
-   "url": "https://store.steampowered.com/app/108600",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   }

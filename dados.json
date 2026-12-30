@@ -1,5 +1,5 @@
 {
- "atualizado": "30/12/2026 às 16:45",
+ "atualizado": "30/12/2026 às 20:08",
  "ofertas": [
   {
    "cat": "mb",
@@ -196,20 +196,6 @@
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": true
-  },
-  {
-   "cat": "tec",
-   "nome": "Teclado Gamer Redragon Lakshmi",
-   "modelo": "Teclado Gamer Redragon Lakshmi",
-   "loja": "KaBuM!",
-   "preco": 189.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/401376/teclado-gamer-redragon-lakshmi-switch-brown-layout-60-abnt2-preto-k606-og-bk-gy-pt-brown-",
-   "img": "https://images.kabum.com.br/produtos/fotos/401376/teclado-gamer-redragon-lakshmi-switch-brown-layout-60-abnt2-preto-k606-og-bk-gy-pt-brown-_1700577178_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
-   "precisa": false
   },
   {
    "cat": "tec",
@@ -422,6 +408,20 @@
    "precisa": true
   },
   {
+   "cat": "tec",
+   "nome": "Teclado Mecânico Gamer Husky Anchorage Full Size",
+   "modelo": "Teclado Mecânico Gamer Husky",
+   "loja": "KaBuM!",
+   "preco": 259.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/538689/teclado-mecanico-gamer-husky-anchorage-full-size-rgb-switch-gateron-ef-red-abnt2-preto-htg200ptvr",
+   "img": "https://images.kabum.com.br/produtos/fotos/538689/teclado-mecanico-gamer-husky-anchorage-full-size-preto-abnt2-rgb-switch-gateron-ef-red-htg200ptvr_1744722012_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": false
+  },
+  {
    "cat": "cad",
    "nome": "Cadeira Gamer Husky Storm 100",
    "modelo": "Cadeira Gamer Husky Storm",
@@ -601,22 +601,22 @@
    "ate": "04/01"
   },
   {
+   "nome": "Sons Of The Forest",
+   "loja": "Steam",
+   "preco": 24.02,
+   "antes": 88.99,
+   "url": "https://store.steampowered.com/app/1326470",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
    "antes": 199.9,
    "url": "https://store.steampowered.com/app/1091500",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Marvel’s Spider-Man Remastered",
-   "loja": "Steam",
-   "preco": 99.96,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/1817070",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
    "gratis": false,
    "ate": "04/01"
   },

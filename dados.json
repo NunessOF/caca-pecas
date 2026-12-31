@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12/2026 às 08:41",
+ "atualizado": "31/12/2026 às 13:23",
  "ofertas": [
   {
    "cat": "mb",
@@ -550,25 +550,14 @@
  ],
  "jogos": [
   {
-   "nome": "Jogo misterioso grátis",
+   "nome": "PAYDAY 3",
    "loja": "Epic Games",
    "preco": 0,
    "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/free-games",
-   "img": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "url": "https://store.epicgames.com/pt-BR/p/payday-3",
+   "img": "https://cdn1.epicgames.com/spt-assets/9e95cc2275034ed6b2e3786f8d50110e/payday-3-xcwwt.jpg",
    "gratis": true,
-   "embreve": "31/12",
    "ate": "07/01"
-  },
-  {
-   "nome": "Another Crab's Treasure",
-   "loja": "Epic Games",
-   "preco": 0,
-   "antes": 0,
-   "url": "https://store.epicgames.com/pt-BR/p/another-crabs-treasure-643c46",
-   "img": "https://cdn1.epicgames.com/spt-assets/5511fb078e7a4e948cb979268b3628e3/another-crabs-treasure-18jae.jpg",
-   "gratis": true,
-   "ate": "31/12"
   },
   {
    "nome": "Hogwarts Legacy",
@@ -631,12 +620,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "Resident Evil Requiem",
+   "nome": "Ghost of Tsushima VERSÃO DO DIRETOR",
    "loja": "Steam",
-   "preco": 170.43,
-   "antes": 299,
-   "url": "https://store.steampowered.com/app/3764200",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1798076642",
+   "preco": 124.95,
+   "antes": 249.9,
+   "url": "https://store.steampowered.com/app/2215430",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
+   "loja": "Steam",
+   "preco": 137,
+   "antes": 274,
+   "url": "https://store.steampowered.com/app/814380",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
    "gratis": false,
    "ate": "04/01"
   },

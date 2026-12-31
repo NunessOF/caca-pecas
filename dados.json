@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12/2026 às 01:24",
+ "atualizado": "31/12/2026 às 08:41",
  "ofertas": [
   {
    "cat": "mb",
@@ -157,6 +157,20 @@
   },
   {
    "cat": "mouse",
+   "nome": "Mouse Gamer Logitech G203 LIGHTSYNC RGB",
+   "modelo": "Mouse Gamer Logitech G203",
+   "loja": "KaBuM!",
+   "preco": 169.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793",
+   "img": "https://images.kabum.com.br/produtos/fotos/112948/mouse-gamer-logitech-g203-lightsync-rgb-efeito-de-ondas-de-cores-6-botoes-programaveis-e-ate-8-000-dpi-preto-910-005793_1781792020_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mouse",
    "nome": "Mouse Gamer Rise Mode G2 Black RGB",
    "modelo": "Mouse Gamer Rise Mode",
    "loja": "KaBuM!",
@@ -282,20 +296,6 @@
    "precisa": false
   },
   {
-   "cat": "mouse",
-   "nome": "Mouse Gamer Sem Fio Redragon Invader Pro",
-   "modelo": "Mouse Gamer Sem Fio",
-   "loja": "KaBuM!",
-   "preco": 199.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-8-botoes-wireless-preto-m719rgb-pro",
-   "img": "https://images.kabum.com.br/produtos/fotos/610298/mouse-gamer-sem-fio-redragon-invader-pro-rgb-10000-dpi-9-botoes-wireless-e-bluetooth-preto-m719rgb-pro_1723134442_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": false,
-   "precisa": true
-  },
-  {
    "cat": "psu",
    "nome": "Fonte Corsair CX Series CX650 650W",
    "modelo": "Fonte Corsair CX Series",
@@ -381,6 +381,20 @@
   },
   {
    "cat": "mon",
+   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
+   "modelo": "Monitor Gamer Curvo Husky",
+   "loja": "KaBuM!",
+   "preco": 1699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
+   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mon",
    "nome": "Monitor Gamer LG UltraGear 27\" 240Hz",
    "modelo": "Monitor Gamer LG UltraGear",
    "loja": "KaBuM!",
@@ -434,20 +448,6 @@
    "nota": "campanha RENOVA SETUP",
    "serve": false,
    "precisa": false
-  },
-  {
-   "cat": "mon",
-   "nome": "Monitor Gamer Husky Boreal 25\" 144Hz",
-   "modelo": "Monitor Gamer Husky Boreal",
-   "loja": "KaBuM!",
-   "preco": 699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/873587/monitor-gamer-husky-boreal-25-fhd-144hz-ips-adaptive-sync-displayport-e-hdmi-hdr-hmg00124pt_1781118278_original.jpg",
-   "selo": "",
-   "nota": "campanha RENOVA SETUP",
-   "serve": false,
-   "precisa": true
   },
   {
    "cat": "ram",
@@ -571,6 +571,16 @@
    "ate": "31/12"
   },
   {
+   "nome": "Hogwarts Legacy",
+   "loja": "Steam",
+   "preco": 24.99,
+   "antes": 249.99,
+   "url": "https://store.steampowered.com/app/990080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "It Takes Two",
    "loja": "Steam",
    "preco": 39.8,
@@ -621,16 +631,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sekiro™: Shadows Die Twice - GOTY Edition",
-   "loja": "Steam",
-   "preco": 137,
-   "antes": 274,
-   "url": "https://store.steampowered.com/app/814380",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/814380/header.jpg?t=1762888662",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Resident Evil Requiem",
    "loja": "Steam",
    "preco": 170.43,
@@ -641,22 +641,22 @@
    "ate": "04/01"
   },
   {
-   "nome": "Baldur's Gate 3",
-   "loja": "Steam",
-   "preco": 129.99,
-   "antes": 199.99,
-   "url": "https://store.steampowered.com/app/1086940",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "ELDEN RING",
    "loja": "Steam",
    "preco": 178.42,
    "antes": 274.5,
    "url": "https://store.steampowered.com/app/1245620",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/header.jpg?t=1790290043",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
+   "nome": "Baldur's Gate 3",
+   "loja": "Steam",
+   "preco": 129.99,
+   "antes": 199.99,
+   "url": "https://store.steampowered.com/app/1086940",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/48a2fcbda8565bb45025e98fd8ebde8a7203f6a0/header.jpg?t=1797422384",
    "gratis": false,
    "ate": "04/01"
   }

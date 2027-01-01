@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01/2027 às 01:25",
+ "atualizado": "01/01/2027 às 08:42",
  "ofertas": [
   {
    "cat": "mb",
@@ -227,15 +227,15 @@
   },
   {
    "cat": "pad",
-   "nome": "Mousepad Gamer Rise Mode RGB",
-   "modelo": "Mousepad Gamer Rise Mode",
+   "nome": "Mousepad Gamer HyperX Pulsefire Mat",
+   "modelo": "Mousepad Gamer HyperX Pulsefire",
    "loja": "KaBuM!",
    "preco": 99.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb",
-   "img": "https://images.kabum.com.br/produtos/fotos/103960/mousepad-gamer-rise-mode-rgb-estendido-900x300mm-preto-rm-mp-07-rgb_1747227673_original.jpg",
+   "url": "https://www.kabum.com.br/produto/371589/mousepad-gamer-hyperx-pulsefire-mat-medio-300x360mm-preto-hmpm1-m-4z7x3aa",
+   "img": "https://images.kabum.com.br/produtos/fotos/371589/mousepad-hyperx-pulsefire-medio-hmpm1-m-4z7x3aa_1659547447_original.jpg",
    "selo": "",
-   "nota": "campanha RENOVA SETUP",
+   "nota": "campanha Ofertas KaBuM!",
    "serve": false,
    "precisa": false
   },
@@ -244,10 +244,10 @@
    "nome": "Mousepad Gamer HyperX Pulsefire Mat",
    "modelo": "Mousepad Gamer HyperX Pulsefire",
    "loja": "KaBuM!",
-   "preco": 99.99,
+   "preco": 199.99,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/371589/mousepad-gamer-hyperx-pulsefire-mat-medio-300x360mm-preto-hmpm1-m-4z7x3aa",
-   "img": "https://images.kabum.com.br/produtos/fotos/371589/mousepad-hyperx-pulsefire-medio-hmpm1-m-4z7x3aa_1659547447_original.jpg",
+   "url": "https://www.kabum.com.br/produto/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa",
+   "img": "https://images.kabum.com.br/produtos/fotos/371591/mousepad-gamer-hyperx-pulsefire-mat-extra-grande-900x420mm-preto-hmpm1-xl-4z7x5aa_1770065869_original.jpg",
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
@@ -381,20 +381,6 @@
   },
   {
    "cat": "mon",
-   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
-   "modelo": "Monitor Gamer Curvo Husky",
-   "loja": "KaBuM!",
-   "preco": 1699.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
-   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
-   "selo": "",
-   "nota": "campanha RENOVA SETUP",
-   "serve": false,
-   "precisa": true
-  },
-  {
-   "cat": "mon",
    "nome": "Monitor Gamer LG UltraGear 27\" 240Hz",
    "modelo": "Monitor Gamer LG UltraGear",
    "loja": "KaBuM!",
@@ -402,6 +388,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz",
    "img": "https://images.kabum.com.br/produtos/fotos/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz_1763379681_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
+   "modelo": "Monitor Gamer Curvo Husky",
+   "loja": "KaBuM!",
+   "preco": 1699.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
+   "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
    "selo": "",
    "nota": "campanha RENOVA SETUP",
    "serve": false,
@@ -560,6 +560,16 @@
    "ate": "07/01"
   },
   {
+   "nome": "Hogwarts Legacy",
+   "loja": "Steam",
+   "preco": 24.99,
+   "antes": 249.99,
+   "url": "https://store.steampowered.com/app/990080",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
+   "gratis": false,
+   "ate": "04/01"
+  },
+  {
    "nome": "It Takes Two",
    "loja": "Steam",
    "preco": 39.8,
@@ -606,16 +616,6 @@
    "antes": 149.9,
    "url": "https://store.steampowered.com/app/3240220",
    "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
-   "nome": "Ghost of Tsushima VERSÃO DO DIRETOR",
-   "loja": "Steam",
-   "preco": 124.95,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/2215430",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
    "gratis": false,
    "ate": "04/01"
   },

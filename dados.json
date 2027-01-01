@@ -1,5 +1,5 @@
 {
- "atualizado": "31/12/2026 às 23:23",
+ "atualizado": "01/01/2027 às 01:25",
  "ofertas": [
   {
    "cat": "mb",
@@ -653,11 +653,67 @@
  "cupons": [
   {
    "loja": "KaBuM!",
+   "codigo": "12DO12",
+   "desc": "12% OFF em produtos selecionados (monitores, headsets, fontes)",
+   "regras": "Login; 1 por CPF, 1 unidade; itens da lista vendidos pela KaBuM!; exceto open box",
+   "url": "https://www.kabum.com.br/promocao/12DO12",
+   "ate": "14/12"
+  },
+  {
+   "loja": "KaBuM!",
+   "codigo": "12DO12AMD",
+   "desc": "12% OFF em processadores AMD selecionados",
+   "regras": "1 por CPF, 1 unidade; lista inclui Ryzen 7 5700 e 5800X3D; vendido pela KaBuM!",
+   "url": "https://www.kabum.com.br/promocao/12DO12AMD",
+   "ate": "13/12"
+  },
+  {
+   "loja": "KaBuM!",
    "codigo": "ZAFADINHO10",
    "desc": "10% OFF em placas de vídeo selecionadas",
    "regras": "1 por CPF, 1 unidade; lista com RTX 5060/5070, RX 9070; vendido pela KaBuM!",
    "url": "https://www.kabum.com.br/promocao/CP1ZAFADINHO10",
    "ate": "31/12"
+  },
+  {
+   "loja": "KaBuM!",
+   "codigo": "MENOS10",
+   "desc": "10% OFF em monitores selecionados",
+   "regras": "1 por CPF, 1 unidade; itens da lista vendidos pela KaBuM!",
+   "url": "https://www.kabum.com.br/promocao/MENOS10",
+   "ate": "14/12"
+  },
+  {
+   "loja": "Terabyte",
+   "codigo": "NATALGABINETES10",
+   "desc": "10% OFF em gabinetes selecionados",
+   "regras": "Pedido mín. R$ 40, 72 produtos, poucos usos restantes",
+   "url": "https://www.terabyteshop.com.br/cupons",
+   "ate": "15/12"
+  },
+  {
+   "loja": "Terabyte",
+   "codigo": "NATALFONTES5",
+   "desc": "5% OFF em fontes selecionadas",
+   "regras": "Pedido mín. R$ 40, 44 produtos",
+   "url": "https://www.terabyteshop.com.br/cupons",
+   "ate": "15/12"
+  },
+  {
+   "loja": "Terabyte",
+   "codigo": "30OFFSSD",
+   "desc": "R$ 30 OFF em SSDs selecionados",
+   "regras": "7 SSDs, poucos usos restantes",
+   "url": "https://www.terabyteshop.com.br/cupons",
+   "ate": "17/12"
+  },
+  {
+   "loja": "Pichau",
+   "codigo": "DINGOBELLS",
+   "desc": "20% OFF em selecionados (mouses, Kraken Core 360, mousepads)",
+   "regras": "Só itens da lista do cupom; 1 cupom por pedido",
+   "url": "https://www.pichau.com.br/promocao/cupons/DINGOBELLS",
+   "ate": "28/12"
   }
  ]
 }

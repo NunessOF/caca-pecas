@@ -1,5 +1,5 @@
 {
- "atualizado": "01/01/2027 às 23:16",
+ "atualizado": "02/01/2027 às 01:25",
  "ofertas": [
   {
    "cat": "mb",
@@ -479,6 +479,20 @@
   },
   {
    "cat": "ssd",
+   "nome": "SSD Kingston NV3 1TB",
+   "modelo": "SSD Kingston NV3 1TB",
+   "loja": "KaBuM!",
+   "preco": 1249.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/621162/ssd-kingston-nv3-1-tb-m-2-2280-pcie-4-0-x4-nvme-leitura-6000-mb-s-gravacao-4000-mb-s-azul-snv3s-1000g",
+   "img": "https://images.kabum.com.br/produtos/fotos/621162/ssd-pcie-kingston-nv3-1-tb-m-2-2280-nvme-leitura-6000-mb-s-e-gravacao-4000-mb-s-snv3s-1000g_1726082185_original.jpg",
+   "selo": "",
+   "nota": "campanha Ofertas KaBuM!",
+   "serve": true,
+   "precisa": false
+  },
+  {
+   "cat": "ssd",
    "nome": "SSD Husky ThunderBoost 1TB",
    "modelo": "SSD Husky ThunderBoost 1TB",
    "loja": "KaBuM!",
@@ -531,20 +545,6 @@
    "selo": "",
    "nota": "campanha Ofertas KaBuM!",
    "serve": false,
-   "precisa": false
-  },
-  {
-   "cat": "ssd",
-   "nome": "SSD SanDisk Optimus GX 7100 500GB",
-   "modelo": "SSD SanDisk Optimus GX",
-   "loja": "KaBuM!",
-   "preco": 979.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/1003574/ssd-sandisk-optimus-gx-7100-500gb-m-2-nvme-pcie-gen4-leitura-6-800-mb-s-gravacao-5-800-mb-s-sdsp71500gan-000e0",
-   "img": "https://images.kabum.com.br/produtos/fotos/1003574/ssd-sandisk-optimus-gx-7100-500gb-m-2-nvme-pcie-gen4-leitura-6-800-mb-s-gravacao-5-800-mb-s-sdsp71500gan-000e0_1787668424_original.jpg",
-   "selo": "",
-   "nota": "campanha Ofertas KaBuM!",
-   "serve": true,
    "precisa": false
   }
  ],

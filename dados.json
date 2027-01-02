@@ -1,5 +1,5 @@
 {
- "atualizado": "02/01/2027 às 01:25",
+ "atualizado": "02/01/2027 às 08:28",
  "ofertas": [
   {
    "cat": "mb",
@@ -381,20 +381,6 @@
   },
   {
    "cat": "mon",
-   "nome": "Monitor Gamer LG UltraGear 27\" 240Hz",
-   "modelo": "Monitor Gamer LG UltraGear",
-   "loja": "KaBuM!",
-   "preco": 1799.99,
-   "antes": 0,
-   "url": "https://www.kabum.com.br/produto/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz",
-   "img": "https://images.kabum.com.br/produtos/fotos/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz_1763379681_original.jpg",
-   "selo": "",
-   "nota": "campanha RENOVA SETUP",
-   "serve": false,
-   "precisa": true
-  },
-  {
-   "cat": "mon",
    "nome": "Monitor Gamer Curvo Husky Blizzard 27' LED Full HD 240Hz",
    "modelo": "Monitor Gamer Curvo Husky",
    "loja": "KaBuM!",
@@ -402,6 +388,20 @@
    "antes": 0,
    "url": "https://www.kabum.com.br/produto/135275/monitor-gamer-curvo-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006",
    "img": "https://images.kabum.com.br/produtos/fotos/135275/monitor-gamer-husky-blizzard-27-led-full-hd-240hz-1ms-hdmi-e-displayport-99-srgb-adaptive-sync-ajuste-de-altura-hgmt006_1746553762_original.jpg",
+   "selo": "",
+   "nota": "campanha RENOVA SETUP",
+   "serve": false,
+   "precisa": true
+  },
+  {
+   "cat": "mon",
+   "nome": "Monitor Gamer LG UltraGear 27\" 240Hz",
+   "modelo": "Monitor Gamer LG UltraGear",
+   "loja": "KaBuM!",
+   "preco": 1799.99,
+   "antes": 0,
+   "url": "https://www.kabum.com.br/produto/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz",
+   "img": "https://images.kabum.com.br/produtos/fotos/156100/monitor-gamer-lg-ultragear-27-fhd-240hz-1ms-ips-freesync-premium-g-sync-hdr10-altura-ajustavel-27gn750-b-awz_1763379681_original.jpg",
    "selo": "",
    "nota": "campanha RENOVA SETUP",
    "serve": false,
@@ -442,8 +442,8 @@
    "loja": "KaBuM!",
    "preco": 1099.9,
    "antes": 0,
-   "url": "https://www.kabum.com.br/produto/134176/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-preta-hcg700pt",
-   "img": "https://images.kabum.com.br/produtos/fotos/134176/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-preta-hcg700pt_1760035650_original.jpg",
+   "url": "https://www.kabum.com.br/produto/134178/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-cinza-hcg700cz",
+   "img": "https://images.kabum.com.br/produtos/fotos/134178/cadeira-gamer-husky-tempest-700-ate-145kg-almofadas-reclinavel-150-pu-descanso-para-pes-cinza-hcg700cz_1760036978_original.jpg",
    "selo": "",
    "nota": "campanha RENOVA SETUP",
    "serve": false,
@@ -560,16 +560,6 @@
    "ate": "07/01"
   },
   {
-   "nome": "Hogwarts Legacy",
-   "loja": "Steam",
-   "preco": 24.99,
-   "antes": 249.99,
-   "url": "https://store.steampowered.com/app/990080",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/990080/be2971b1023bccb04f993887d70ef4d2060262cf/header.jpg?t=1790708992",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "It Takes Two",
    "loja": "Steam",
    "preco": 39.8,
@@ -590,16 +580,6 @@
    "ate": "04/01"
   },
   {
-   "nome": "Sons Of The Forest",
-   "loja": "Steam",
-   "preco": 24.02,
-   "antes": 88.99,
-   "url": "https://store.steampowered.com/app/1326470",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1326470/header.jpg?t=1708624856",
-   "gratis": false,
-   "ate": "04/01"
-  },
-  {
    "nome": "Cyberpunk 2077",
    "loja": "Steam",
    "preco": 59.97,
@@ -610,12 +590,12 @@
    "ate": "04/01"
   },
   {
-   "nome": "Marvel’s Spider-Man Remastered",
+   "nome": "iRacing",
    "loja": "Steam",
-   "preco": 99.96,
-   "antes": 249.9,
-   "url": "https://store.steampowered.com/app/1817070",
-   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1817070/header.jpg?t=1787838689",
+   "preco": 14.51,
+   "antes": 36.29,
+   "url": "https://store.steampowered.com/app/266410",
+   "img": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/266410/header.jpg?t=1797007029",
    "gratis": false,
    "ate": "04/01"
   },
